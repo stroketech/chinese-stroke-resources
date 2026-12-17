@@ -1,0 +1,156 @@
+{
+  "description": "Selected source-verified examples; not current intake or coverage",
+  "checked_on": "2026-12-17",
+  "records": [
+    {
+      "region": "north",
+      "place": "内蒙古·满洲里 / Manzhouli, Inner Mongolia",
+      "program": "满洲里市人民医院 / Manzhouli People’s Hospital",
+      "type": "hospital outreach",
+      "evidence_date": "2026-10-29",
+      "scope": "卒中科普及义诊 / Stroke education and free community clinic",
+      "url": "https://wjw.nmg.gov.cn/xwzx/msdt/202610/t20261030_2971420.html",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "northeast",
+      "place": "吉林·长春 / Changchun, Jilin",
+      "program": "吉林省神经精神病医院红手环团队 / Jilin hospital Red Bracelet team",
+      "type": "hospital volunteer outreach",
+      "evidence_date": "2025-02-26",
+      "scope": "阳光社区爱脑行动 / Community stroke education",
+      "url": "https://wsjkw.jl.gov.cn/xwzx/gzdt/wzdw/202502/t20250228_9069627.html",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "northeast",
+      "place": "辽宁·朝阳 / Chaoyang, Liaoning",
+      "program": "朝阳市中心医院 / Chaoyang Central Hospital",
+      "type": "hospital outreach",
+      "evidence_date": "2026-10-29",
+      "scope": "卒中多学科科普与筛查 / Multidisciplinary stroke education and screening",
+      "url": "https://wjw.chaoyang.gov.cn/html/CYWSJ/202611/0179358038369460.html",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "east",
+      "place": "上海·闵行莘庄 / Xinzhuang, Shanghai",
+      "program": "中风120 / Stroke 1-2-0 (Xinzhuang campaign)",
+      "type": "evaluated local awareness campaign",
+      "evidence_date": "2016–2019",
+      "scope": "从宣教到就医：当地回顾性中断时间序列分析 / Local interrupted time-series evaluation of earlier arrival and ambulance use; association only",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9115614/",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "central",
+      "place": "湖北 / Hubei",
+      "program": "湖北省卫生健康委员会 / Hubei Health Commission",
+      "type": "government program announcement",
+      "evidence_date": "2026-04-17",
+      "scope": "323+县域卒中支持、培训与监测；非已证实成效 / County stroke support, training and monitoring; not an outcomes report",
+      "url": "https://wjw.hubei.gov.cn/bmdt/ywdt/wsyj/202604/t20260417_5916435.shtml",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "central",
+      "place": "河南·南阳方城 / Fangcheng, Henan",
+      "program": "方城县人民医院红手环团队 / Fangcheng hospital Red Bracelet team",
+      "type": "hospital volunteer outreach",
+      "evidence_date": "2024",
+      "scope": "基层卒中防治宣教的历史报道 / Historical account of community education in primary care",
+      "url": "https://oss.nanyang.gov.cn/upload-file/files/20241202/2266eeb206af4214a147875f57d8d855.pdf#page=3",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "central",
+      "place": "湖北 / Hubei",
+      "program": "广慈博爱慈善基金与公立医院 / Guangci Bo’ai charity fund and public hospital",
+      "type": "charity-supported pediatric rehabilitation; related only",
+      "evidence_date": "2026-08-03",
+      "scope": "困难家庭儿童康复费用减免案例；非成人卒中服务或资格承诺 / Pediatric rehab fee relief example; not an adult stroke service or an eligibility promise",
+      "url": "https://wjw.hubei.gov.cn/bmdt/mtjj/mtgz/202608/t20260804_5988489.shtml",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "south",
+      "place": "广东·广州 / Guangzhou, Guangdong",
+      "program": "广东省人民医院红手环团队 / Guangdong Provincial People’s Hospital Red Bracelet team",
+      "type": "hospital volunteer outreach",
+      "evidence_date": "2021-10-29",
+      "scope": "世界卒中日宣教与筛查活动 / World Stroke Day education and screening",
+      "url": "https://www.gdghospital.org.cn/comprehensivenews/info_itemid_32990.html",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "southwest",
+      "place": "四川·成都郫都 / Pidu, Chengdu, Sichuan",
+      "program": "华西上锦健康快车 / West China Shangjin community outreach",
+      "type": "nonprofit hospital outreach; not a foundation",
+      "evidence_date": "2026-10-25",
+      "scope": "社区卒中宣教与咨询；已举办活动 / Documented community stroke education and consultation event",
+      "url": "https://www.wchscu.cn/hxsj/news/news/99656.html?_wap=1",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "southwest",
+      "place": "西藏·拉萨和日喀则 / Lhasa and Shigatse, Tibet",
+      "program": "援助西藏发展基金会：西藏人人健康 / Tibet Development Fund health initiative",
+      "type": "foundation-led general health initiative",
+      "evidence_date": "2024-08-17",
+      "scope": "含高血压相关培训；非卒中专项服务 / Includes hypertension training; not a stroke-specific service",
+      "url": "https://www.xizang.gov.cn/xwzx_406/bmkx/202408/t20240817_430644.html",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "northwest",
+      "place": "陕西·咸阳 / Xianyang, Shaanxi",
+      "program": "延安大学咸阳医院 / Yan’an University Xianyang Hospital",
+      "type": "hospital volunteer program",
+      "evidence_date": "2025-07-09",
+      "scope": "医院公布2024年度红手环志愿单位表彰及防治宣教工作 / Hospital notice on 2024 Red Bracelet recognition and education",
+      "url": "https://www.20jyy.com/show6391.html",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "northwest",
+      "place": "宁夏·中卫沙坡头 / Shapotou, Zhongwei, Ningxia",
+      "program": "宁夏医科大学总医院与沙坡头区人民医院 / Ningxia Medical University General Hospital with Shapotou People’s Hospital",
+      "type": "hospital outreach",
+      "evidence_date": "2025-10-28",
+      "scope": "社区宣教及测血压 / Community education and blood pressure checks",
+      "url": "https://www.nyfy.com.cn/hospital_updates/detail_g7yU_705/16100.html",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "northwest",
+      "place": "新疆·尉犁 / Yuli, Xinjiang",
+      "program": "尉犁县医共体总医院与红手环团队 / Yuli county medical consortium hospital and Red Bracelet team",
+      "type": "hospital volunteer outreach",
+      "evidence_date": "2025-10-29",
+      "scope": "县域脑卒中宣教与筛查 / County stroke education and screening",
+      "url": "https://www.yuli.gov.cn/xjylx/c110931/202511/280114a296ee457ab0159f3eb1181589.shtml",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "national",
+      "place": "跨地区 / Multi-region",
+      "program": "中国卒中学会红手环 / Chinese Stroke Association Red Bracelet",
+      "type": "professional society volunteer program",
+      "evidence_date": "2026–2030 plan",
+      "scope": "规划列社区和乡村服务；目标不等于已实现覆盖 / Plan describes community and rural outreach; targets are not delivery counts",
+      "url": "https://www.csa-stroke.com/a1170.html",
+      "access_status": "not_verified_as_current_intake"
+    },
+    {
+      "region": "national",
+      "place": "跨地区 / Multi-region",
+      "program": "中国红十字基金会凯启计划 / Chinese Red Cross Foundation Kaiqi project",
+      "type": "stroke-specific foundation project; historical",
+      "evidence_date": "2019 report",
+      "scope": "仅确认历史项目；当前开放和资格未核实 / Historical project only; current operation and eligibility unverified",
+      "url": "https://pic.crcf.org.cn/attachment/20200617/6c050ab8098648f2bbe5e446ec160bda.pdf#page=64",
+      "access_status": "not_verified_as_current_intake"
+    }
+  ]
+}
