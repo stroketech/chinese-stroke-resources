@@ -1,4 +1,5 @@
 """Build an optional no-script, no-image navigator for slow connections."""
+from site_brand import page_metadata, socials_and_products
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
@@ -35,14 +36,14 @@ def make_lite(out: Path, rows: list[dict], cats: dict):
                 suffix += f"page/{page_num}/"
             canonical = DOMAIN+root+(f"categories/{category}/" if category else "")
             return f'''<!doctype html><html lang="{tr("zh-CN","en")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} · {route_label}</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="{canonical}">{STYLE}</head>
+<title>{escape(title)} · {route_label}</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="{canonical}"><meta name="description" content="{escape(description,quote=True)}">{page_metadata(lang,title,description,canonical,collection=True)}{STYLE}</head>
 <body><header><a class="jump" href="#main">{tr("跳到内容","Skip to content")}</a><nav aria-label="{tr("导航","Navigation")}"><ul><li><a href="{root}">{tr("返回完整资源库","Full directory")}</a></li><li><a href="{other+suffix}" lang="{tr("en","zh-CN")}">{tr("English","中文")}</a></li><li><a href="{root}contribute/">{tr("参与共建","Contribute")}</a></li></ul></nav></header>
 <main id="main"><p class="urgent"><strong>{tr("疑似卒中：中国大陆立即拨打 120。即使症状缓解，也要立即求助。","Suspected stroke in mainland China: call 120 immediately, even if symptoms improve.")}</strong></p>
-<h1>{escape(title)}</h1>{body}</main><footer><p>Stroke Technology · {tr("公益资料；不提供急救转诊或个体诊疗。","Public information; not emergency routing or individual care.")}</p></footer></body></html>'''
+<h1>{escape(title)}</h1>{body}</main><footer><p>Stroke Technology · {tr("公益资料；不提供急救转诊或个体诊疗。","Public information; not emergency routing or individual care.")}</p>{socials_and_products(lang,lite=True)}</footer></body></html>'''
         counts = {k:sum(r["category"]==k for r in rows) for k in cats}
         names = {k:v[0 if zh else 1] for k,v in cats.items()}
         index = ''.join(f'<li><a href="{root}lite/{k}/">{escape(names[k])} · {counts[k]}</a></li>' for k in cats if counts[k])
-        description = tr("轻量页面不加载图片、脚本或外部字体。按主题打开公开来源；完整搜索与省市目录在标准版。","This view loads no images, scripts, or external fonts. Browse public sources by topic; use the full directory for search and province coverage.")
+        description = tr("轻量页面不加载图片、可执行脚本或外部字体。按主题打开公开来源；完整搜索与省市目录在标准版。","This view loads no images, executable scripts or external fonts. Browse public sources by topic; use the full directory for search and province coverage.")
         html = shell(tr("中文卒中资源库 · 省流模式","Chinese Stroke Resources · Low-data mode"),
                      f'<p>{description}</p><a class="jump" href="{root}#provinces">{city_label} ↗</a><ul class="index">{index}</ul>')
         path = out/root.strip("/")/"lite"
