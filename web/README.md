@@ -1,0 +1,27 @@
+# China Stroke Tools — static navigator preview
+
+This is a first implementation of issues #17–#20 and #23. It is deliberately dependency-free and source-only: existing repository data powers both locale pages, and the original guides remain on GitHub with their review caveats. The site does not independently certify catalog evidence or publish individual clinical advice. It does not launch an AI assistant or collect any data. The production domain is planned, not verified.
+
+## Build and preview locally
+
+From the repository root:
+
+```sh
+python3 web/build.py
+python3 -m unittest discover -s web -p 'test_*.py' -v
+python3 -m http.server 8080 --bind 127.0.0.1 --directory web/dist
+```
+
+Visit http://127.0.0.1:8080/ and /en/. Host the contents of web/dist only after approval. The generated preview robots.txt blocks crawling deliberately; review the production crawl policy before launch. The sitemap contains the proposed domain's two locale routes. No deployment, external scripts, accounts, analytics, external fonts, model calls or hosted CI is configured.
+
+## MVP behavior
+
+- All catalog source cards are static HTML in both locales, including stable source IDs, original links and check dates. Search and filters run in the browser without logging or transmitting terms. The small alias list is a starting point rather than full Chinese segmentation.
+- Navigation cards link to the current repository guides. No unreviewed guide content is silently republished. Sources retain link-only rights. The source export is derived from the catalog and no asset licensing is inferred.
+- Responsive styles use a single column on narrow screens, larger touch controls, a skip link, focus indicators, and print styling. Verify with human accessibility testing before public launch.
+- Canonicals and reciprocal hreflang, Open Graph descriptions and sitemap are generated. Individual category/detail routes, social image, structured data, reviewed content rendering, regional navigation, source ranking and SEO/crawler registration remain backlog items.
+- Contribution links can initiate public GitHub corrections; the interface warns not to include patient data. Public source links may lead outside the project. No live hospital routing, endorsement or availability is implied.
+
+## Before public launch
+
+Review clinical copy and naming in both languages; check plain-language accessibility, links, source aging and approval status; decide licensing, hosting, production crawler policy and privacy review; verify actual mainland accessibility. Do not introduce automated hosted CI or paid services without prior approval, consistent with CONTRIBUTING.md.
