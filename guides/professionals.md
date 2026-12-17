@@ -2,6 +2,8 @@
 下面是职业地图，不是求职或执业资格判断。各省、医院、学位和招聘要求不同；向主管机构核实。  
 A pathway map, not a licence or employment determination. Verify local admission, exams, training and employer requirements.
 
+**详细职业路线 / Expanded guides:** [岗位 / roles](../careers/roles/README.md) · [培训 / training](../careers/training/README.md) · [招聘及机构 / local lookup](../careers/institutions/README.md).
+
 | 方向 / Role | 核实顺序 / What to check |
 | --- | --- |
 | 卒中或康复医师 / Stroke or rehab physician | 医师资格与执业注册 → 专业与住院医师规范化培训 → 医院岗位和授权。 [医师法](https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html) · [注册规定](https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/202608/t20260819_538650.html) · [培训参考](https://it.wchscu.cn/byh/upload/files/2025/6/977d8429e6ddf10.pdf#page=135). |

@@ -1,0 +1,28 @@
+# 资格与培训 / Credentials and training
+
+Mainland China · 中国大陆 · Source snapshot: 2026-12-17. A degree, license/registration, professional title examination, employer privileges, and continuing education are **different** records. 学位、执业注册、职称考试、医院授权与继续教育须分别核实。
+
+## Pathways / 入门路径
+
+- **Physician / 医师:** verify medical education and examination eligibility, qualification and registration under the [Physicians Law](https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html) and [registration rules](https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/202608/t20260819_538650.html); then confirm the specialty, residency and employer authorization. 已注册临床类别医师如希望增加康复医学执业范围，查[国家卫健委增项解读](https://www.nhc.gov.cn/yzygj/c100067/202611/1172c97faab2482b9e4522cc382bd7d7.shtml)及本省安排。 A conditional addition, not entry-level licensure.
+- **Nursing / 护理:** the [NHC registration rules](https://www.nhc.gov.cn/wjw/c100373/202101/95f197f72b334464acb4082235d6fcd6.shtml) describe eligible full-time nursing or midwifery education of at least three years including at least eight months of qualifying clinical placement, passing the licensing exam, then applying to register. Apply within three years of passing or check the additional clinical training requirement. 先核实三年以上规定的全日制课程及八个月以上临床实习、考试与注册，再找卒中专科带教。
+- **Rehab therapy technology / 康复医学治疗技术:** the [national specialty notice](https://www.21wecan.com/wsrcw/c100193/202611/1003488.shtml) lists 107（士）、209（师）、381（中级）. Check the [national candidate guide](https://www.21wecan.com/wsrcw/c100193/202611/1003512.shtml), [province bulletins](https://www.21wecan.com/wsrcw/c100194/202611/1003516.shtml), recognized degree and work history, and the local filing, review and fee stages. 2027年考试分专业安排在4月10、11、17、18、24、25日，个人以准考证为准。 [深圳这一轮](https://hrss.sz.gov.cn/xxgk/qtxx/tzgg/content/post_13093961.html) 12月2–15日网上报名已结束，不是开放报名。 The technical exam is not a physician licence or automatic authority to perform every PT, OT, speech or swallowing task.
+- **Speech, swallowing and cognition / 言语、吞咽与认知:** ask the employer which degree, technical pathway, placement, clinical supervision and authorized tasks apply. 培训班不是全国统一注册；言语、语言、认知沟通与吞咽不应机械对应国外执照或在本地互相代替。 The [CARM speech-rehabilitation committee](https://www.carm.org.cn/gywm/fzjg/zywyh/art/2020/art_62b0554861c74bb483b3c94287292f4d.html) is a professional resource, not a licensing registry.
+- **Care and nonclinical work / 非临床照护:** the [eldercare occupational standard](https://mzj.wuhan.gov.cn/zwgk_918/fdzdgk/gysyjs/shbz/shfl/201910/t20191023_1000650.shtml) governs a different occupational track than healthcare registration. Public education, interpretation, accessibility testing and desk research can be done with a responsible organizer and without patient data. 技能等级证、公益培训与临床资质分开。
+
+## Provider shortlist by stage / 按阶段查机构
+
+These are examples, **not current openings or endorsements**. A dated brochure or course is an archive and does not prove a new intake. 只列查看入口，不代表仍可申请、能就业或提供本地诊疗。
+
+| Location / 地点 | Institution or program / 机构与项目 | Evidence and what to ask / 证据及要核实的问题 |
+| --- | --- | --- |
+| 北京 Beijing | 中国康复研究中心／北京博爱医院 China Rehabilitation Research Center / Beijing Bo’ai Hospital | [2026 physician residency prospectus](https://crrc.com.cn/Html/News/Articles/23405.html) and [neurorehab department](https://www.crrc.com.cn/Html/Departments/Main/Detail_79.html). 核实新年度住培基地、报名身份与神经康复轮转。 |
+| 四川成都 Chengdu | 四川大学华西医院 West China Hospital | [Hospital PT/OT and prosthetics–orthotics training channel](https://it.wchscu.cn/byh/contents/2756/948.html). 问是应届生培养、在职规范培训还是短期进修；核查下一批简章。 |
+| 广东深圳 Shenzhen | 香港大学深圳医院 HKU–Shenzhen Hospital | [Rehabilitation 2026 continuing-study notice](https://www.hku-szh.org/xgdxszyy/yxjyjpx/jxyxjy/zyjx/content/post_1656618.html). 问专业组、本科及从业条件，所在机构推荐与当期名额。 |
+| 上海 Shanghai | 上海中医药大学 Shanghai University of Traditional Chinese Medicine | [Rehabilitation school programs](https://kf.shutcm.edu.cn/_t379/4168/list.htm): includes rehabilitation therapy, PT, OT and audiology/speech rehabilitation. 向招生办核对省份招生、选科和成人神经康复实习。 |
+| 山东青岛 Qingdao | 康复大学 University of Health and Rehabilitation Sciences | [OT program](https://jwc.uhrs.edu.cn/zysz/kfzyzl.htm). Check [MOE’s institution approval](https://www.moe.gov.cn/srcsite/A03/s181/202406/t20240612_1135118.html) and individual current admissions notices; a planned major is not proof of enrollment. 核查当年招生及临床基地。 |
+| 浙江宁波 Ningbo | 中国康复医学会言语康复继续教育 CARM speech rehab CPD | [JJPX2026-029](https://www.carm.org.cn/jypx/tzgg/art/2026/art_c77e936ffac040998ff3f817e68c8739.html), archived 2026 course; verify new date and participant profile. 当期是否招生必须另查。 |
+| 上海 Shanghai | 中国康复医学会运动性言语及嗓音继续教育 CARM motor speech and voice CPD | [JJPX2026-044](https://www.carm.org.cn/jypx/tzgg/art/2026/art_9fed8d814dd34038a5a7780b0508fad9.html), archived 2026 course. 查教学对象、带教形式及课程性质。 |
+| 广东 Guangdong | 中国康复医学会吞咽继续教育 CARM dysphagia CPD | 2026 [therapist cohort](https://www.carm.org.cn/jypx/tzgg/art/2026/art_785b3879b2544dfcb395d2a588932f57.html) and [nursing cohort](https://www.carm.org.cn/jypx/tzgg/art/2026/art_ff29e1682adf4e75b0482de12b910a56.html) are distinct expired cohorts. 区分治疗师与护士的要求和授权。 |
+
+Before paying or applying / 报名或付费前：核对公告日期、报名截止、主管部门或单位、申请类别、学历专业、实习时数、督导职责、成人卒中病例接触方式、费用退款规则与证书性质。 Verify exact cohort, deadline, training authority, eligibility, supervised placement/case mix, costs and credential status; send documents only through the official channel.

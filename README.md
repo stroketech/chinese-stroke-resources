@@ -16,6 +16,10 @@ We are building plain-language resources in **Simplified Chinese and English**, 
 
 ## 新专题 / New topic directories
 
+- [卒中照护岗位、资格和培训 / Stroke-care careers, credentials and training](careers/README.md)
+- [科普活动与参与方式 / Awareness campaigns and participation](awareness/README.md)
+- [地域缺口与点子板 / Local coverage gaps and ideas board](ideas/README.md)
+
 [老年科技与产品 / Ageing and devices](hardware/elder-care/README.md) · [开源工具 / Open tools](research/open-tools/README.md) · [研究数据 / Datasets](research/datasets/README.md) · [公益与社区 / Community](community/README.md) · [参与和合作 / Get involved](GET_INVOLVED.md)
 
 ## 从这里开始 / Start here

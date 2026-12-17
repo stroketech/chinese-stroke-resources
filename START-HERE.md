@@ -7,6 +7,9 @@ This bilingual public resource from Stroke Technology is free to read without in
 
 ## 先做一件事 / Pick one first contribution
 
+- [了解卒中照护职业与培训 / Explore stroke-care roles and training](careers/README.md)
+- [找一项可验证的本地公开信息 / Pick a local mapping idea](ideas/README.md)
+
 | 你能帮什么 / If you can help with… | 先做什么 / First task |
 | --- | --- |
 | 简明中文或英文 / Plain-language Chinese or English | Read the [first-week-home checklist](guides/first-week-home.md). Suggest one line that a family could understand more easily, keeping the medical meaning intact. / 给一行难懂的文字提出改法。 |

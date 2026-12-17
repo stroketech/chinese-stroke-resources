@@ -14,3 +14,9 @@ Pick one verifiable contribution. Do not post medical records, photos, contact d
 | 康复企业或服务机构 / Rehab companies and service organizations | Propose a public-facing, sourced entry or a nonbinding collaboration idea. Disclosure and verification take priority over endorsements. / 记录确切型号、用途、地区和局限。 |
 
 [数据或工具 / Dataset or tool](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=dataset-or-tool.yml) · [医院、社区或合作 / Directory or partnership](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=community-or-partnership.yml) · [All contribution paths](CONTRIBUTING.md)
+
+## 职业、科普与服务地图 / Career, awareness and access contributions
+
+- Share a public, dated recruitment or training notice with role, place and prerequisites, or verify one adult rehabilitation or community referral route without contacting patients. [地方查询 / Local lookup](careers/institutions/README.md).
+- Help a clinician or community organizer check a captioned and print-friendly awareness resource. [科普与参与 / Campaign guide](awareness/campaigns/README.md).
+- Take a small mapping idea with a public source and one check. Mark genuine unknowns instead of inferring lack of service. [点子板 / Ideas board](ideas/README.md).
