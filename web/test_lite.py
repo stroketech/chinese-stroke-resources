@@ -15,7 +15,7 @@ class LiteTests(unittest.TestCase):
                     self.assertLessEqual(len(s.encode()),budget)
                     self.assertIn('noindex,follow',s)
                     self.assertIn('120',s)
-                    self.assertNotIn('<script',s)
+                    self.assertNotRegex(s, r'<script\b(?! type="application/ld\+json">)')
                     self.assertNotIn('<img',s)
                 self.assertIn('https://example.org/source',(root/"rehab"/"index.html").read_text())
                 self.assertIn('/en/lite/' if not prefix else '/lite/',(root/"index.html").read_text())

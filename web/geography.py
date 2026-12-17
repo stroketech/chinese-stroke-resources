@@ -23,6 +23,8 @@ PROVINCES = {
 # Exact currently known catalog jurisdiction labels; unknowns are deliberately unassigned.
 LOCAL = {f"{zh} / {en}": (key,) for key, (zh, en, _) in PROVINCES.items()}
 LOCAL.update({
+    "广西·河池 / Guangxi · Hechi": ("guangxi",), "广西·来宾 / Guangxi · Laibin": ("guangxi",),
+    "广西·钦州 / Guangxi · Qinzhou": ("guangxi",), "广东·深圳 / Guangdong · Shenzhen": ("guangdong",),
     "深圳 / Shenzhen": ("guangdong",), "广东深圳 / Shenzhen, Guangdong": ("guangdong",),
     "广州 / Guangzhou": ("guangdong",), "深圳光明 / Guangming, Shenzhen": ("guangdong",),
     "广东茂名 / Maoming, Guangdong": ("guangdong",), "成都 / Chengdu": ("sichuan",),

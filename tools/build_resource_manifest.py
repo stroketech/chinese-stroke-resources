@@ -31,6 +31,8 @@ SOURCE_BASE = {"id", "category", "title_zh", "title_en", "jurisdiction",
                "evidence_type", "url", "scope_note", "checked", "reuse"}
 SOURCE_OPTIONAL = {"publication_date", "province", "locality", "publisher", "languages",
                    "audiences", "topics", "related_ids"}
+# The website uses these wrappers; the public manifest exports neither.
+SOURCE_SITE_ONLY = {"directory", "published"}
 NONPUBLIC = {"draft", "internal", "unreviewed-draft"}
 STATE = {"indexed", "proposed"}
 
@@ -106,7 +108,7 @@ def build(root=ROOT):
     source_rows = validate_catalog(read_json(root, catalog_path))
     url_index, catalog, records = {}, {}, []
     for x in source_rows:
-        only(x, SOURCE_BASE | SOURCE_OPTIONAL)
+        only(x, SOURCE_BASE | SOURCE_OPTIONAL | SOURCE_SITE_ONLY)
         url = canonical_url(x["url"])
         if url in url_index:
             raise ValueError(f"Duplicate canonical source URL: {x['id']}")

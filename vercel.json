@@ -6,7 +6,8 @@
   "outputDirectory": "web/dist",
   "git": {
     "deploymentEnabled": {
-      "web/launch-to-main": false
+      "web/launch-to-main": false,
+      "review-only-china-*": false
     }
   },
   "headers": [

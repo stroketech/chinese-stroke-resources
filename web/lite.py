@@ -45,7 +45,7 @@ def make_lite(out: Path, rows: list[dict], cats: dict):
         index = ''.join(f'<li><a href="{root}lite/{k}/">{escape(names[k])} · {counts[k]}</a></li>' for k in cats if counts[k])
         description = tr("轻量页面不加载图片、可执行脚本或外部字体。按主题打开公开来源；完整搜索与省市目录在标准版。","This view loads no images, executable scripts or external fonts. Browse public sources by topic; use the full directory for search and province coverage.")
         html = shell(tr("中文卒中资源库 · 省流模式","Chinese Stroke Resources · Low-data mode"),
-                     f'<p>{description}</p><a class="jump" href="{root}#provinces">{city_label} ↗</a><ul class="index">{index}</ul>')
+                     f'<p>{description}</p><a class="jump" href="{root}#provinces">{city_label} ↗</a> <a class="jump" href="{root}next-steps/">{tr("出院后下一步","After discharge: next steps")}</a><ul class="index">{index}</ul>')
         path = out/root.strip("/")/"lite"
         path.mkdir(parents=True,exist_ok=True)
         if len(html.encode())>ROOT_BUDGET:

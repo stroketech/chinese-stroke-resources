@@ -314,3 +314,35 @@
 - [当地部门资料 / Local authority source](https://wjw.gz.gov.cn/xxgk/jytablgz/szxtabljggk/content/post_11032131.html)
 
 **给贡献者 / For contributors:** Add a public operator or authority link with the district, provider, date, eligibility language and application entrance. Mark policy-only, historical and pending pilots separately from a documented application route. Keep service availability, funding eligibility and clinical scope separate. Never include personal records, names from case reports, or private contact information.
+
+## 补充办事入口：广西与深圳 / Additional Guangxi and Shenzhen routes
+
+### 跨省康复费用：备案和项目核对 / Cross-province rehab charges: filing and checking services
+
+**广西 / Guangxi · 公开办事说明，以参保地当前规则为准 / published process; confirm current home-insurer rules**
+
+- **资格 / Who may qualify:** 核对参保地、就医地、就医类别及定点联网状态。 / Check home insurance region, destination, visit category and connected provider.
+- **材料 / What to prepare:** 先问所需备案或转诊材料、康复项目代码和费用清单。 / Ask about filing/referral documents and get an itemized estimate with codes.
+- **入口 / Where to start:** 国家医保服务平台或医保经办窗口；再与接收机构医保办核对。 / National Healthcare Security Service Platform or insurance service counter; then the receiving facility insurance desk.
+- **限制 / What not to assume:** 备案不等于每项获批；普通门诊和门诊慢特病不能混用。 / Filing is not item approval; routine and special outpatient benefits differ.
+- **官方依据 / Official sources:** [广西跨省异地就医备案：医院问答](https://www.gxmzyy.cn/hzfw/ybyd/392349.html) · [国家医保局：跨省直接结算政策解读](https://www.nhsa.gov.cn/art/2022/7/26/art_105_8630.html)
+
+### 基本辅具：向县级残联问适配 / Basic assistive devices: ask county federation about fitting
+
+**广西 / Guangxi · 历史政策档案；核对本年度方案和受理情况 / policy archive; verify this year’s plan and intake**
+
+- **资格 / Who may qualify:** 成人核对户籍、残疾人证及适配评估，不能仅凭卒中诊断判断。 / For adults, verify household registration, disability certificate and fitting assessment; stroke diagnosis alone is not eligibility.
+- **材料 / What to prepare:** 问县级残联要当前清单、申请表及代办要求。 / Request the official checklist, form and proxy requirements.
+- **入口 / Where to start:** 向主管县级残联确认是否开放及可选定点机构。 / Confirm intake and designated providers with the responsible county federation.
+- **限制 / What not to assume:** 实物适配不等于现金、免费库存或先购后补；不要先下单。 / In-kind fitting is not cash, guaranteed stock or reimbursement after purchase. Check before buying.
+- **官方依据 / Official sources:** [广西残疾人基本型辅助器具适配实物补贴办法](https://www.cdpf.org.cn/ztzl/zxzt1/2023/cjyfkpzszyk2023/fgzc2023/dfcm2023/fxdly1/kffwcj2/fzqjsp1/85ec2ec9bc77427d84cb7fd5ebad3f15.htm)
+
+### 2026年养老服务电子消费券（限期） / 2026 eldercare service voucher (time-limited)
+
+**深圳 / Shenzhen · 原通告：2026年1月至12月；2027年续期未核实 / Original notice: Jan–Dec 2026; 2027 renewal unverified**
+
+- **资格 / Who may qualify:** 年满60岁、在深居住并经评估为中度及以上失能；请核对排除条件。 / Residents aged 60+ with assessed moderate or greater care dependency; verify exclusions.
+- **材料 / What to prepare:** 民政通实名申请及能力评估；不便操作可问亲属或社区协助代办。 / Apply and obtain assessment through Minzhengtong; ask about family or community proxy help.
+- **入口 / Where to start:** 民政通提交、区民政部门审核；使用前核对参与机构。 / File in Minzhengtong, subject to district review; verify the provider before purchase.
+- **限制 / What not to assume:** 合规居家服务抵扣50%，机构或日托40%，月上限800元；不可提现、不可跨月，不是长护险。 / 50% on qualifying home services or 40% on institutional/day care, capped at ¥800 monthly; no cash-out or rollover; not long-term care insurance.
+- **官方依据 / Official sources:** [深圳市民政局：2026年养老服务消费补贴](https://mzj.sz.gov.cn/gkmlpt/content/12/12614/post_12614356.html) · [深圳市民政局：养老服务消费补贴申请流程](https://mzj.sz.gov.cn/szsmzjwzgkml/szsmzjwzgkml/ywzsk/shgz/content/post_13065772.html)
