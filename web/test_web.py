@@ -36,6 +36,23 @@ class WebTests(unittest.TestCase):
             self.assertIn('hreflang="zh-CN"',markup)
             self.assertIn('hreflang="en"',markup)
             self.assertIn("120",markup)
+    def test_category_pages(self):
+        sitemap = (build.OUT/"sitemap.xml").read_text()
+        for lang in ("zh","en"):
+            for category in build.CATS:
+                expected = [r for r in self.rows if r["category"] == category]
+                if not expected:
+                    continue
+                route = build.loc(lang, f"categories/{category}/")
+                markup = (build.OUT / route.strip("/") / "index.html").read_text()
+                audit = Audit()
+                audit.feed(markup)
+                self.assertEqual(audit.source_count, len(expected))
+                self.assertTrue(all(row["id"] in audit.ids for row in expected))
+                self.assertIn(f'rel="canonical" href="{build.DOMAIN}{route}"',markup)
+                self.assertIn(f'hreflang="en" href="{build.DOMAIN}/en/categories/{category}/"',markup)
+                self.assertEqual(build.DOMAIN+route in sitemap, len(expected)>=3)
+                self.assertEqual('name="robots" content="noindex,follow"' in markup, len(expected)<3)
     def test_export_parity(self):
         self.assertEqual(json.loads((build.OUT/"data/sources.json").read_text()),self.rows)
         self.assertIn("Disallow: /",(build.OUT/"robots.txt").read_text())
