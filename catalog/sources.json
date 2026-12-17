@@ -8197,5 +8197,1040 @@
         "registry_url": null
       }
     }
+  },
+  {
+    "id": "sichuan-dpf-foundation",
+    "category": "project",
+    "title_zh": "四川省残疾人福利基金会",
+    "title_en": "Sichuan Foundation for Disabled Persons",
+    "jurisdiction": "四川 / Sichuan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.scfdp.cn/jjhjj",
+    "scope_note": "机构简介；公益助残，不代表卒中专项接收。 / Public foundation profile; general disability welfare, not stroke-specific intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "sichuan"
+      ],
+      "services": [],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "west-china-medical-social-work",
+    "category": "project",
+    "title_zh": "四川大学华西医院医务社会工作",
+    "title_en": "West China Hospital medical social work",
+    "jurisdiction": "四川 / Sichuan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.wchscu.cn/news/learn3/82322.html",
+    "scope_note": "据2024-09-27院方公告，提供出院指导、转介与资源协助；文中儿童心脏救助案例不属于卒中。 / Hospital report documents discharge guidance, referral and resource navigation; its pediatric cardiac aid example does not establish stroke eligibility.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2024-09-27",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "sichuan"
+      ],
+      "services": [
+        "medical-social-work",
+        "discharge-support"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "sichuan-shangjin-stroke-community-2026",
+    "category": "project",
+    "title_zh": "华西上锦健康直通车卒中社区活动",
+    "title_en": "West China Shangjin community stroke outreach",
+    "jurisdiction": "四川 / Sichuan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.wchscu.cn/hxsj/news/news/99656.html?_wap=1",
+    "scope_note": "2026年成都红光街道活动记录，涉及运动、言语、吞咽评估与居家康复教育；非当前报名。 / Past Chengdu event on movement, speech, swallowing and home rehab; no current intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-11-02",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "sichuan"
+      ],
+      "services": [
+        "rehabilitation",
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "liaoning-tcm-brain-rehab-outreach-2025",
+    "category": "project",
+    "title_zh": "辽宁中医药大学附属医院脑康复志愿服务",
+    "title_en": "Liaoning TCM University hospital brain rehabilitation outreach",
+    "jurisdiction": "辽宁 / Liaoning",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.carm.org.cn/kpgy/kjzyfwjcx/art/2025/art_0a6714b70007428ca0910c4caf4de73c.html",
+    "scope_note": "社区志愿活动记录，涵盖卒中预防与居家康复；非持续招生。 / Dated community activity covering stroke prevention and home rehabilitation; not an ongoing sign-up.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2025-03-19",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "liaoning"
+      ],
+      "services": [
+        "rehabilitation",
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "liaoning-red-cross-foundation-profile",
+    "category": "project",
+    "title_zh": "辽宁省红十字基金会",
+    "title_en": "Liaoning Red Cross Foundation",
+    "jurisdiction": "辽宁 / Liaoning",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://lnrcf.org.cn/gywm_jgjj",
+    "scope_note": "机构公布的一般人道救助职责；未证实卒中基金或资格。 / Publisher describes its general humanitarian remit; no stroke fund or eligibility verified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "liaoning"
+      ],
+      "services": [
+        "financial-assistance"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "hebei-social-assistance-foundation-charter",
+    "category": "project",
+    "title_zh": "河北省社会救助基金会",
+    "title_en": "Hebei Social Assistance Foundation",
+    "jurisdiction": "河北 / Hebei",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.hbsshjzjjh.org.cn/index.php?c=category&id=11",
+    "scope_note": "机构章程记录一般救助职责；无卒中专项接收依据。 / Charter documents general relief only; no evidence of a stroke-specific route.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "hebei"
+      ],
+      "services": [
+        "financial-assistance"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "hebei-charity-federation-profile",
+    "category": "project",
+    "title_zh": "河北省慈善总会",
+    "title_en": "Hebei Charity Federation",
+    "jurisdiction": "河北 / Hebei",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.hebcf.org.cn/intro.html",
+    "scope_note": "机构介绍供核对名称和职责；不代表个人可申请。 / Operator introduction for identity and remit, not individual application eligibility.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "association",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "hebei"
+      ],
+      "services": [],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shijiazhuang-hospital-social-work-overview",
+    "category": "project",
+    "title_zh": "石家庄医务社会工作与志愿服务",
+    "title_en": "Shijiazhuang hospital social work and volunteering",
+    "jurisdiction": "河北 / Hebei",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.hbshgzb.gov.cn/2026-08/27/content_9550660.htm",
+    "scope_note": "省级部门介绍当地医务社工与志愿服务；未证实卒中救助资格或申请。 / Provincial account describes city social work and volunteering; no stroke-specific eligibility or intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-08-27",
+    "directory": {
+      "kind": "government",
+      "record_type": "program",
+      "status": "public-information",
+      "provinces": [
+        "hebei"
+      ],
+      "services": [
+        "medical-social-work"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "chifeng-zhukang-2027",
+    "category": "benefits",
+    "title_zh": "赤峰市2027年助康工程公告",
+    "title_en": "Chifeng 2027 Zhukang assistive-device call",
+    "jurisdiction": "内蒙古 / Inner Mongolia",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://mzj.chifeng.gov.cn/tzgg/202611/t20261116_2846893.html",
+    "scope_note": "原公告截止2026-12-31，符合困难及户籍等条件者经筛查可能获假肢或矫形器；核实当地办理，不保证配额。 / Published deadline Dec 31, 2026; screened eligible applicants in hardship may receive a prosthesis or orthosis. Verify local handling; stroke is not automatic eligibility.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-11-16",
+    "directory": {
+      "kind": "government",
+      "record_type": "program",
+      "status": "posted-call",
+      "provinces": [
+        "inner-mongolia"
+      ],
+      "services": [
+        "assistive-devices",
+        "financial-assistance"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "xilingol-medical-social-work-chronic-care",
+    "category": "project",
+    "title_zh": "锡林郭勒盟中心医院慢病医务社工支持",
+    "title_en": "Xilingol Central Hospital chronic-care social work",
+    "jurisdiction": "内蒙古 / Inner Mongolia",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://wjw.nmg.gov.cn/xwzx/gzdt/202611/t20261125_2982214.html",
+    "scope_note": "自治区卫健委报道病房陪伴、互助与科普，系韩红基金会慢病项目支持；不是卒中入组。 / Health commission reports ward support and group activities backed by the Han Hong Foundation; not stroke enrolment.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-11-25",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "inner-mongolia"
+      ],
+      "services": [
+        "medical-social-work",
+        "peer-support"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "guizhou-jishan-disability-program",
+    "category": "project",
+    "title_zh": "积善贵州助残行动",
+    "title_en": "Jishan Guizhou disability initiative",
+    "jurisdiction": "贵州 / Guizhou",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.tongren.gov.cn/2024/0117/312170.shtml",
+    "scope_note": "地方政府报道省残联与省残疾人福利基金会联合助残活动；未核实卒中专项或当前申请。 / Local government report documents a provincial disability initiative; no stroke-specific or current intake verified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2024-01-17",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "guizhou"
+      ],
+      "services": [
+        "disability-support"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shandong-cpwf-palliative-social-work-pilot",
+    "category": "project",
+    "title_zh": "中国人口福利基金会山东安宁疗护医务社工试点",
+    "title_en": "Shandong palliative social-work pilot",
+    "jurisdiction": "山东 / Shandong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://cpwf.org.cn/content/72396",
+    "scope_note": "基金会报道医务社工机构试点；不作为卒中医疗转介或救助申请。 / Foundation reports an institutional pilot; not a stroke-care referral or benefits application.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-08-06",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "shandong"
+      ],
+      "services": [
+        "medical-social-work"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shandong-charity-federation-profile",
+    "category": "project",
+    "title_zh": "山东省慈善总会",
+    "title_en": "Shandong Charity Federation",
+    "jurisdiction": "山东 / Shandong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.sdcs.org.cn/",
+    "scope_note": "官方机构入口；不从身份推断卒中服务或公开募捐资格。 / Official operator portal, without inferred stroke service or fundraising eligibility.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "association",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "shandong"
+      ],
+      "services": [],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "henan-harmony-foundation-stroke-education",
+    "category": "project",
+    "title_zh": "河南省和谐慈善基金会卒中科普活动",
+    "title_en": "Henan Harmony Charity Foundation stroke education event",
+    "jurisdiction": "河南 / Henan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.hhcf.org.cn/html/zx/news/372.html",
+    "scope_note": "面向计生特殊家庭的一次性科普与义诊记录；非长期接收。 / One-off educational and consultation event for designated families; not ongoing intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "foundation",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "henan"
+      ],
+      "services": [
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "tianjin-renhuai-inpatient-social-work",
+    "category": "project",
+    "title_zh": "天津市仁怀社会工作服务中心医院实践",
+    "title_en": "Tianjin Renhuai inpatient social work",
+    "jurisdiction": "天津 / Tianjin",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://graduate.nankai.edu.cn/_upload/article/files/6c/76/f0b963fa485fac9c3b85ef491033/765c387a-c877-4f25-8f66-aa32ad45d4c7.pdf#page=9",
+    "scope_note": "南开实习名录记录天津医院住院心理社会支持包括卒中；属历史实践记录。 / Nankai placement register records inpatient psychosocial support including stroke; historical placement evidence, not intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "community",
+      "record_type": "service",
+      "status": "historical",
+      "provinces": [
+        "tianjin"
+      ],
+      "services": [
+        "medical-social-work",
+        "psychosocial-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "jilin-first-hospital-social-work",
+    "category": "project",
+    "title_zh": "吉林大学第一医院社会工作部",
+    "title_en": "First Hospital of Jilin University social work department",
+    "jurisdiction": "吉林 / Jilin",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://jdyy.cn/index.php?a=index&c=Lists&m=home&tid=73",
+    "scope_note": "公立医院科室介绍，提供心理社会与慈善资源协助；不保证卒中救助。 / Hospital department describes psychosocial and charity navigation; no stroke entitlement guaranteed.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "jilin"
+      ],
+      "services": [
+        "medical-social-work",
+        "psychosocial-support"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "hainan-haihuibang-medical-aid",
+    "category": "benefits",
+    "title_zh": "海南海惠帮医疗救助平台",
+    "title_en": "Hainan Haihuibang medical aid platform",
+    "jurisdiction": "海南 / Hainan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://ybj.hainan.gov.cn/ztzl/dccyl/202308/t20230807_3469252.html",
+    "scope_note": "医保局发布的医疗救助与慈善平台入口；不代表实时可用或审批保证。 / Provincial insurance bureau documents a medical and charity aid route; no guarantee of current availability or approval.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "posted-call",
+      "provinces": [
+        "hainan"
+      ],
+      "services": [
+        "financial-assistance"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "gansu-disability-welfare-foundation-profile",
+    "category": "project",
+    "title_zh": "甘肃省残疾人福利基金会",
+    "title_en": "Gansu Foundation for Disabled Persons",
+    "jurisdiction": "甘肃 / Gansu",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.cfdp.org.cn/gscjrjjh.html",
+    "scope_note": "全国基金会列出的地方机构；一般助残，不代表卒中专项。 / Listed by the national foundation; general disability aid, not stroke-specific intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "gansu"
+      ],
+      "services": [],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "jiangxi-disability-welfare-foundation-charter",
+    "category": "project",
+    "title_zh": "江西省残疾人福利基金会",
+    "title_en": "Jiangxi Foundation for Disabled Persons",
+    "jurisdiction": "江西 / Jiangxi",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.jxcljjh.com/listing/jjhzc/",
+    "scope_note": "基金会章程供核对组织职责；未核实卒中援助申请。 / Foundation charter documents its remit; no stroke assistance application verified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "jiangxi"
+      ],
+      "services": [],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "benxi-stroke-peer-education",
+    "category": "project",
+    "title_zh": "本溪市中心医院脑中风病友教育",
+    "title_en": "Benxi Central Hospital stroke peer education",
+    "jurisdiction": "辽宁 / Liaoning",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://bxszxyy.com/Html/News/Articles/9243.html",
+    "scope_note": "院方报道病友健康教育讲座；由医院组织，不是持续或患者自主的互助组。 / Hospital-led education event, not a standing or survivor-led peer group.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "liaoning"
+      ],
+      "services": [
+        "caregiver-education",
+        "peer-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "jilin-jlu-csaf-social-work-launch",
+    "category": "benefits",
+    "title_zh": "吉大一院与中华社会救助基金会大病社工协作",
+    "title_en": "Jilin University hospital and China Social Assistance Foundation medical aid collaboration",
+    "jurisdiction": "吉林 / Jilin",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://news.jlu.edu.cn/info/1306/57663.htm",
+    "scope_note": "大学报道2023年大病援助协作启动；不等于当前受理或卒中专项。 / University reports a 2023 serious-illness assistance launch; not proof of current or stroke-specific intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2023-11-01",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "jilin"
+      ],
+      "services": [
+        "financial-assistance",
+        "medical-social-work"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "tianjin-tcm-university-stroke-outreach",
+    "category": "project",
+    "title_zh": "天津中医药大学护理学院卒中社区科普志愿项目",
+    "title_en": "Tianjin University of TCM nursing school community stroke education",
+    "jurisdiction": "天津 / Tianjin",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.tjutcm.edu.cn/info/1047/2869.htm",
+    "scope_note": "护理学院与长洲道街道及社区卫生机构开展的卒中志愿科普；非开放招募。 / University, street and community-health collaboration on stroke education; not an open volunteer call.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-04-20",
+    "directory": {
+      "kind": "community",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "tianjin"
+      ],
+      "services": [
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "gansu-health-development-foundation",
+    "category": "project",
+    "title_zh": "甘肃省卫生健康发展基金会",
+    "title_en": "Gansu Health Development Foundation",
+    "jurisdiction": "甘肃 / Gansu",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.gsjn.gov.cn/zfxxgk/fdzdgknr/jczwgk/wsjk/art/2026/art_4b78629a56134b9cbc9ecaf36d360b70.html",
+    "scope_note": "政府转载成立公告，涉及一般医疗公益；不代表卒中专项或可申请。 / Government notice confirms a general healthcare philanthropy launch; no stroke-specific application implied.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-03-26",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "gansu"
+      ],
+      "services": [],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "hainan-disability-foundation-partner",
+    "category": "project",
+    "title_zh": "海南省残疾人基金会",
+    "title_en": "Hainan Foundation for Disabled Persons",
+    "jurisdiction": "海南 / Hainan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.cdpf.org.cn/xwzx/dfdt1/281a7bba21894dce80e8681ff6758cc3.htm",
+    "scope_note": "中国残联资料核对地方公益合作机构；示例为眼病援助，不属于卒中。 / National disability federation identifies the local charitable partner; the cited eye-care example is not stroke assistance.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "hainan"
+      ],
+      "services": [],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "henan-thoracic-stroke-social-work-event",
+    "category": "project",
+    "title_zh": "河南省胸科医院世界卒中日医务社工义诊",
+    "title_en": "Henan Provincial Chest Hospital social-work stroke outreach",
+    "jurisdiction": "河南 / Henan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://hnxkyy.com.cn/NewsDetail-32948.html",
+    "scope_note": "2023年医院社工组织的免费义诊和卒中科普，非今后服务保证。 / Hospital social workers coordinated a 2023 free education and consultation event; not evidence of ongoing service.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "henan"
+      ],
+      "services": [
+        "medical-social-work",
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   }
 ]
