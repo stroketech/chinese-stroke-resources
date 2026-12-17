@@ -177,7 +177,35 @@
     "url": "https://ditu.chinasdc.cn/",
     "scope_note": "非实时容量；急症由120调度 / Not live capacity",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "network",
+      "record_type": "program",
+      "status": "public-information",
+      "provinces": [],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "nhc-center-2026",
@@ -237,7 +265,37 @@
     "url": "https://www.sz.gov.cn/ztfw/ylws/wyk_183937/content/post_10908046.html",
     "scope_note": "2023确认；核实时段与能力 / Confirm current service",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "south-china-hosp",
@@ -249,7 +307,35 @@
     "url": "https://www.sz.gov.cn/hospital/ssyy/szdxfshnyy/content/post_11449424.html",
     "scope_note": "官方医院介绍，非转诊承诺 / Not a referral",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "hku-sz-ot",
@@ -261,7 +347,35 @@
     "url": "https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/kfyxb/zyzlk/index.html",
     "scope_note": "门诊须确认安排 / Verify access",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "futian-rehab",
@@ -325,7 +439,38 @@
     "url": "https://www.wchscu.cn/public/department/nephrology/dynamics/100448.html",
     "scope_note": "机构信息，不做质量排名 / Not ranked",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "sichuan"
+      ],
+      "services": [
+        "clinical-care",
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "nhsa-2025",
@@ -509,7 +654,34 @@
     "url": "https://www.carm.org.cn/gywm/fzjg/zywyh/art/2020/art_62b0554861c74bb483b3c94287292f4d.html",
     "scope_note": "未证明独立全国执照 / Not proof of separate licence",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "association",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [],
+      "services": [
+        "speech-language",
+        "training"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": "carm-national-organization",
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "swallow-course",
@@ -749,7 +921,37 @@
     "url": "https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202610/t20261030_4924332.html",
     "scope_note": "2026年10月认证公告；不代表实时能力 / Oct 2026 announcement, not capacity",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "beijing"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "beijing-shijitan-wso",
@@ -761,7 +963,37 @@
     "url": "https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202606/t20260623_4712279.html",
     "scope_note": "2026年6月认证公告；非转诊保证 / June 2026 announcement, not a referral",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "beijing"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "nanjing-drumtower-wso",
@@ -773,7 +1005,37 @@
     "url": "https://wjw.nanjing.gov.cn/gzdt/202508/t20250818_5629512.html",
     "scope_note": "2025年认证公告；到诊由当地急救安排 / Historical announcement",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "jiangsu"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "shanghai-huashan",
@@ -785,7 +1047,38 @@
     "url": "https://www.shanghai.gov.cn/gwk/search/content/fd094faab18e4189a8b2ab78394e6886",
     "scope_note": "2025市级教育和技术指导角色；非急诊容量 / Role, not capacity",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "clinical-care",
+        "research"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "changsha-xiangya",
@@ -797,7 +1090,37 @@
     "url": "https://wjw.hunan.gov.cn/wjw/xxgk/gzdt/szdt/201507/t20150703_3652443.html",
     "scope_note": "早期授牌史料，不能认定现行称号或床位 / Not current status",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "historical",
+      "provinces": [
+        "hunan"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "dalian-dmu1",
@@ -809,7 +1132,37 @@
     "url": "https://wsjk.ln.gov.cn/wsjk/index/syxwxx/sjdwdt/E18D4B2210D342C39B58D4700859E5EE/index.shtml",
     "scope_note": "2019报告；不是当前评级 / Historical only",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "historical",
+      "provinces": [
+        "liaoning"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "shenzhen-cerebrovascular-mt",
@@ -1091,7 +1444,37 @@
     "url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
     "scope_note": "10家医院与120分别核算；历史 / Count hospitals separately from EMS; dated",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "network",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "hebei"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "cn-directory-qd",
@@ -1115,7 +1498,37 @@
     "url": "https://www.stu.edu.cn/info/1085/43146.htm",
     "scope_note": "有日期的卒中中心公告 / Dated center announcement",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "cn-directory-beijing",
@@ -1127,7 +1540,37 @@
     "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261202_4962974.html",
     "scope_note": "地图76点位，非逐条核实 / 76 mapped points, not verified individually",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "network",
+      "record_type": "program",
+      "status": "public-information",
+      "provinces": [
+        "beijing"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "cn-directory-cq",
@@ -1151,7 +1594,37 @@
     "url": "https://wjw.xlgl.gov.cn/wjw/gzdt/dtxx/2026092317111661175/index.html",
     "scope_note": "2026发布，待逐条核实 / Published 2026, not verified individually",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "network",
+      "record_type": "program",
+      "status": "public-information",
+      "provinces": [
+        "inner-mongolia"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "cn-directory-national",
@@ -1163,7 +1636,36 @@
     "url": "https://csp.bibd.org.cn/WebManage/StrokeRecognition/BaseNetwork",
     "scope_note": "筛查基地不等同救治中心 / Screening base is not acute stroke-center designation",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "network",
+      "record_type": "program",
+      "status": "public-information",
+      "provinces": [],
+      "services": [
+        "clinical-care",
+        "training"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "cn-directory-tiantan",
@@ -1199,7 +1701,38 @@
     "url": "https://www.ioh.sjtu.edu.cn/Web/Show/1452",
     "scope_note": "组织角色和研究方向 / Documents program role",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "research",
+      "record_type": "organization",
+      "status": "historical",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "research",
+        "education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "cn-directory-stroke120",
@@ -1223,7 +1756,37 @@
     "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2792371",
     "scope_note": "地区观察结果，不外推全国 / Single-district observational results",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "community",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "cn-directory-attention",
@@ -1397,7 +1960,37 @@
     "url": "https://www.gydey.cn/index.php?a=show&c=index&catid=21&id=6675&m=content",
     "scope_note": "医院报告省级三级卒中中心评估，区别于历史建设单位；不确认院区服务 / Hospital reports provincial tertiary-center assessment, not campus availability",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "guizhou"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "cn-hospital-assessment-zhangzhou",
@@ -1409,7 +2002,37 @@
     "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267507.htm",
     "scope_note": "省卫健委转载专项质管结果；非全院服务评级 / Provincial repost: specific quality-management domains, not whole-hospital rating",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "fujian"
+      ],
+      "services": [
+        "clinical-care"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "nhc-local-120-digital-pilots",
@@ -2024,7 +2647,35 @@
     "url": "https://kf.shutcm.edu.cn/_t379/4168/list.htm",
     "scope_note": "Program descriptions, not admissions or license by themselves.",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "research",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "training"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "training-uhrs-ot",
@@ -2036,7 +2687,35 @@
     "url": "https://jwc.uhrs.edu.cn/zysz/kfzyzl.htm",
     "scope_note": "Confirm current intake, practice sites, eligibility and local qualification.",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "research",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "shandong"
+      ],
+      "services": [
+        "training"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "training-moe-uhrs",
@@ -2072,7 +2751,36 @@
     "url": "https://www.carm.org.cn/jypx/tzgg/art/2026/art_c77e936ffac040998ff3f817e68c8739.html",
     "scope_note": "Historical continuing education, not licensure.",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "association",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "zhejiang"
+      ],
+      "services": [
+        "training",
+        "speech-language"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": "carm-national-organization",
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "training-carm-shanghai-speech",
@@ -2084,7 +2792,36 @@
     "url": "https://www.carm.org.cn/jypx/tzgg/art/2026/art_9fed8d814dd34038a5a7780b0508fad9.html",
     "scope_note": "Historical continuing education, not licensure.",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "association",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "training",
+        "speech-language"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": "carm-national-organization",
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "training-carm-nursing-swallow",
@@ -2096,7 +2833,36 @@
     "url": "https://www.carm.org.cn/jypx/tzgg/art/2026/art_ff29e1682adf4e75b0482de12b910a56.html",
     "scope_note": "Nursing audience; separate from the therapy cohort.",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "association",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "training",
+        "swallowing"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": "carm-national-organization",
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "training-eldercare-standard",
@@ -2861,7 +3627,7 @@
       ],
       "aliases": [],
       "pinyin": "",
-      "parent_id": null,
+      "parent_id": "west-china",
       "parent_name": null,
       "source_scope": "stroke-specific",
       "legal": {
@@ -3576,7 +4342,7 @@
       "disabilities": [],
       "aliases": [],
       "pinyin": "",
-      "parent_id": null,
+      "parent_id": "research-sysu-rehab-unit",
       "parent_name": null,
       "source_scope": "stroke-inclusive",
       "legal": {
@@ -6805,7 +7571,36 @@
     "url": "https://www.zssy.com.cn/node/14074",
     "scope_note": "Public institutional channel rather than an open research enrollment.",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "rehabilitation",
+        "swallowing"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "research-sysu-dysphagia-community",
@@ -6901,7 +7696,36 @@
     "url": "https://www.dyyy.xjtu.edu.cn/gzbsy/ksdh/nkxt/kfyxk.htm",
     "scope_note": "Hospital documents departmental and center names; no device market status inferred.",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "research",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "shaanxi"
+      ],
+      "services": [
+        "research",
+        "assistive-technology"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "research-xjtu-bci-trial",
@@ -6925,7 +7749,35 @@
     "url": "https://www.srrsh.com/departmentInfo/40",
     "scope_note": "University hospital department; not the participant enrollment site of the cited trial.",
     "checked": "2026-12-17",
-    "reuse": "link-only"
+    "reuse": "link-only",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "organization",
+      "status": "public-information",
+      "provinces": [
+        "zhejiang"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   },
   {
     "id": "research-srrsh-bci-trial",
@@ -6986,5 +7838,364 @@
     "scope_note": "2024 published trial with distinct clinical subgroup and lab affiliations. Not RICAMIS or a general recovery recommendation.",
     "checked": "2026-12-17",
     "reuse": "link-only"
+  },
+  {
+    "id": "zhejiang-foundation-identity",
+    "category": "project",
+    "title_zh": "浙江省残疾人福利基金会",
+    "title_en": "Zhejiang Foundation for Disabled Persons",
+    "jurisdiction": "浙江 / Zhejiang",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.zjfdp.org.cn/about/details",
+    "scope_note": "Operator documents regional rehabilitation and accessibility work; no specific stroke aid or current intake established.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "unverified-intake",
+      "provinces": [
+        "zhejiang"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "jiangsu-foundation-identity",
+    "category": "project",
+    "title_zh": "江苏省残疾人福利基金会",
+    "title_en": "Jiangsu Foundation for Disabled Persons",
+    "jurisdiction": "江苏 / Jiangsu",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://service.jscl.gov.cn/aboutUs.html",
+    "scope_note": "Official disability service portal describes foundation and rehabilitation/employment remit; no stroke-specific intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "unverified-intake",
+      "provinces": [
+        "jiangsu"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "fujian-foundation-identity",
+    "category": "project",
+    "title_zh": "福建省残疾人福利基金会",
+    "title_en": "Fujian Foundation for Disabled Persons",
+    "jurisdiction": "福建 / Fujian",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://mzt.fj.gov.cn/gk/xzxkgg/202612/t20261214_7265515.htm",
+    "scope_note": "Civil Affairs notice verifies registered name, code and authority for the listed action. Does not establish public fundraising or stroke-specific intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "unverified-intake",
+      "provinces": [
+        "fujian"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": "福建省残疾人福利基金会",
+        "credit_code": "53350000791756057H",
+        "registration_authority": "福建省民政厅",
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": "https://mzt.fj.gov.cn/gk/xzxkgg/202612/t20261214_7265515.htm"
+      }
+    }
+  },
+  {
+    "id": "shanghai-foundation-identity",
+    "category": "project",
+    "title_zh": "上海市残疾人福利基金会",
+    "title_en": "Shanghai Foundation for Disabled Persons",
+    "jurisdiction": "上海 / Shanghai",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.shdpf.org.cn/shscjrfljjh/cn/jgjs/index.html",
+    "scope_note": "Operator's institutional profile only; no current stroke application verified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "unverified-intake",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "guangdong-foundation-charter",
+    "category": "project",
+    "title_zh": "广东省残疾人公益基金会",
+    "title_en": "Guangdong Public Welfare Foundation for Disabled Persons",
+    "jurisdiction": "广东 / Guangdong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.gdfdp.org.cn/pages/about.asp?classid=58&id=28&prosortbig=2",
+    "scope_note": "Charter includes rehabilitation and employment assistance; verify specific program before referral.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "organization",
+      "status": "unverified-intake",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "carm-national-organization",
+    "category": "project",
+    "title_zh": "中国康复医学会",
+    "title_en": "Chinese Association of Rehabilitation Medicine",
+    "jurisdiction": "全国 / Mainland China",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.carm.org.cn/gywm/",
+    "scope_note": "National nonprofit academic society for rehabilitation and professional education; not a patient service.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "directory": {
+      "kind": "association",
+      "record_type": "organization",
+      "status": "unverified-intake",
+      "provinces": [],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "cncard-national-organization",
+    "category": "project",
+    "title_zh": "中国残疾人康复协会",
+    "title_en": "China Association of Rehabilitation of Disabled Persons",
+    "jurisdiction": "全国 / Mainland China",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.cncard.org.cn/",
+    "scope_note": "National rehabilitation association with professional and public education programs; no direct adult stroke intake inferred.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "directory": {
+      "kind": "association",
+      "record_type": "organization",
+      "status": "unverified-intake",
+      "provinces": [],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "changde-stroke-psychiatric-charity",
+    "category": "project",
+    "title_zh": "常德市慈善总会常安康卒中康复援助",
+    "title_en": "Changde Chang An Kang stroke rehabilitation aid",
+    "jurisdiction": "湖南 / Hunan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://mzj.changde.gov.cn/mzdt/tzgg/content_910394",
+    "scope_note": "Historical specific stroke and psychiatric rehabilitation assistance documented by Civil Affairs. No current intake verified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "directory": {
+      "kind": "foundation",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "hunan"
+      ],
+      "services": [
+        "rehabilitation",
+        "financial-assistance"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shanghai-physical-disability-association",
+    "category": "project",
+    "title_zh": "上海市肢残人协会",
+    "title_en": "Shanghai Association of Persons with Physical Disabilities",
+    "jurisdiction": "上海 / Shanghai",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://shdpf.org.cn/clwz/clwz/xh/shszcrxh/xhzc/index.html",
+    "scope_note": "Official charter on representation and rights; not a stroke treatment or assistance intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "directory": {
+      "kind": "association",
+      "record_type": "organization",
+      "status": "unverified-intake",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   }
 ]
