@@ -14,6 +14,10 @@ We are building plain-language resources in **Simplified Chinese and English**, 
 
 **从演讲或二维码来到这里？ / Here from the talk or a QR code?** [从一件小事开始 / Start with one contribution](START-HERE.md).
 
+## 新专题 / New topic directories
+
+[老年科技与产品 / Ageing and devices](hardware/elder-care/README.md) · [开源工具 / Open tools](research/open-tools/README.md) · [研究数据 / Datasets](research/datasets/README.md) · [公益与社区 / Community](community/README.md) · [参与和合作 / Get involved](GET_INVOLVED.md)
+
 ## 从这里开始 / Start here
 
 1. **[急救响应 / Emergency response](emergency/README.md)**

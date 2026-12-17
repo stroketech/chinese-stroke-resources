@@ -19,3 +19,5 @@ This bilingual public resource from Stroke Technology is free to read without in
 
 **不要上传病历、处方、照片、联系方式或填好的清单。** 医疗和翻译内容仍需独立审阅。这不是实时转诊或个体诊疗服务。  
 **Do not upload patient records, prescriptions, photos, contact details or completed checklists.** Medical and language review are still required. This is not a dispatch or clinical service.
+
+[公益与社区资源 / Community and nonprofit resources](community/README.md) · [智慧养老与辅具 / Elder-care technology and assistive products](hardware/elder-care/README.md) · [完整参与指南 / Get involved](GET_INVOLVED.md)

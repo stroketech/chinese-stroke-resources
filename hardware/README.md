@@ -11,3 +11,6 @@
 Open does not mean safe or approved. Record version, exact model, intended use and setting, upstream source, available CAD/BOM/firmware and license for each, evidence stage, risks and maintenance. Distinguish concepts, prototypes, nonclinical demonstrations, human feasibility, comparative clinical evidence and regulatory records. No patient data, homemade human trials, clinical endorsements or inferred insurance coverage.
 
 [硬件提交通道 / Hardware issue form](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=hardware-source.yml) · [辅助产品 / Assistive products](../guides/hardware.md) · [应用 / Apps](../guides/technology.md)
+
+- [智慧养老、居家康复与设备 / Ageing technology and home products](elder-care/README.md)
+- [开放研究工具 / Open research tooling](../research/open-tools/README.md)

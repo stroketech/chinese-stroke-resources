@@ -47,3 +47,6 @@ git diff --check
 ```
 
 Check the exact changed links and both languages manually before publishing. If hosted CI becomes necessary for a future code change, first agree on a narrowly scoped, budgeted check instead of an automatic matrix or repeated reruns.
+
+
+For [dataset/tool or community/partnership submissions](GET_INVOLVED.md), keep repository licenses, data-use terms, device approval and clinical outcomes as separate fields. Preserve current/candidate status and only include publicly authorized organizational contact channels.

@@ -1,0 +1,92 @@
+[
+  {
+    "track": "signal",
+    "name": "BrainFlow",
+    "url": "https://github.com/brainflow-dev/brainflow",
+    "language_or_region": "国际 / International",
+    "license_note": "MIT core per upstream; separate third-party notices",
+    "scope_note": "信号采集 SDK / Biosignal SDK; not a diagnostic tool",
+    "checked": "2026-12-17"
+  },
+  {
+    "track": "signal",
+    "name": "MNE-Python",
+    "url": "https://github.com/mne-tools/mne-python",
+    "language_or_region": "国际 / International",
+    "license_note": "BSD-3-Clause",
+    "scope_note": "研究分析与复现 / Research analysis; no device approval",
+    "checked": "2026-12-17"
+  },
+  {
+    "track": "movement",
+    "name": "OpenSim Core",
+    "url": "https://github.com/opensim-org/opensim-core",
+    "language_or_region": "国际 / International",
+    "license_note": "Apache-2.0",
+    "scope_note": "运动生物力学仿真 / Biomechanics and simulation; validate models separately",
+    "checked": "2026-12-17"
+  },
+  {
+    "track": "movement",
+    "name": "OpenCap",
+    "url": "https://github.com/opencap-org/opencap-core",
+    "language_or_region": "国际 / International",
+    "license_note": "Component terms; verify exact release before use",
+    "scope_note": "处理流程；云端服务与源码不同 / Processing pipeline; service and source rights differ",
+    "checked": "2026-12-17"
+  },
+  {
+    "track": "movement",
+    "name": "MediaPipe",
+    "url": "https://github.com/google-ai-edge/mediapipe",
+    "language_or_region": "国际 / International",
+    "license_note": "Apache-2.0 repository; verify model terms",
+    "scope_note": "姿态或手部感知原型 / Camera-based hand or pose research, not exercise clearance",
+    "checked": "2026-12-17"
+  },
+  {
+    "track": "robotics",
+    "name": "ROS 2",
+    "url": "https://github.com/ros2/ros2",
+    "language_or_region": "国际 / International",
+    "license_note": "Meta-repository; per package",
+    "scope_note": "机器人软件生态 / Robotics tooling, not a safety controller",
+    "checked": "2026-12-17"
+  },
+  {
+    "track": "communication",
+    "name": "Cboard",
+    "url": "https://github.com/cboard-org/cboard",
+    "language_or_region": "国际 / International",
+    "license_note": "GPL v3 as upstream states; symbols/voices separate",
+    "scope_note": "辅助沟通软件；普通话语音、符号和卒中适配需核验 / AAC; verify Mandarin voices, symbols and stroke fit",
+    "checked": "2026-12-17"
+  },
+  {
+    "track": "rehab-learning",
+    "name": "RehabTrainerHub",
+    "url": "https://github.com/ian030590/RehabTrainerHub",
+    "language_or_region": "繁体中文与英文 / Traditional Chinese and English",
+    "license_note": "AGPL-3.0-only for original source; other assets not inferred",
+    "scope_note": "居家活动档案与游戏，非卒中临床验证 / Browser practice archive; not clinical proof",
+    "checked": "2026-12-17"
+  },
+  {
+    "track": "accessible-input",
+    "name": "Open Wobble Switch",
+    "url": "https://github.com/makersmakingchange/Open-Wobble-Switch",
+    "language_or_region": "加拿大 / Canada",
+    "license_note": "Check design and documentation license per artifact",
+    "scope_note": "非紧急辅助输入 / Accessible input, not an emergency alarm",
+    "checked": "2026-12-17"
+  },
+  {
+    "track": "education",
+    "name": "Awesome EEG Learning",
+    "url": "https://github.com/ZHMM1216/awesome-eeg-learning",
+    "language_or_region": "简体中文 / Simplified Chinese",
+    "license_note": "MIT repository; referenced datasets have independent terms",
+    "scope_note": "中文教育线索 / Educational examples; no clinical performance claim",
+    "checked": "2026-12-17"
+  }
+]
