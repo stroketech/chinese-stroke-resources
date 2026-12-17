@@ -1,4 +1,5 @@
 """Generate a portable, source-only bilingual resource directory. No dependencies."""
+from site_brand import BRAND_STYLE, page_metadata, socials_and_products
 import datetime as dt
 import html
 import json
@@ -114,7 +115,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     nav = tr(lang,"资源","Resources")
     return f'''<!doctype html><html lang="{"en" if en else "zh-CN"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
     <link rel="canonical" href="{DOMAIN}{loc(lang,suffix)}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}{loc("zh",suffix)}"><link rel="alternate" hreflang="en" href="{DOMAIN}{loc("en",suffix)}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{loc("zh",suffix)}">{'<meta name="robots" content="noindex,follow">' if province or (category and len(rows)<3) else ""}
-    <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Chinese Stroke Resources"><meta property="og:url" content="{DOMAIN}{loc(lang,suffix)}"><meta property="og:locale" content="{"en_US" if en else "zh_CN"}"><meta name="twitter:card" content="summary">
+    {page_metadata(lang,title,desc,DOMAIN+loc(lang,suffix),collection=True)}{BRAND_STYLE}
     <meta name="theme-color" content="#0e3134"><link rel="icon" type="image/png" href="/assets/stroke-technology-icon.png"><link rel="apple-touch-icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/search.js" defer></script></head><body>
     <a class="skip" href="#main">{tr(lang,"跳到内容","Skip to content")}</a>
     <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
@@ -131,7 +132,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     <noscript><p>{tr(lang,"无需 JavaScript 即可浏览所有来源。","All sources are available without JavaScript.")}</p></noscript>
     <div class="source-grid">{cards}</div>{f'<p>{tr(lang,"目前暂无明确归属的来源，请贡献可核实的地方公开资料。","No explicitly assigned sources yet. Help contribute verifiable public local references.")}</p>' if province and not rows else ""}<p><a href="/data/sources.json">{tr(lang,"下载来源 JSON（仅链接）","Download source JSON (link-only)")}</a></p></section>
     <section class="contribute" id="contribute"><h2>{tr(lang,"一起建设中文卒中资源库","Help build this resource library")}</h2><p>{tr(lang,"欢迎翻译、临床审阅、目录核实、无障碍与软件贡献。不要上传病历、照片、处方、联系方式或其他个人信息。","Contribute translation, clinical review, source verification, accessibility or software. Never upload patient records, photos, prescriptions, contact details or other personal information.")}</p><div class="hero-actions"><a class="primary" href="{loc(lang,'contribute/')}">{tr(lang,"开始贡献","Start contributing")}</a><a class="secondary" href="{REPO}/issues">{tr(lang,"查看开放任务","Open issues")}</a><a class="secondary" href="{REPO}/issues/new/choose">{tr(lang,"提交资源","Submit resource")}</a></div></section></main>
-    <footer class="shell"><a class="footer-brand" href="https://www.stroke.technology/"><img src="/assets/stroke-technology-icon.png" alt="" width="28" height="28"><span>Stroke <b>Technology</b></span></a><p>{tr(lang,"Stroke Technology 发起的公益项目。链接保留原始权利；核查日期不代表目前服务、资格或临床认可。","A public-good project from Stroke Technology. Linked assets retain their rights; check dates do not guarantee current service, eligibility or clinical endorsement.")}</p><a href="{loc(lang,'contribute/')}">{tr(lang,"贡献指南","Contribution guide")}</a> · <a href="{REPO}">GitHub</a></footer></body></html>'''
+    <footer class="shell"><a class="footer-brand" href="https://www.stroke.technology/"><img src="/assets/stroke-technology-icon.png" alt="" width="28" height="28"><span>Stroke <b>Technology</b></span></a><p>{tr(lang,"Stroke Technology 发起的公益项目。链接保留原始权利；核查日期不代表目前服务、资格或临床认可。","A public-good project from Stroke Technology. Linked assets retain their rights; check dates do not guarantee current service, eligibility or clinical endorsement.")}</p><a href="{loc(lang,'contribute/')}">{tr(lang,"贡献指南","Contribution guide")}</a> · <a href="{REPO}">GitHub</a>{socials_and_products(lang)}</footer></body></html>'''
 
 def build():
     rows = validate(json.loads((ROOT / "catalog/sources.json").read_text(encoding="utf-8")))
@@ -151,7 +152,7 @@ def build():
             path = OUT / loc(lang, f"provinces/{province}/").strip("/") / "index.html"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(render(rows, lang, province=province, ledger=ledger), encoding="utf-8")
-    for file in ("style.css", "search.js"):
+    for file in ("style.css", "search.js", "site-brand.css"):
         shutil.copyfile(ROOT / "web" / file, OUT / "assets" / file)
     shutil.copyfile(ROOT / "web" / "brand" / "stroke-technology-icon.png", OUT / "assets" / "stroke-technology-icon.png")
     (OUT / "data/sources.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
