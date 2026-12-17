@@ -12,6 +12,7 @@ from xml.sax.saxutils import escape as xml_escape
 import contribute
 import lite
 import next_steps
+import benefits_page
 from geography import PROVINCES, province_ids, read_ledger, export
 import builders
 import organizations
@@ -112,6 +113,9 @@ def render(rows, lang, category=None, province=None, ledger=None):
     builder_label = tr(lang, "开发者指南", "Builder guide")
     builder_card = f'<a class="guide" href="{loc(lang, "builders/")}"><span>{builder_label}</span><span aria-hidden="true">→</span></a>'
     guide_cards = f'<a class="guide" href="{loc(lang,next_steps.PATH)}"><span>{tr(lang,"出院后下一步","After discharge: next steps")}</span><span aria-hidden="true">→</span></a>' + builder_card + "".join(f'<a class="guide" href="{REPO}/blob/main/{p}"><span>{esc((zh,eng)[i])}</span><span aria-hidden="true">↗</span></a>' for zh,eng,p in GUIDES)
+    benefit_entry = ""
+    if category == "benefits" or (not category and not province):
+        benefit_entry = f'<section aria-label="{tr(lang,"卒中福利与照护支持","Stroke benefits and caregiver support")}"><a class="guide" href="{loc(lang,benefits_page.PATH)}"><span>{tr(lang,"查询卒中补贴、医保与照护者支持","Find stroke benefits, insurance and caregiver support")}</span><span aria-hidden="true">→</span></a></section>'
     cards = "".join(source_card(r,lang) for r in rows)
     nav = tr(lang,"资源","Resources")
     return f'''<!doctype html><html lang="{"en" if en else "zh-CN"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
@@ -124,6 +128,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     <main id="main" class="shell">
     <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions">{f'<a class="primary" href="{loc(lang,next_steps.PATH)}">{tr(lang,"出院后下一步","After discharge: next steps")}</a>' if not province and not category else ""}<a class="{"secondary" if not province and not category else "primary"}" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a><a class="secondary" href="{loc(lang,'organizations/')}">{tr(lang,"机构与公益","Organizations")}</a><a class="secondary builder-link" href="{loc(lang,'builders/')}">{builder_label}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
     {current_coverage}
+    {benefit_entry}
     <section id="provinces"><div class="section-heading"><h2>{tr(lang,"按省级地区浏览","Browse mainland regions")}</h2><p>{tr(lang,"31 个省级地区，数字为当前明确归属的目录来源数；零表示尚未收录，不表示没有服务。","31 mainland jurisdictions. Counts reflect explicitly assigned catalog sources; zero means not listed here, not absence of services.")}</p></div><details {"open" if not province and not category else ""}><summary>{tr(lang,"查看全部省级地区","Show all province-level regions")}</summary><div class="guide-grid province-grid">{province_links}</div></details></section>
     <section id="guides"><div class="section-heading"><h2>{tr(lang,"按主题浏览","Browse by topic")}</h2><p>{tr(lang,"指南在 GitHub 上阅读，保留草稿与审阅状态。","Read the original GitHub guides, including draft and review status.")}</p></div><div class="guide-grid">{guide_cards}</div></section>
     <section aria-label="{tr(lang,"资源分类","Resource categories")}"><div class="section-heading"><h2>{tr(lang,"资源分类","Resource categories")}</h2><p><a href="{loc(lang)}#resources">{tr(lang,"查看全部来源","View all sources")}</a></p></div><div class="guide-grid">{category_links}</div></section><section id="resources"><div class="section-heading"><h2>{tr(lang,"查找来源","Find sources")}</h2><p>{tr(lang,"目录仅供参考，不用于急救转诊、诊断或个体治疗。","Directory for reference only, not emergency routing, diagnosis or individual treatment.")}</p></div>
@@ -169,6 +174,9 @@ def build():
     benefits = json.loads((ROOT / "guides/benefits/local-pathways.json").read_text(encoding="utf-8"))
     urls += next_steps.build(OUT, rows, benefits["rows"])
     shutil.copyfile(ROOT / "web/next-steps.css", OUT / "assets/next-steps.css")
+    benefit_routes = json.loads((ROOT / "guides/benefits/caregiver-survivor-routes.json").read_text(encoding="utf-8"))
+    urls += benefits_page.build(OUT, benefit_routes, rows)
+    shutil.copyfile(ROOT / "web/benefits.css", OUT / "assets/benefits.css")
     org_indexing = os.environ.get("VERCEL_ENV") == "production" and os.environ.get("CHINA_STROKE_ALLOW_INDEXING") == "1"
     urls += organizations.build(OUT, rows, indexable=org_indexing)
     for file in ("organizations.css", "organizations.js"):
