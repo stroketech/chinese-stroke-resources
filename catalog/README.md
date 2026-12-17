@@ -1,6 +1,6 @@
 # 可信来源索引 / Source catalog
 
-57 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+67 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
 
 ## 识别与科普 / Recognition
 
@@ -30,6 +30,12 @@
 
 ## 医疗机构与转诊网络 / Care and networks
 
+- [北京大学第三医院卒中中心 / Peking University Third Hospital stroke centre](https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202610/t20261030_4924332.html) · **北京 / Beijing** · 卫健委报道 / official accreditation announcement. 2026年10月认证公告；不代表实时能力 / Oct 2026 announcement, not capacity.
+- [北京世纪坛医院卒中中心 / Beijing Shijitan Hospital stroke centre](https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202606/t20260623_4712279.html) · **北京 / Beijing** · 卫健委报道 / official accreditation announcement. 2026年6月认证公告；非转诊保证 / June 2026 announcement, not a referral.
+- [南京鼓楼医院卒中中心 / Nanjing Drum Tower Hospital stroke centre](https://wjw.nanjing.gov.cn/gzdt/202508/t20250818_5629512.html) · **南京 / Nanjing** · 卫健委报道 / official accreditation announcement. 2025年认证公告；到诊由当地急救安排 / Historical announcement.
+- [上海市脑卒中预防与救治中心（华山医院） / Shanghai stroke prevention and treatment center (Huashan)](https://www.shanghai.gov.cn/gwk/search/content/fd094faab18e4189a8b2ab78394e6886) · **上海 / Shanghai** · 卫健委通知 / municipal health notice. 2025市级教育和技术指导角色；非急诊容量 / Role, not capacity.
+- [中南大学湘雅医院：历史中心公告 / Central South University Xiangya Hospital: historical announcement](https://wjw.hunan.gov.cn/wjw/xxgk/gzdt/szdt/201507/t20150703_3652443.html) · **长沙 / Changsha** · 卫健委历史公告 / historical authority report. 早期授牌史料，不能认定现行称号或床位 / Not current status.
+- [大连医科大学附属第一医院：历史中心公告 / First Affiliated Hospital of Dalian Medical University: historical notice](https://wsjk.ln.gov.cn/wsjk/index/syxwxx/sjdwdt/E18D4B2210D342C39B58D4700859E5EE/index.shtml) · **大连 / Dalian** · 卫健委历史公告 / historical authority report. 2019报告；不是当前评级 / Historical only.
 - [全国卒中急救地图 / National stroke emergency map](https://ditu.chinasdc.cn/) · **全国 / Mainland China** · 项目目录 / network directory. 非实时容量；急症由120调度 / Not live capacity.
 - [国家卫健委：卒中中心建设与管理（2026） / NHC stroke centre standards (2026)](https://www.nhc.gov.cn/yzygj/c100067/202607/24e8f36fdb2a4248864fa80eff5b800c.shtml) · **全国 / Mainland China** · 机构标准 / institutional guidance. 机构规范，非个人资质 / Not personal certification.
 - [深圳市急救中心：120网络 / Shenzhen Emergency Centre 120 network](https://wjw.sz.gov.cn/szsjjzx/jggk_161338/120wl/) · **深圳 / Shenzhen** · 官方目录 / official directory. 急救站点不等于卒中中心 / EMS site ≠ stroke centre.
@@ -44,6 +50,8 @@
 
 ## 医保与支持 / Benefits
 
+- [深圳脑血管疾病后遗症门诊特定病种政策 / Shenzhen special outpatient recognition for cerebrovascular sequelae](https://hsa.sz.gov.cn/zwgk/zcfgjzcjd/gfxwj/content/post_10862122.html) · **深圳 / Shenzhen** · 医保政策 / municipal insurance policy. 附表与第三、第五条结合；核实资格和支付项目 / Type 2 route, individual eligibility not implied.
+- [深圳门诊特定病种定点机构名单 / Shenzhen designated outpatient facilities roster](https://www.sz.gov.cn/ztfw/shbz/wyc_183997/ylbx_184001/content/post_13032225.html) · **深圳 / Shenzhen** · 政府名单入口 / official roster. 2026-09-30 名单入口；未逐条核查附表 / Refer to actual roster.
 - [国家医保局：2025年医保公报 / NHSA: 2025 insurance bulletin](https://www.nhsa.gov.cn/art/2026/7/16/art_7_21451.html) · **全国 / Mainland China** · 官方统计 / official bulletin. 参保率不是康复报销率 / Enrollment ≠ reimbursement.
 - [国家政务服务平台：异地就医 / National cross-region care portal](https://gjzwfw.www.gov.cn/col/col857/index.html) · **全国 / Mainland China** · 官方办事 / official service. 按参保地和就医地规则核实 / Confirm both regions.
 - [深圳医保就医管理办法 / Shenzhen basic insurance care administration](https://www.sz.gov.cn/zfgb/2023/gb1315/content/post_11084023.html) · **深圳 / Shenzhen** · 地方规则 / municipal policy. 核对最新条款、定点和项目 / Current rules needed.
@@ -54,6 +62,8 @@
 
 ## 职业培训 / Professional training
 
+- [深圳2027卫生专业技术资格考试通知 / Shenzhen 2027 technical qualification verification notice](https://hrss.sz.gov.cn/xxgk/qtxx/tzgg/content/post_13093961.html) · **深圳 / Shenzhen** · 考试公告 / exam notice. 12月2–15网上报名已过；咨询下一次正式公告 / This window has passed.
+- [2027卫生考试专业目录：康复 / 2027 health professional exam specialty catalogue](https://wjw.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/rsgl/202612/P020261215600417094566.pdf#page=15) · **全国 / Mainland China** · 官方目录 / exam table. 107、209和381，不是医师执照 / Technical categories, not medical licensure.
 - [中华人民共和国医师法 / Physicians Law](https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html) · **全国 / Mainland China** · 法律 / law. 资格和执业注册 / Qualification and registration.
 - [医师执业注册管理办法（更新） / Physician registration rules](https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/202608/t20260819_538650.html) · **全国 / Mainland China** · 规则 / regulation. 请核对生效日与执业范围 / Check effective date and scope.
 - [住院医师规范化培训：康复医学 / Rehabilitation medicine residency standards](https://it.wchscu.cn/byh/upload/files/2025/6/977d8429e6ddf10.pdf#page=135) · **全国 / Mainland China** · 培训标准 / residency. 培训不替代注册 / Training ≠ licence.

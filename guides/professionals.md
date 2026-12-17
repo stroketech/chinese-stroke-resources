@@ -12,3 +12,6 @@ A pathway map, not a licence or employment determination. Verify local admission
 | 科普与志愿者 / Public educator or volunteer | [红手环](https://www.csa-stroke.com/a1421.html) is a public education route, not clinical qualification. Help with language, preparedness and resource navigation; do not assess, prescribe or coach clinical procedures. |
 
 词汇 / Terms: 言语 speech; 语言 language; 认知沟通 cognitive-communication; 辅助沟通 augmentative and alternative communication; 吞咽 swallowing. Confirm local clinical titles rather than mechanically mapping U.S./UK credentials.
+
+### 近期深圳考试提醒 / Recent Shenzhen examination notice
+The [2027 Shenzhen notice](https://hrss.sz.gov.cn/xxgk/qtxx/tzgg/content/post_13093961.html) gives the local verification route. The Dec 2–15 online filing period is past; consult the next official window instead of treating this page as an open application. The [national specialty catalogue](https://wjw.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/rsgl/202612/P020261215600417094566.pdf#page=15) identifies the rehabilitation-therapy technical codes separately from physician licensing.

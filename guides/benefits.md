@@ -15,3 +15,8 @@ Basic medical insurance enrollment around 95% at end-2025 does not mean 95% of c
 
 预算时把医疗、康复、辅具、交通、照护时间和自付费用分开记。记录发布日期、生效日期和经办渠道。我们不代申请，也不收集证件或医疗数据。  
 Separate treatment, rehab, equipment, transport and caregiver time. Record policy dates. No applications or identifiable documents through this project.
+
+### 深圳可问的具体问题 / One practical Shenzhen question
+“我可以在哪里咨询脑血管疾病后遗症的门诊特定病种认定？哪些项目属于医保支付范围？” 该市[政策](https://hsa.sz.gov.cn/zwgk/zcfgjzcjd/gfxwj/content/post_10862122.html)列出脑血管疾病后遗症为二类门诊特定病种。认定机构、实际治疗机构和可支付项目要分别确认。可先查[定点名单入口](https://www.sz.gov.cn/ztfw/shbz/wyc_183997/ylbx_184001/content/post_13032225.html)。
+
+“Where can I ask about recognition under the special outpatient program for lasting effects of cerebrovascular disease, and which services are eligible for payment?” Shenzhen lists this as a Type 2 outpatient condition. Check the designated recognition site, designated treatment site and covered items separately. Neither listing nor hospital discharge establishes eligibility.

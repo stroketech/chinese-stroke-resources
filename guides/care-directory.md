@@ -16,3 +16,8 @@ This is not a best-hospital list. EMS can route a suspected stroke. Public pages
 4. 医保、设备和往返交通各如何核实？ / How do we separately check coverage, equipment and transport?
 
 [更多带来源的目录 / More sourced entries](../catalog/README.md)
+
+### 跨城示例和查找范围 / Regional examples
+The [national stroke map](https://ditu.chinasdc.cn/) is for discovery and has a Shenzhen selector. The Shenzhen 120 site lists dispatch-network sites; the [designated insurance facilities list](https://www.sz.gov.cn/ztfw/shbz/wyc_183997/ylbx_184001/content/post_13032225.html) is for outpatient benefit verification, not a stroke centre or rehabilitation roster. Rehab capability needs a current provider source.
+
+[北医三院](https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202610/t20261030_4924332.html) and [北京世纪坛医院](https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202606/t20260623_4712279.html) have 2026 accreditation notices; [南京鼓楼医院](https://wjw.nanjing.gov.cn/gzdt/202508/t20250818_5629512.html) has a 2025 notice. [上海华山医院](https://www.shanghai.gov.cn/gwk/search/content/fd094faab18e4189a8b2ab78394e6886) is identified in municipal coordination guidance. Historic source records for Changsha and Dalian are in the catalog. 打急救电话时不要用这些名单自行判断到哪家医院。 Do not use these examples to override emergency dispatch.
