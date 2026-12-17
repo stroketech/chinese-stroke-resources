@@ -15,6 +15,8 @@ Pick one verifiable contribution. Do not post medical records, photos, contact d
 
 [数据或工具 / Dataset or tool](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=dataset-or-tool.yml) · [医院、社区或合作 / Directory or partnership](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=community-or-partnership.yml) · [All contribution paths](CONTRIBUTING.md)
 
+[按角色找资源 / Stakeholder pathways](guides/stakeholder-pathways.md) · [机构与项目图谱 / Major players](community/major-players.md) · [公益机构与境外合作核查 / Charity and international collaboration](community/nonprofit-and-collaboration-law.md)
+
 ## 职业、科普与服务地图 / Career, awareness and access contributions
 
 - Share a public, dated recruitment or training notice with role, place and prerequisites, or verify one adult rehabilitation or community referral route without contacting patients. [地方查询 / Local lookup](careers/institutions/README.md).
