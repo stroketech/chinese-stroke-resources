@@ -1,6 +1,15 @@
 # 可信来源索引 / Source catalog
 
-102 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+108 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+
+## 吞咽与医疗机构补充 / Swallowing and facility addendum
+
+- [国家卫健委：成人脑卒中食养指南 / NHC adult stroke nutrition guidance 2026](https://www.nhc.gov.cn/sps/c100087/202604/a69d2fce21e040dc96cbc40b923a06d3.shtml) · 附录6使用独立分类；不可自行换算 / Appendix 6 is not an IDDSI crosswalk.
+- [IDDSI 2.2 简体中文框架 / IDDSI v2.2 Simplified Chinese definitions](https://www.iddsi.org/images/Publications-Resources/DetailedDefnTestMethods/ChineseSimplified/V2-2DetailedDefinitionsChineseSimpApril2026.PDF) · 技术术语；非个体临床方案 / Terminology, not an individual plan.
+- [国家卫健委：康复医学附条件注册解读 / NHC conditional rehabilitation physician scope explanation](https://www.nhc.gov.cn/yzygj/c100067/202611/1172c97faab2482b9e4522cc382bd7d7.shtml) · 已注册医师的有条件增项，不是治疗师考试 / Conditional addition for existing clinical physicians, not therapist credentialing.
+- [开阳县人民医院评估 / Assessment record: Kaiyang County People’s Hospital](https://www.kaiyang.gov.cn/xwzx/bmdt/202609/t20260916_90878040.html) · 县卫健局公布通过二级卒中中心评估 / County health bureau reports provincial secondary-center assessment.
+- [贵州医科大学第二附属医院评估 / Assessment record: Second Affiliated Hospital of Guizhou Medical University](https://www.gydey.cn/index.php?a=show&c=index&catid=21&id=6675&m=content) · 医院报告省级三级卒中中心评估，区别于历史建设单位；不确认院区服务 / Hospital reports provincial tertiary-center assessment, not campus availability.
+- [漳州市医院评估 / Assessment record: Zhangzhou Municipal Hospital](https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267507.htm) · 省卫健委转载专项质管结果；非全院服务评级 / Provincial repost: specific quality-management domains, not whole-hospital rating.
 
 ## 大陆名录扩展 / Mainland directory evidence
 

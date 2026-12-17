@@ -17,7 +17,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 江苏 / Jiangsu | 0 | Existing guide; confirm provincial roster |
 | 浙江 / Zhejiang | 0 | Prioritize provincial roster |
 | 安徽 / Anhui | 1 | Dated evidence added; reconcile current roster |
-| 福建 / Fujian | 0 | Prevention and awareness guides only; roster needed |
+| 福建 / Fujian | 1 | Dated quality assessment only; provincial roster needed |
 | 江西 / Jiangxi | 0 | 待查 / Not yet verified in this batch |
 | 山东 / Shandong | 4 | Dated evidence added; reconcile current roster |
 | 河南 / Henan | 0 | Nanyang launch; extract named list |
@@ -28,7 +28,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 海南 / Hainan | 0 | 待查 / Not yet verified in this batch |
 | 重庆 / Chongqing | 0 | 80-center total; find public name-level attachment |
 | 四川 / Sichuan | 0 | Existing guide; find province / prefecture rosters |
-| 贵州 / Guizhou | 0 | 待查 / Not yet verified in this batch |
+| 贵州 / Guizhou | 2 | Dated secondary and tertiary assessments; current roster needed |
 | 云南 / Yunnan | 0 | 待查 / Not yet verified in this batch |
 | 西藏 / Tibet | 0 | 待查 / Not yet verified in this batch |
 | 陕西 / Shaanxi | 0 | 待查 / Not yet verified in this batch |

@@ -2,8 +2,8 @@
 
 **疑似卒中立即拨打 120。此目录不是实时导航。 / Call 120 for suspected stroke. This is not a live routing directory.**
 
-本批逐条收录 16 家有名称和出处的机构。名单年份与当前能力不同，建设单位也不等于正式授牌。本页数目不含下表仅公布总数的点位。  
-This batch documents 16 named facilities with dated evidence. A development site is not a designated center. Network totals below are not counted as named records. No current hours, beds, thrombectomy or referral availability is implied. The [existing care directory](../../guides/care-directory.md) remains available.
+本批逐条收录 19 家有名称和出处的机构。名单年份与当前能力不同，建设单位也不等于正式授牌。本页数目不含下表仅公布总数的点位。  
+This batch documents 19 named facilities with dated evidence. A development site is not a designated center. Network totals below are not counted as named records. No current hours, beds, thrombectomy or referral availability is implied. The [existing care directory](../../guides/care-directory.md) remains available.
 
 | 省市 / Area | 机构 / Hospital | 证据与时间 / Dated evidence |
 | --- | --- | --- |
@@ -23,6 +23,14 @@ This batch documents 16 named facilities with dated evidence. A development site
 | 山东 · 青岛 | 青岛市中心医院 / Qingdao Central Hospital | [2020: 历史建设单位 / historical development site, not designation](https://www.xihaian.gov.cn/ztzl/sydw/ylws/yy/rmyy/zzbs/zdyjpt/202409/t20240927_8325741.shtml) |
 | 广东 · 汕头 | 汕头大学医学院第二附属医院 / Second Affiliated Hospital of Shantou University Medical College | [2025: 有日期的认证公告 / dated designation announcement](https://www.stu.edu.cn/info/1085/43146.htm) |
 | 安徽 · 合肥 | 中国科学技术大学附属第一医院（安徽省立医院） / First Affiliated Hospital of USTC (Anhui Provincial Hospital) | [2022: 论文明确列出卒中中心 / stroke-center affiliation in trial, historical](https://pubmed.ncbi.nlm.nih.gov/36239644/) |
+
+### 贵州和福建补充 / Guizhou and Fujian addendum
+
+| 地区 / Area | 机构 / Hospital | 日期和证据 / Date and evidence |
+| --- | --- | --- |
+| 贵州 · 开阳 | 开阳县人民医院 / Kaiyang County People’s Hospital | [2026-09-17](https://www.kaiyang.gov.cn/xwzx/bmdt/202609/t20260916_90878040.html) · 县卫健局公布通过二级卒中中心评估 / County health bureau reports provincial secondary-center assessment |
+| 贵州 · 凯里 | 贵州医科大学第二附属医院 / Second Affiliated Hospital of Guizhou Medical University | [2026-09-11](https://www.gydey.cn/index.php?a=show&c=index&catid=21&id=6675&m=content) · 医院报告省级三级卒中中心评估，区别于历史建设单位；不确认院区服务 / Hospital reports provincial tertiary-center assessment, not campus availability |
+| 福建 · 漳州 | 漳州市医院 / Zhangzhou Municipal Hospital | [2026-12-16](https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267507.htm) · 省卫健委转载专项质管结果；非全院服务评级 / Provincial repost: specific quality-management domains, not whole-hospital rating |
 
 ## 地图与名单线索 / Roster leads
 

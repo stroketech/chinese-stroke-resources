@@ -1222,5 +1222,77 @@
     "scope_note": "颈段脊髓损伤，不是卒中适应证 / Cervical spinal cord injury indication, not stroke",
     "checked": "2026-12-17",
     "reuse": "link-only"
+  },
+  {
+    "id": "nhc-stroke-nutrition-2026",
+    "category": "rehab",
+    "title_zh": "国家卫健委：成人脑卒中食养指南",
+    "title_en": "NHC adult stroke nutrition guidance 2026",
+    "jurisdiction": "全国 / Mainland China",
+    "evidence_type": "政府指南 / national guidance",
+    "url": "https://www.nhc.gov.cn/sps/c100087/202604/a69d2fce21e040dc96cbc40b923a06d3.shtml",
+    "scope_note": "附录6使用独立分类；不可自行换算 / Appendix 6 is not an IDDSI crosswalk",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "iddsi-zh-simplified-22",
+    "category": "rehab",
+    "title_zh": "IDDSI 2.2 简体中文框架",
+    "title_en": "IDDSI v2.2 Simplified Chinese definitions",
+    "jurisdiction": "全球 / Global",
+    "evidence_type": "标准发布方 / framework publisher",
+    "url": "https://www.iddsi.org/images/Publications-Resources/DetailedDefnTestMethods/ChineseSimplified/V2-2DetailedDefinitionsChineseSimpApril2026.PDF",
+    "scope_note": "技术术语；非个体临床方案 / Terminology, not an individual plan",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "nhc-rehab-physician-scope-2026",
+    "category": "training",
+    "title_zh": "国家卫健委：康复医学附条件注册解读",
+    "title_en": "NHC conditional rehabilitation physician scope explanation",
+    "jurisdiction": "全国 / Mainland China",
+    "evidence_type": "政策解读 / official interpretation",
+    "url": "https://www.nhc.gov.cn/yzygj/c100067/202611/1172c97faab2482b9e4522cc382bd7d7.shtml",
+    "scope_note": "已注册医师的有条件增项，不是治疗师考试 / Conditional addition for existing clinical physicians, not therapist credentialing",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "cn-hospital-assessment-kaiyang",
+    "category": "hospital",
+    "title_zh": "开阳县人民医院评估",
+    "title_en": "Assessment record: Kaiyang County People’s Hospital",
+    "jurisdiction": "贵州 / Guizhou",
+    "evidence_type": "日期明确的记录 / dated evidence",
+    "url": "https://www.kaiyang.gov.cn/xwzx/bmdt/202609/t20260916_90878040.html",
+    "scope_note": "县卫健局公布通过二级卒中中心评估 / County health bureau reports provincial secondary-center assessment",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "cn-hospital-assessment-guizhou-med-second",
+    "category": "hospital",
+    "title_zh": "贵州医科大学第二附属医院评估",
+    "title_en": "Assessment record: Second Affiliated Hospital of Guizhou Medical University",
+    "jurisdiction": "贵州 / Guizhou",
+    "evidence_type": "日期明确的记录 / dated evidence",
+    "url": "https://www.gydey.cn/index.php?a=show&c=index&catid=21&id=6675&m=content",
+    "scope_note": "医院报告省级三级卒中中心评估，区别于历史建设单位；不确认院区服务 / Hospital reports provincial tertiary-center assessment, not campus availability",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "cn-hospital-assessment-zhangzhou",
+    "category": "hospital",
+    "title_zh": "漳州市医院评估",
+    "title_en": "Assessment record: Zhangzhou Municipal Hospital",
+    "jurisdiction": "福建 / Fujian",
+    "evidence_type": "日期明确的记录 / dated evidence",
+    "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267507.htm",
+    "scope_note": "省卫健委转载专项质管结果；非全院服务评级 / Provincial repost: specific quality-management domains, not whole-hospital rating",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
   }
 ]

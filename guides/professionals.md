@@ -15,3 +15,8 @@ A pathway map, not a licence or employment determination. Verify local admission
 
 ### 近期深圳考试提醒 / Recent Shenzhen examination notice
 The [2027 Shenzhen notice](https://hrss.sz.gov.cn/xxgk/qtxx/tzgg/content/post_13093961.html) gives the local verification route. The Dec 2–15 online filing period is past; consult the next official window instead of treating this page as an open application. The [national specialty catalogue](https://wjw.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/rsgl/202612/P020261215600417094566.pdf#page=15) identifies the rehabilitation-therapy technical codes separately from physician licensing.
+
+### 已注册医师附条件增加康复执业范围 / Conditional scope addition for registered physicians
+
+国家卫健委2026年11月的[通知解读](https://www.nhc.gov.cn/yzygj/c100067/202611/1172c97faab2482b9e4522cc382bd7d7.shtml)说明，已注册的临床类别医师可在满足规定的康复专业教育或培训、主要执业机构等条件下，按省级实施安排申请增加康复医学专业执业范围。不是初次医师资格、康复治疗技术考试或任何省份已开放报名的证明。  
+The November 2026 [NHC explanation](https://www.nhc.gov.cn/yzygj/c100067/202611/1172c97faab2482b9e4522cc382bd7d7.shtml) describes a conditional route for already registered clinical physicians to add rehabilitation medicine to their registered scope, subject to education/training, institution and provincial implementation requirements. It is not initial licensure, the therapist examination, or proof that local intake is open.

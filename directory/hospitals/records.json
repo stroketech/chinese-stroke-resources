@@ -174,5 +174,44 @@
     "evidence_class": "trial-stroke-center-historical",
     "verified_on": "2026-12-17",
     "current_capacity": null
+  },
+  {
+    "province": "贵州",
+    "locality": "开阳",
+    "name_zh": "开阳县人民医院",
+    "name_en": "Kaiyang County People’s Hospital",
+    "source_url": "https://www.kaiyang.gov.cn/xwzx/bmdt/202609/t20260916_90878040.html",
+    "source_year": 2026,
+    "evidence_class": "county-authority-secondary-center-assessment-dated",
+    "evidence_date": "2026-09-17",
+    "verified_on": "2026-12-17",
+    "current_capacity": null,
+    "note": "县卫健局公布通过二级卒中中心评估 / County health bureau reports provincial secondary-center assessment"
+  },
+  {
+    "province": "贵州",
+    "locality": "凯里",
+    "name_zh": "贵州医科大学第二附属医院",
+    "name_en": "Second Affiliated Hospital of Guizhou Medical University",
+    "source_url": "https://www.gydey.cn/index.php?a=show&c=index&catid=21&id=6675&m=content",
+    "source_year": 2026,
+    "evidence_class": "hospital-reported-tertiary-center-assessment-dated",
+    "evidence_date": "2026-09-11",
+    "verified_on": "2026-12-17",
+    "current_capacity": null,
+    "note": "医院报告省级三级卒中中心评估，区别于历史建设单位；不确认院区服务 / Hospital reports provincial tertiary-center assessment, not campus availability"
+  },
+  {
+    "province": "福建",
+    "locality": "漳州",
+    "name_zh": "漳州市医院",
+    "name_en": "Zhangzhou Municipal Hospital",
+    "source_url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267507.htm",
+    "source_year": 2026,
+    "evidence_class": "authority-republished-quality-assessment-dated",
+    "evidence_date": "2026-12-16",
+    "verified_on": "2026-12-17",
+    "current_capacity": null,
+    "note": "省卫健委转载专项质管结果；非全院服务评级 / Provincial repost: specific quality-management domains, not whole-hospital rating"
   }
 ]

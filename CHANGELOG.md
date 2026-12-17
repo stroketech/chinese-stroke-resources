@@ -13,3 +13,7 @@ Added bilingual emergency, prevention, awareness, population research, history, 
 ## 2026-12-17 · Mainland directory, first named batch
 
 Added 16 source-linked named hospital records, seven dated city/network roster leads, a 31-jurisdiction research queue, public research profiles, a China campaign timeline and an evidence-labeled company landscape. Catalog sources: 102. No current-capacity claims or hosted CI.
+
+### Swallowing terminology and dated assessments
+
+Added NHC 2026 nutrition guidance and Simplified Chinese IDDSI v2.2 without a crosswalk; the first-week template now asks the care team to identify the framework. Added two dated Guizhou records and one Fujian record, plus a conditional physician scope reference. No product-rule change or clinical review claim. Catalog: 108 sources; named records in the directory: 19.

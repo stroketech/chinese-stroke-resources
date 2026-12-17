@@ -10,7 +10,7 @@ Print and fill with your care team. Do not upload the completed sheet.
 | 谁负责下一步？服务电话与可联系时间？ / Who owns the next step? When can we reach them? | __________ |
 | 复诊或康复何时何地？没收到预约时找谁？ / When and where are follow-up and rehab? Who should we call if unbooked? | __________ |
 | 最新用药清单在哪里？遇到疑问联系谁？ / Where is the current medication list? Who handles questions? | __________ |
-| 吞咽与进食：团队的饮食、饮水和协助要求？ / What are the prescribed food, fluid and swallowing instructions? | __________ |
+| 吞咽与进食：请团队写下食物质地、饮品稠度、协助要求及所用分级标准的全名（如有）。 / Ask the team to write down food texture, drink thickness, supervision instructions and the exact name of the classification system, if used. | __________ |
 | 哪些转移、步行与日常任务需要帮助？ / What transfers, walking and tasks need assistance? | __________ |
 | 护理职责：每天谁负责，临时不在时谁接手？ / Who does each task and who is the backup? | __________ |
 | 治疗师已示范的训练、协助和停止条件？ / What therapist-demonstrated practice, assistance and stop rules apply? | __________ |
