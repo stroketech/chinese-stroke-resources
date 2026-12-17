@@ -11,6 +11,7 @@ from xml.sax.saxutils import escape as xml_escape
 import contribute
 import lite
 from geography import PROVINCES, province_ids, read_ledger, export
+import builders
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "web" / "dist"
@@ -105,7 +106,9 @@ def render(rows, lang, category=None, province=None, ledger=None):
         current_coverage = f'<section class="contribute"><h2>{tr(lang,"地方覆盖核查","Local coverage audit")}</h2><p>{tr(lang,"当前地区仍待完整核查。目录来源数量与台账中的本批具名记录数量不是同一指标。","Coverage remains incomplete. Catalog source counts and the ledger’s named records for this batch are different measures.")}</p><p><strong>{n}</strong> {tr(lang,"本批具名记录（不代表机构总数）","named records in this ledger batch (not a total facility count)")}</p><p><a href="{REPO}/blob/main/directory/coverage.md">{tr(lang,"查看原始覆盖台账","View original coverage ledger")}</a> · <a href="{esc(proposal)}">{tr(lang,"贡献本地来源","Contribute a local source")}</a></p></section>'
     category_links = "".join(f'<a class="guide" href="{loc(lang, f"categories/{key}/")}"><span>{esc(labels[i])}</span><span>{sum(row["category"] == key for row in all_rows)}</span></a>' for key,labels in CATS.items() if any(row["category"] == key for row in all_rows))
     categories = "".join(f'<option value="{k}">{esc(v[i])}</option>' for k,v in CATS.items() if not category or category == k)
-    guide_cards = "".join(f'<a class="guide" href="{REPO}/blob/main/{p}"><span>{esc((zh,eng)[i])}</span><span aria-hidden="true">↗</span></a>' for zh,eng,p in GUIDES)
+    builder_label = tr(lang, "开发者指南", "Builder guide")
+    builder_card = f'<a class="guide" href="{loc(lang, "builders/")}"><span>{builder_label}</span><span aria-hidden="true">→</span></a>'
+    guide_cards = builder_card + "".join(f'<a class="guide" href="{REPO}/blob/main/{p}"><span>{esc((zh,eng)[i])}</span><span aria-hidden="true">↗</span></a>' for zh,eng,p in GUIDES)
     cards = "".join(source_card(r,lang) for r in rows)
     nav = tr(lang,"资源","Resources")
     return f'''<!doctype html><html lang="{"en" if en else "zh-CN"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
@@ -116,7 +119,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
     <aside class="emergency" aria-label="{tr(lang,"急救提醒","Emergency notice")}"><div class="shell"><strong>{tr(lang,"疑似卒中：在中国大陆立即拨打 120。","Suspected stroke in mainland China: call 120 immediately.")}</strong> {tr(lang,"即使症状缓解，也要立即求助。","Even if symptoms improve.")} <a href="https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml">{tr(lang,"官方科普","Official guidance")}</a></div></aside>
     <main id="main" class="shell">
-    <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions"><a class="primary" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
+    <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions"><a class="primary" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a><a class="secondary builder-link" href="{loc(lang,'builders/')}">{builder_label}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
     {current_coverage}
     <section id="provinces"><div class="section-heading"><h2>{tr(lang,"按省级地区浏览","Browse mainland regions")}</h2><p>{tr(lang,"31 个省级地区，数字为当前明确归属的目录来源数；零表示尚未收录，不表示没有服务。","31 mainland jurisdictions. Counts reflect explicitly assigned catalog sources; zero means not listed here, not absence of services.")}</p></div><details {"open" if not province and not category else ""}><summary>{tr(lang,"查看全部省级地区","Show all province-level regions")}</summary><div class="guide-grid province-grid">{province_links}</div></details></section>
     <section id="guides"><div class="section-heading"><h2>{tr(lang,"按主题浏览","Browse by topic")}</h2><p>{tr(lang,"指南在 GitHub 上阅读，保留草稿与审阅状态。","Read the original GitHub guides, including draft and review status.")}</p></div><div class="guide-grid">{guide_cards}</div></section>
@@ -166,6 +169,8 @@ def build():
     robots = (f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n" if production_indexing
               else "User-agent: *\nDisallow: /\n# Indexing is an explicit production setting.\n")
     (OUT / "robots.txt").write_text(robots, encoding="utf-8")
+    shutil.copyfile(ROOT / "web" / "builders.css", OUT / "assets" / "builders.css")
+    builders.build(OUT, ROOT / "builders/checklist.json")
     print(f"Generated {len(rows)} source cards in each locale at {OUT}")
 
 if __name__ == "__main__":
