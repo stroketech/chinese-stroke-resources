@@ -1,4 +1,5 @@
 """Static bilingual directory of observed stroke-related sources."""
+from site_brand import BRAND_STYLE, socials_and_products
 import csv
 import json
 import re
@@ -223,13 +224,13 @@ def shell(lang, title, body, suffix="", indexable=False, listing=False, source=N
 <meta name="twitter:card" content="summary"><script type="application/ld+json">{jsonld}</script>
 <link rel="canonical" href="{DOMAIN}{route(lang,suffix)}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}{route('zh',suffix)}">
 <link rel="alternate" hreflang="en" href="{DOMAIN}{route('en',suffix)}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{route('zh',suffix)}">
-<link rel="icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/organizations.css">{scripts}</head>
+<link rel="icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/organizations.css">{BRAND_STYLE}{scripts}</head>
 <body><a class="skip" href="#main">{t('跳到内容','Skip to content')}</a>
 <header><div class="shell bar"><a class="brand" href="{home}"><span class="brand-mark"><img width="36" height="36" src="/assets/stroke-technology-icon.png" alt=""></span>Stroke Technology</a>
 <nav aria-label="{t('导航','Navigation')}"><a href="{home}">{t('资源库','Resource library')}</a><a href="{route(lang)}">{t('机构与公益','Directory')}</a>
 <a lang="{t('en','zh-CN')}" href="{route(t('en','zh'),suffix)}">{t('English','中文')}</a></nav></div></header>
 <aside class="emergency"><div class="shell"><strong>{t('疑似卒中：中国大陆立即拨打 120。','Suspected stroke in mainland China: call 120 immediately.')}</strong> {t('即使症状缓解，也要立即求助。','Even if symptoms improve.')}</div></aside>
-<main class="shell org-page" id="main">{body}</main><footer class="shell">{t('项目收录不代表转介、临床认可或资格。','Listing does not imply referral, clinical endorsement or eligibility.')}</footer></body></html>"""
+<main class="shell org-page" id="main">{body}</main><footer class="shell">{t('项目收录不代表转介、临床认可或资格。','Listing does not imply referral, clinical endorsement or eligibility.')}{socials_and_products(lang)}</footer></body></html>"""
 
 
 def detail(row, lang):
