@@ -1,0 +1,13 @@
+{
+  "checked": "2026-12-17",
+  "open_tasks": [
+    {"number": 3, "zh": "核查 120 急救双语指南", "en": "Review the bilingual 120 emergency guide"},
+    {"number": 7, "zh": "核实公益机构与志愿服务", "en": "Verify nonprofit and volunteering routes"},
+    {"number": 9, "zh": "补充缺口地区的卒中中心资料", "en": "Find official stroke-centre rosters in coverage gaps"},
+    {"number": 11, "zh": "收录开源康复软件和数据集", "en": "Catalog open rehabilitation software and datasets"},
+    {"number": 12, "zh": "补充研究机构与研究人员", "en": "Document stroke research institutions and investigators"},
+    {"number": 15, "zh": "补充中文科普与无障碍资源", "en": "Add Mandarin education and accessibility resources"},
+    {"number": 16, "zh": "核查职业教育与培训机会", "en": "Verify local career and training pathways"},
+    {"number": 32, "zh": "改进中文阅读与低带宽体验", "en": "Improve Mandarin reading and low-bandwidth usability"}
+  ]
+}

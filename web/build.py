@@ -8,6 +8,7 @@ import shutil
 from pathlib import Path
 from urllib.parse import urlsplit, urlencode
 from xml.sax.saxutils import escape as xml_escape
+import contribute
 from geography import PROVINCES, province_ids, read_ledger, export
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -68,7 +69,7 @@ def source_card(row, lang):
     i = 1 if lang == "en" else 0
     title = row["title_en" if i else "title_zh"]
     alternate = row["title_zh" if i else "title_en"]
-    issue = REPO + "/issues/new?" + urlencode({"title": "Source correction: " + row["id"], "body": "Public source ID: " + row["id"] + "\n\nDescribe the correction using public sources only. Do not include personal or medical information."})
+    issue = contribute.correction(row, DOMAIN + loc(lang) + "#" + row["id"])
     region_terms = " ".join(" ".join(PROVINCES[key]) for key in province_ids(row))
     return f'''<article class="source" id="{esc(row["id"])}" data-category="{esc(row["category"])}" data-query="{esc(" ".join(str(row[k]) for k in ("id","title_zh","title_en","jurisdiction","evidence_type","scope_note")) + " " + region_terms)}">
     <div class="source-top"><span class="tag">{esc(CATS[row["category"]][i])}</span><span>{esc(row["jurisdiction"])}</span></div>
@@ -111,7 +112,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Chinese Stroke Resources"><meta property="og:url" content="{DOMAIN}{loc(lang,suffix)}"><meta property="og:locale" content="{"en_US" if en else "zh_CN"}"><meta name="twitter:card" content="summary">
     <meta name="theme-color" content="#0e3134"><link rel="icon" type="image/png" href="/assets/stroke-technology-icon.png"><link rel="apple-touch-icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/search.js" defer></script></head><body>
     <a class="skip" href="#main">{tr(lang,"跳到内容","Skip to content")}</a>
-    <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="#contribute">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
+    <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
     <aside class="emergency" aria-label="{tr(lang,"急救提醒","Emergency notice")}"><div class="shell"><strong>{tr(lang,"疑似卒中：在中国大陆立即拨打 120。","Suspected stroke in mainland China: call 120 immediately.")}</strong> {tr(lang,"即使症状缓解，也要立即求助。","Even if symptoms improve.")} <a href="https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml">{tr(lang,"官方科普","Official guidance")}</a></div></aside>
     <main id="main" class="shell">
     <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions"><a class="primary" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
@@ -124,8 +125,8 @@ def render(rows, lang, category=None, province=None, ledger=None):
     <p id="empty" hidden>{tr(lang,"未找到匹配来源。请选择更广泛的主题或提交缺失资源。","No matching sources. Broaden your query or propose a missing resource.")} <a href="#contribute">{tr(lang,"参与共建","Contribute")}</a></p>
     <noscript><p>{tr(lang,"无需 JavaScript 即可浏览所有来源。","All sources are available without JavaScript.")}</p></noscript>
     <div class="source-grid">{cards}</div>{f'<p>{tr(lang,"目前暂无明确归属的来源，请贡献可核实的地方公开资料。","No explicitly assigned sources yet. Help contribute verifiable public local references.")}</p>' if province and not rows else ""}<p><a href="/data/sources.json">{tr(lang,"下载来源 JSON（仅链接）","Download source JSON (link-only)")}</a></p></section>
-    <section class="contribute" id="contribute"><h2>{tr(lang,"一起建设中文卒中资源库","Help build this resource library")}</h2><p>{tr(lang,"欢迎翻译、临床审阅、目录核实、无障碍与软件贡献。不要上传病历、照片、处方、联系方式或其他个人信息。","Contribute translation, clinical review, source verification, accessibility or software. Never upload patient records, photos, prescriptions, contact details or other personal information.")}</p><div class="hero-actions"><a class="primary" href="{REPO}/blob/main/START-HERE.md">{tr(lang,"开始贡献","Start contributing")}</a><a class="secondary" href="{REPO}/issues">{tr(lang,"查看开放任务","Open issues")}</a><a class="secondary" href="{REPO}/issues/new/choose">{tr(lang,"提交资源","Submit resource")}</a></div></section></main>
-    <footer class="shell"><a class="footer-brand" href="https://www.stroke.technology/"><img src="/assets/stroke-technology-icon.png" alt="" width="28" height="28"><span>Stroke <b>Technology</b></span></a><p>{tr(lang,"Stroke Technology 发起的公益项目。链接保留原始权利；核查日期不代表目前服务、资格或临床认可。","A public-good project from Stroke Technology. Linked assets retain their rights; check dates do not guarantee current service, eligibility or clinical endorsement.")}</p><a href="{REPO}/blob/main/CONTRIBUTING.md">{tr(lang,"贡献指南","Contribution guide")}</a> · <a href="{REPO}">GitHub</a></footer></body></html>'''
+    <section class="contribute" id="contribute"><h2>{tr(lang,"一起建设中文卒中资源库","Help build this resource library")}</h2><p>{tr(lang,"欢迎翻译、临床审阅、目录核实、无障碍与软件贡献。不要上传病历、照片、处方、联系方式或其他个人信息。","Contribute translation, clinical review, source verification, accessibility or software. Never upload patient records, photos, prescriptions, contact details or other personal information.")}</p><div class="hero-actions"><a class="primary" href="{loc(lang,'contribute/')}">{tr(lang,"开始贡献","Start contributing")}</a><a class="secondary" href="{REPO}/issues">{tr(lang,"查看开放任务","Open issues")}</a><a class="secondary" href="{REPO}/issues/new/choose">{tr(lang,"提交资源","Submit resource")}</a></div></section></main>
+    <footer class="shell"><a class="footer-brand" href="https://www.stroke.technology/"><img src="/assets/stroke-technology-icon.png" alt="" width="28" height="28"><span>Stroke <b>Technology</b></span></a><p>{tr(lang,"Stroke Technology 发起的公益项目。链接保留原始权利；核查日期不代表目前服务、资格或临床认可。","A public-good project from Stroke Technology. Linked assets retain their rights; check dates do not guarantee current service, eligibility or clinical endorsement.")}</p><a href="{loc(lang,'contribute/')}">{tr(lang,"贡献指南","Contribution guide")}</a> · <a href="{REPO}">GitHub</a></footer></body></html>'''
 
 def build():
     rows = validate(json.loads((ROOT / "catalog/sources.json").read_text(encoding="utf-8")))
@@ -150,7 +151,12 @@ def build():
     shutil.copyfile(ROOT / "web" / "brand" / "stroke-technology-icon.png", OUT / "assets" / "stroke-technology-icon.png")
     (OUT / "data/sources.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (OUT / "data/geography.json").write_text(json.dumps(export(rows,ledger),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    urls = [DOMAIN + loc(lang) for lang in ("zh","en")]
+    for lang in ("zh","en"):
+        page = OUT / loc(lang,"contribute/").strip("/") / "index.html"
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text(contribute.render(lang), encoding="utf-8")
+    (OUT / "data/public-resource-template.md").write_text(contribute.TEMPLATE, encoding="utf-8")
+    urls = [DOMAIN + loc(lang,suffix) for lang in ("zh","en") for suffix in ("","contribute/")]
     urls += [DOMAIN + loc(lang, f"categories/{category}/") for lang in ("zh","en") for category in CATS if sum(row["category"] == category for row in rows) >= 3]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+ "".join(f"<url><loc>{xml_escape(u)}</loc></url>" for u in urls) +"</urlset>\n",encoding="utf-8")
     # Preview is not an instruction to deploy or change live crawler policy.

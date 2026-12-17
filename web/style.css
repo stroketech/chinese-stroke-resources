@@ -39,3 +39,20 @@ body{background:var(--bg)}
 @media(max-width:740px){.hero{margin-top:12px;border-radius:17px}.brand-name>span{font-size:.96rem}.hero-data{padding:12px 15px}}
 @media(max-width:390px){.hero{padding:17px}.hero-data{grid-template-columns:minmax(0,1fr);gap:3px}.hero-data small{grid-column:auto}}
 @media print{.hero{background:white;color:#123334;border:1px solid #777;padding:12px}.hero p,.hero .eyebrow{color:#123334!important}}
+
+/* Contribution routes are HTML first and do not collect visitor information. */
+.contribution-main{padding-top:clamp(22px,5vw,54px)}
+.contribution-main>.hero-actions{margin:14px 0 24px}
+.contribute-privacy{border-left:4px solid var(--teal);padding:10px 14px;background:var(--accent);border-radius:8px}
+.contribute-privacy p{margin:4px 0}
+.contribute-roles-nav,.contribute-tasks{margin:12px 0}
+.contribute-roles-nav{display:flex;flex-wrap:wrap;gap:6px}
+.contribute-roles-nav a,.contribute-role a,.contribute-tasks a{display:inline-flex;align-items:center;min-height:44px}
+.contribute-roles-nav a{font-size:.92rem;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.contribute-roles-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.contribute-role{min-width:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;overflow-wrap:anywhere}
+.contribute-role:target{outline:3px solid var(--teal);outline-offset:2px}
+.contribute-role h3{margin-bottom:6px}.contribute-role p{margin-bottom:3px}
+.contribute-template{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit}
+@media(max-width:740px){.contribute-roles-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:430px){.contribute-roles-grid{grid-template-columns:1fr}}
