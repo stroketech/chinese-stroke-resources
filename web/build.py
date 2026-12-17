@@ -12,6 +12,7 @@ import contribute
 import lite
 from geography import PROVINCES, province_ids, read_ledger, export
 import builders
+import organizations
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "web" / "dist"
@@ -119,7 +120,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
     <aside class="emergency" aria-label="{tr(lang,"急救提醒","Emergency notice")}"><div class="shell"><strong>{tr(lang,"疑似卒中：在中国大陆立即拨打 120。","Suspected stroke in mainland China: call 120 immediately.")}</strong> {tr(lang,"即使症状缓解，也要立即求助。","Even if symptoms improve.")} <a href="https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml">{tr(lang,"官方科普","Official guidance")}</a></div></aside>
     <main id="main" class="shell">
-    <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions"><a class="primary" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a><a class="secondary builder-link" href="{loc(lang,'builders/')}">{builder_label}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
+    <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions"><a class="primary" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a><a class="secondary" href="{loc(lang,'organizations/')}">{tr(lang,"机构与公益","Organizations")}</a><a class="secondary builder-link" href="{loc(lang,'builders/')}">{builder_label}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
     {current_coverage}
     <section id="provinces"><div class="section-heading"><h2>{tr(lang,"按省级地区浏览","Browse mainland regions")}</h2><p>{tr(lang,"31 个省级地区，数字为当前明确归属的目录来源数；零表示尚未收录，不表示没有服务。","31 mainland jurisdictions. Counts reflect explicitly assigned catalog sources; zero means not listed here, not absence of services.")}</p></div><details {"open" if not province and not category else ""}><summary>{tr(lang,"查看全部省级地区","Show all province-level regions")}</summary><div class="guide-grid province-grid">{province_links}</div></details></section>
     <section id="guides"><div class="section-heading"><h2>{tr(lang,"按主题浏览","Browse by topic")}</h2><p>{tr(lang,"指南在 GitHub 上阅读，保留草稿与审阅状态。","Read the original GitHub guides, including draft and review status.")}</p></div><div class="guide-grid">{guide_cards}</div></section>
@@ -163,6 +164,10 @@ def build():
     lite.make_lite(OUT, rows, CATS)
     urls = [DOMAIN + loc(lang,suffix) for lang in ("zh","en") for suffix in ("","contribute/")]
     urls += [DOMAIN + loc(lang, f"categories/{category}/") for lang in ("zh","en") for category in CATS if sum(row["category"] == category for row in rows) >= 3]
+    org_indexing = os.environ.get("VERCEL_ENV") == "production" and os.environ.get("CHINA_STROKE_ALLOW_INDEXING") == "1"
+    urls += organizations.build(OUT, rows, indexable=org_indexing)
+    for file in ("organizations.css", "organizations.js"):
+        shutil.copyfile(ROOT / "web" / file, OUT / "assets" / file)
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+ "".join(f"<url><loc>{xml_escape(u)}</loc></url>" for u in urls) +"</urlset>\n",encoding="utf-8")
     # Preview is not an instruction to deploy or change live crawler policy.
     production_indexing = os.environ.get("VERCEL_ENV") == "production" and os.environ.get("CHINA_STROKE_ALLOW_INDEXING") == "1"
