@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "scope": "mainland-china",
+  "as_of": "2026-12-17",
+  "status_policy": "Proposed hypotheses only; absence of a record is not absence of a service.",
+  "items": [
+    {
+      "id": "CARE-01",
+      "priority": "P1",
+      "title_zh": "县级出院后服务索引",
+      "title_en": "County post-discharge directory",
+      "status": "proposed",
+      "first_check": "Cross-check county hospital and community sources; explicitly mark unknown availability."
+    },
+    {
+      "id": "CARE-02",
+      "priority": "P1",
+      "title_zh": "失语与吞咽转介",
+      "title_en": "Adult speech and swallowing referral routes",
+      "status": "proposed",
+      "first_check": "Check three local provider service pages independently, separating clinical care from CPD."
+    },
+    {
+      "id": "CARE-03",
+      "priority": "P1",
+      "title_zh": "岗位与带教地图",
+      "title_en": "Workforce and placement map",
+      "status": "proposed",
+      "first_check": "Record named recruiting institution, role and current vs expired intake for one province."
+    },
+    {
+      "id": "CARE-04",
+      "priority": "P1",
+      "title_zh": "中风120复述测试",
+      "title_en": "Stroke 120 teach-back",
+      "status": "proposed",
+      "first_check": "Use a fictional scenario and clinician-reviewed print card; record aggregate call-now recall."
+    },
+    {
+      "id": "CARE-05",
+      "priority": "P1",
+      "title_zh": "出院首周衔接",
+      "title_en": "First-week discharge handoff",
+      "status": "proposed",
+      "first_check": "Test whether people can navigate a blank, clinician-reviewed checklist; no patient data."
+    },
+    {
+      "id": "CARE-06",
+      "priority": "P2",
+      "title_zh": "辅具获取与适配",
+      "title_en": "Assistive-device access",
+      "status": "proposed",
+      "first_check": "Distinguish access to stock, fitting, finance and repair; each needs a named source."
+    },
+    {
+      "id": "CARE-07",
+      "priority": "P2",
+      "title_zh": "失语友好与离线素材",
+      "title_en": "Aphasia-friendly offline materials",
+      "status": "proposed",
+      "first_check": "Have consented advisors test captioned, high-contrast and low-bandwidth versions."
+    },
+    {
+      "id": "CARE-08",
+      "priority": "P2",
+      "title_zh": "认知、情绪和视觉转介",
+      "title_en": "Cognition, mood and vision pathways",
+      "status": "proposed",
+      "first_check": "Verify public specialist or community referral routes, without diagnosing."
+    },
+    {
+      "id": "CARE-09",
+      "priority": "P2",
+      "title_zh": "卒中服务数据口径对照",
+      "title_en": "Service-data reconciliation",
+      "status": "proposed",
+      "first_check": "Record provider, date, measure, denominator and geographic scope from primary reports."
+    },
+    {
+      "id": "CARE-10",
+      "priority": "P2",
+      "title_zh": "地方语言适配",
+      "title_en": "Regional-language adaptations",
+      "status": "proposed",
+      "first_check": "Confirm one locally reviewed awareness card preserves call-now instructions and correct jurisdiction."
+    }
+  ]
+}

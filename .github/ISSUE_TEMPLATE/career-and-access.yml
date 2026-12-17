@@ -1,0 +1,25 @@
+name: 卒中职业、培训或服务地图 / Career and access contribution
+description: Suggest a training route, verified local source or an idea to investigate.
+title: "[Care & access] "
+body:
+  - type: input
+    id: locality
+    attributes:
+      label: 地区与职业/服务 / Jurisdiction and role or service
+      description: Province, city, district or county and named provider, if known.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 公开证据与未知项 / Public evidence and what remains unknown
+      description: Link to an official program, authority or institution. Add publication date, deadline and whether archived, open or unverified. No patient data or private contacts.
+    validations:
+      required: true
+  - type: textarea
+    id: useful_step
+    attributes:
+      label: 验证与下一步 / How to verify and what to build
+      description: Propose one small artifact, reviewer role and a check. Separate hypotheses from documented service gaps.
+    validations:
+      required: true
