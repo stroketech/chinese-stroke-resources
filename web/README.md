@@ -33,3 +33,6 @@ Review clinical copy and naming in both languages; check plain-language accessib
 - The build reads `directory/coverage.md`, preserving its own audit meaning. Zero catalog entries does not mean no local services. Future map layers must consume this geographic index, verify licensed geometry and jurisdiction-specific boundaries, and undergo accessibility review.
 - Search now supports selected Simplified/Traditional spelling aliases, unspaced Chinese combinations, full-width normalization, bilingual terminology and simple pinyin aliases. These are retrieval aids only, not a Traditional Chinese UI or clinical translation. No locale inference from IP. Native-language search relevance and full locale review remain outstanding.
 - Run `node web/test_search.js` for the dependency-free alias regression fixtures, in addition to the Python tests.
+
+## Parent brand
+The directory uses the official [Stroke Technology brain mark](https://www.stroke.technology/assets/stroketechbrainlogo.png), a compact local PNG, and the parent brand’s teal-and-mint styling. The browser icon and footer use the same local asset. This is an editorial project identity, not a clinical endorsement or independent licensing grant. No fonts, images, or scripts load from the parent site.
