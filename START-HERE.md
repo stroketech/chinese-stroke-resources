@@ -5,6 +5,10 @@
 这是 Stroke Technology 发起的双语公益资源库。无需下载应用、购买产品或注册，即可阅读和查看来源。  
 This bilingual public resource from Stroke Technology is free to read without installing an app, buying anything or creating an account.
 
+## 先找适合你的入口 / Find the right starting point
+
+[按角色找资源 / Find resources by role](guides/stakeholder-pathways.md) · [主要机构与公益项目 / Major players and public-benefit programs](community/major-players.md)
+
 ## 先做一件事 / Pick one first contribution
 
 - [了解卒中照护职业与培训 / Explore stroke-care roles and training](careers/README.md)
