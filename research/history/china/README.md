@@ -30,3 +30,7 @@ For long-term burden, use [China population snapshot](../../china-population/REA
 ## 待复核 / Still to reconcile
 
 From the broader StrokeHistory index: the Tiantan stroke-unit milestone (confirm the exact opening date and institution wording), historical disability laws (distinguish adoption, effective date and later amendments), and the Duke–Peking University training milestone (confirm the start date versus funded period). These are not counted as imported milestones yet.
+
+## 言语治疗与失语 / Speech therapy and aphasia
+
+[中文卒中后失语专题：历史、可用资源与产品设计 / Chinese-language aphasia: history, resources and product design](../../../recovery/speech-language/chinese-aphasia.md)
