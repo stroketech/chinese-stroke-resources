@@ -26,3 +26,10 @@ Verify a city’s current stroke-network notice, improve the first-week checklis
 - [研究或卒中史 / Research or history](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=research-history.yml)
 
 Start with one resource or correction. Hardware entries need an evidence stage and licensing details or “unknown.” Keep clinical content marked for independent local clinical and language review.
+
+### 领取一个任务 / Pick an open task
+
+- [康复转诊资源 / Recovery referrals #1](https://github.com/stroketech/chinese-stroke-resources/issues/1)
+- [数据与里程碑 / Population data and milestones #2](https://github.com/stroketech/chinese-stroke-resources/issues/2)
+- [急救双语审阅 / Bilingual emergency review #3](https://github.com/stroketech/chinese-stroke-resources/issues/3)
+- [开放硬件核实 / Open hardware inventory #4](https://github.com/stroketech/chinese-stroke-resources/issues/4)
