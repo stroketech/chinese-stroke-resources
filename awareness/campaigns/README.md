@@ -17,3 +17,6 @@ Always keep the first action visible: **中国大陆疑似卒中，立即拨打1
 3. **Design for access.** Print high-contrast one-page cards; support screen readers; use captions and simple Chinese; recruit local reviewers before transliterating or localizing dialects. 电话号码直写，二维码不是唯一入口。
 4. **Separate awareness, care and recovery.** Acute material always directs to emergency services. For ongoing care, route families to the [first-week-home checklist](../../guides/first-week-home.md) and their care team. Never promise recovery or recommend a specific treatment.
 5. **Record evidence safely.** Save edition/date, audience, province, official URL, rights status, reviewer approval and only aggregate participation or comprehension counts. Make material or results public only with the organizer’s permission. Do not upload attendance logs, recordings without permission or patient details.
+## 地方案例 / Local examples
+
+[Beijing Pinggu, Chengdu, Maoming and Guangxi / 北京平谷、成都、茂名与广西](local-mainland.md): dated historical material with direct issuer links and link-only reuse. [Independent copy review / 独立审阅](review-record.md) remains pending and tracks the separate clinical and language checks.

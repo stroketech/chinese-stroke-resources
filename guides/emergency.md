@@ -27,3 +27,7 @@ Do not give food, drinks or medicines, including aspirin, on your own. Do not wa
 - [国家卫健委：中风120 / NHC: Stroke 120](https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml) — 疑似卒中立即拨120 / Emergency guidance.
 - [北京：如何识别脑卒中 / Beijing: recognizing stroke](https://www.beijing.gov.cn/fuwu/bmfw/jhsyfwzdzx/2024sjczr/rhsb/202410/t20241011_3917110.html) — BE FAST 与120 / Public recognition and dispatch.
 - [福建省卫健委：卒中识别与急救 / Fujian Health Commission: stroke recognition and emergency response](https://wjw.fj.gov.cn/jdhy/hygq/202610/t20261029_7241768.htm) — 呼叫120、报告位置与发病时间，不喂食水药 / Dispatch and nothing by mouth; not a source for universal neuron loss estimates.
+
+## 地方案例与审阅 / Local examples and review
+
+[北京、成都、茂名、广西科普案例 / Archives from Beijing, Chengdu, Maoming and Guangxi](../awareness/campaigns/local-mainland.md) are for education planning only. [Independent clinical and language review / 独立审阅记录](../awareness/campaigns/review-record.md) is pending. 活动资料、地图或目录都不应用于实时急救分流。
