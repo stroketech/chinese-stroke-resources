@@ -13,6 +13,8 @@ Public entry points only. Organization type is separate from program scope. We d
 | 中国卒中学会 / Chinese Stroke Association | 学会科普与志愿活动；非公众医疗机构。 / Professional society and education campaign organizer. | [2026世界卒中日及开放日 / Dated campaign invitation](https://www.csa-stroke.com/a1421.html). This was a dated activity, not a currently open volunteer shift. |
 | 中国康复研究中心（北京博爱医院） / China Rehabilitation Research Center, Beijing Bo’ai Hospital | 医疗机构和研究中心，不属于慈善团体表项。 / Clinical and research provider, not a charity. | [卒中恢复期神经康复 / Neurorehabilitation department](https://www.crrc.com.cn/Html/Departments/Main/Detail_129.html) · [门诊康复 / Outpatient rehabilitation](https://www.crrc.com.cn/Html/Departments/Main/Index_497.html). Ask the provider about appointments; this page does not give emergency routing. |
 
+[七大区行动与卒中负担 / Seven-region initiatives and stroke burden](../research/regional-atlas/README.md)
+
 ## 新增机构与项目 / Additional organizations and programs
 
 | 机构或项目 / Organization or project | 身份与范围 / Type and scope | 已核实的入口与限制 / Documented entry and limits |
