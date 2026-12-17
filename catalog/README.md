@@ -1,6 +1,25 @@
 # 可信来源索引 / Source catalog
 
-67 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+83 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+
+## 新增来源 / New sources
+
+- [福建省卫健委：卒中识别与急救 / Fujian Health Commission: stroke recognition and emergency response](https://wjw.fj.gov.cn/jdhy/hygq/202610/t20261029_7241768.htm)：呼叫120、报告位置与发病时间，不喂食水药 / Dispatch and nothing by mouth; not a source for universal neuron loss estimates.
+- [北京：如何识别脑卒中 / Beijing: recognizing stroke](https://www.beijing.gov.cn/fuwu/bmfw/jhsyfwzdzx/2024sjczr/rhsb/202410/t20241011_3917110.html)：BE FAST 与120 / Public recognition and dispatch.
+- [国家卫健委：高血压营养和运动指导原则 / NHC nutrition and activity guidance for hypertension](https://www.nhc.gov.cn/cms-search/downFiles/35d02ddbd7194c7dba3d2830a9c6843e.pdf)：成人群体参考；不设个体卒中后运动或血压目标 / Not individual post-stroke targets.
+- [香港大学深圳医院：物理治疗科 / HKU Shenzhen Hospital: physical therapy](https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/kfyxb/wlzlk/index.html)：官方科室说明，不保证预约 / Department example, not booking.
+- [香港大学深圳医院：言语治疗科 / HKU Shenzhen Hospital: speech therapy](https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/kfyxb/yyzlk/index.html)：交流与吞咽为不同评估 / Communication and swallowing services.
+- [中国脑卒中早期康复治疗指南 / Chinese guideline on early stroke rehabilitation](https://cmab.yiigle.com/uploads/guide_html/%E4%B8%AD%E5%9B%BD%E8%84%91%E5%8D%92%E4%B8%AD%E6%97%A9%E6%9C%9F%E5%BA%B7%E5%A4%8D%E6%B2%BB%E7%96%97%E6%8C%87%E5%8D%97.html)：较早的指南，结合现行规范和临床判断 / Older specialist guideline; use with current local guidance.
+- [世卫组织：轮椅服务指南 / WHO wheelchair provision guidelines](https://www.who.int/publications/i/item/9789240074521)：评估、适配、训练及随访；非品牌推荐 / Fit, training and follow-up; no brand recommendation.
+- [世卫组织与联合国儿童基金会：全球辅助技术报告 / WHO and UNICEF global report on assistive technology](https://www.who.int/publications/i/item/9789240049451)：辅具服务与获取障碍；非中国目录 / Access barriers, not a China roster.
+- [世卫组织：袖带式血压计技术规范 / WHO cuff blood pressure device specifications](https://www.who.int/publications/i/item/9789240002654)：准确测压与设备验证；血压计不能识别卒中 / Measurement, not stroke detection.
+- [STRIDE BP：经验证的血压计 / STRIDE BP validated blood pressure monitors](https://www.stridebp.org/BP-monitors/)：核对具体型号；不是中国注册证明 / Match exact model; not Chinese registration.
+- [开放式辅助摇板开关 / Open Rocker Switch](https://github.com/makersmakingchange/Open-Rocker-Switch)：无障碍输入元件；不是紧急呼叫系统 / Accessibility input, not emergency equipment.
+- [OpenExo 开源外骨骼研究平台 / OpenExo research platform](https://theopenexo.nau.edu/)：研究平台；非家庭康复推荐 / Research platform, not home treatment.
+- [ARM-01 开放上肢康复机器人研究 / ARM-01 open upper-limb rehabilitation robot](https://pmc.ncbi.nlm.nih.gov/articles/PMC13771933/)：作者演示，未验证临床疗效 / Author demonstration, no clinical efficacy assessed.
+- [OpenBCI 开放硬件开发资料 / OpenBCI hardware development documentation](https://docs.openbci.com/ForDevelopers/HardwareDevelopment/)：研究工具；不是卒中诊断或康复处方 / Research tooling, not diagnosis or therapy.
+- [Hounsfield：早期 CT 系统论文 / Hounsfield’s original CT system paper](https://pubmed.ncbi.nlm.nih.gov/4757352/)：论文发表年，不是首例患者影像日期 / Publication year, not first scan date.
+- [MR CLEAN：缺血性卒中血管内治疗随机试验 / MR CLEAN randomized endovascular treatment trial](https://pubmed.ncbi.nlm.nih.gov/25517348/)：特定患者群，不能推广至所有卒中 / Selected population, not all strokes.
 
 ## 识别与科普 / Recognition
 

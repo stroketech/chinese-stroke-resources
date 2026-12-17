@@ -1,0 +1,17 @@
+name: "器械或开源硬件 / Hardware proposal"
+description: "Submit a source or propose a correction."
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 建议与证据 / Proposal and evidence
+      description: "Exact model, intended use, upstream source and CAD/BOM/firmware licenses or unknown, evidence stage, known risks and exact regulatory record if relevant."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私 / Privacy
+      options:
+        - label: 未附个人健康资料 / I did not attach personal health information.
+          required: true

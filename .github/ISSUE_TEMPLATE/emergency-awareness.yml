@@ -1,0 +1,17 @@
+name: "急救、科普或预防 / Public education"
+description: "Submit a source or propose a correction."
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 建议与证据 / Proposal and evidence
+      description: "Jurisdiction, public authority link, date, suggested bilingual wording and limits. No patient cases. For suspected stroke call 120 in mainland China, not GitHub."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私 / Privacy
+      options:
+        - label: 未附个人健康资料 / I did not attach personal health information.
+          required: true

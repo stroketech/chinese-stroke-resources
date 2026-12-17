@@ -16,3 +16,13 @@
 
 ## 建议议题 / Good first contributions
 Verify a city’s current stroke-network notice, improve the first-week checklist wording, review the difference between aphasia and dysphagia, or test the print layout. Include one proposed change per pull request, with links and any questions. For more languages, follow [the locale checklist](guides/languages.md).
+
+
+## 专题提交通道 / Choose a contribution form
+
+- [器械或开源硬件 / Hardware proposal](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=hardware-source.yml)
+- [康复资源 / Rehab resource](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=recovery-resource.yml)
+- [急救、科普或预防 / Public education](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=emergency-awareness.yml)
+- [研究或卒中史 / Research or history](https://github.com/stroketech/chinese-stroke-resources/issues/new?template=research-history.yml)
+
+Start with one resource or correction. Hardware entries need an evidence stage and licensing details or “unknown.” Keep clinical content marked for independent local clinical and language review.

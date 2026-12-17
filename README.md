@@ -13,6 +13,13 @@ We are building plain-language resources in **Simplified Chinese and English**, 
 [Stroke Technology](https://www.stroke.technology/) · [HealStroke](https://www.healstroke.com/)
 
 ## 从这里开始 / Start here
+
+1. **[急救响应 / Emergency response](emergency/README.md)**
+2. [卒中科普 / Awareness](awareness/README.md) · [预防与复发 / Prevention](prevention/README.md)
+3. [康复分科 / Recovery by specialty](recovery/README.md) · [出院后第一周 / First week home](guides/first-week-home.md)
+4. [人群数据与研究 / Population and research](research/README.md) · [卒中技术史 / History](research/history/README.md)
+5. [辅助器具与开源硬件 / Hardware and open designs](hardware/README.md)
+
 | 我要做什么 / What I need | 阅读 / Read |
 | --- | --- |
 | 识别卒中、了解医院救治与复发预防 / Recognize stroke, understand treatment and prevention | [卒中入门 / Stroke basics](guides/stroke-basics.md) |
@@ -27,4 +34,4 @@ We are building plain-language resources in **Simplified Chinese and English**, 
 ## 一起做 / Work with us
 Open an issue to report a broken link, correct a translation or propose a new city entry. [贡献指南 / CONTRIBUTING](CONTRIBUTING.md) explains review states, source fields and what not to share. Public-good resources and company products are identified separately; no requirement to use a product to read this project. The catalog is a starting set, not a complete census, ranking, clinical clearance or affiliation list.
 
-**Version:** initial public review · 2026-12-17. Links are provided for reference; linked assets retain their own rights. Do not assume a reuse license for this repository’s text or assets until one is explicitly published.
+**Version:** expanded public review · 2026-12-17. Links are provided for reference; linked assets retain their own rights. Do not assume a reuse license for this repository’s text or assets until one is explicitly published.

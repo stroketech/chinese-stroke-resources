@@ -1,0 +1,17 @@
+name: "康复资源 / Rehab resource"
+description: "Submit a source or propose a correction."
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 建议与证据 / Proposal and evidence
+      description: "Specialty, jurisdiction, bilingual summary, primary source, limitations and reviewer needs. No individual instructions or patient details."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私 / Privacy
+      options:
+        - label: 未附个人健康资料 / I did not attach personal health information.
+          required: true

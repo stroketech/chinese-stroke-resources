@@ -2,6 +2,8 @@
 > 供公众阅读或审阅的教育资料，不替代急救、诊疗或个人康复计划。  
 > Educational reference. Draft clinical templates need local professional and language review before distribution.
 
+[按专业浏览 / Browse each specialty](../recovery/README.md)
+
 **康复持续多久？** 早期与最初几个月可能很重要，但不是截止日期，不承诺恢复。先确认医学稳定、功能、个人目标和适合的练习。  
 **How long?** Early rehabilitation can matter, but three months is not a deadline. Goals, stability, safety and access guide the plan. [CPASS upper-limb study](https://pubmed.ncbi.nlm.nih.gov/34544853/) does not establish a universal outcome or timetable.
 
