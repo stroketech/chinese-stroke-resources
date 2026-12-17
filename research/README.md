@@ -2,6 +2,7 @@
 
 - [阅读指南 / Read the guide](../guides/research.md)
 - [中国卒中人群数据速览 / China population snapshot](china-population/README.md)
+- [地区数据与登记研究 / Regional data and surveillance](china-population/regional-evidence.md)
 - [卒中技术史 / History](history/README.md)
 - [贡献指南 / Contributing](../CONTRIBUTING.md)
 
