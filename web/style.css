@@ -3,3 +3,10 @@
 @media(max-width:740px){.hero{grid-template-columns:1fr;gap:18px}.hero-data{grid-template-columns:auto 1fr;align-items:center;padding:16px;column-gap:14px}.hero-data small{grid-column:2}.guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.source-grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.filters>div:first-child{grid-column:1/-1}.bar nav{gap:8px 18px}.bar{gap:4px}.brand{width:100%}.bar nav a{font-size:.91rem}}
 @media(max-width:390px){.guide-grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.filters>div:first-child{grid-column:auto}.hero-actions>*{flex:1 1 auto}.source{padding:14px}}
 @media print{body{background:white;color:black}header,.filters,.hero-actions,.source-actions a:not(:first-child),.contribute,.skip{display:none!important}.shell{padding:0}.source-grid,.guide-grid{display:block}.source,.guide{break-inside:avoid;margin-bottom:8px;border:1px solid #777}.hero{display:block;padding:8px 0}.hero-data{background:white;padding:8px}.emergency{background:white;color:black}.source a{color:black;text-decoration:underline}}
+
+/* Large-text reflow: intrinsically wide CTA content must not size the hero track. */
+.hero{grid-template-columns:minmax(0,1fr) minmax(160px,240px)}
+.hero>*{min-width:0}
+.hero-actions>a{min-width:0;max-width:100%;overflow-wrap:anywhere;text-align:center}
+.hero-data small,.hero-data span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:740px){.hero{grid-template-columns:minmax(0,1fr)}.hero-data{grid-template-columns:auto minmax(0,1fr)}}
