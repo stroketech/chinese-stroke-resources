@@ -1,4 +1,5 @@
 """Render a no-script, bilingual builders guide from reviewed source data."""
+from site_brand import BRAND_STYLE, page_metadata, socials_and_products
 import json
 import re
 from html import escape
@@ -79,6 +80,7 @@ def render(sections, lang):
     <title>{escape(title)} | {choose("中文卒中资源库", "Chinese Stroke Resources")}</title>
     <meta name="description" content="{escape(desc, quote=True)}">
     <meta name="robots" content="noindex,follow">
+    {page_metadata(lang,title,desc,DOMAIN+route)}{BRAND_STYLE}
     <link rel="canonical" href="{DOMAIN}{route}">
     <link rel="alternate" hreflang="zh-CN" href="{DOMAIN}/builders/">
     <link rel="alternate" hreflang="en" href="{DOMAIN}/en/builders/">
@@ -111,7 +113,7 @@ def render(sections, lang):
         <div class="builder-topics">{"".join(cards)}</div>
     </main>
     <footer class="shell"><p>{choose("Stroke Technology 发起的公益项目。", "A public-good project from Stroke Technology.")}</p>
-    <a href="{REPO}">GitHub</a> · <a href="{root}contribute/">{choose("贡献指南", "Contribution guide")}</a></footer>
+    <a href="{REPO}">GitHub</a> · <a href="{root}contribute/">{choose("贡献指南", "Contribution guide")}</a>{socials_and_products(lang)}</footer>
     </body></html>"""
 
 
