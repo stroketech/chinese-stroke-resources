@@ -75,26 +75,33 @@ def source_card(row, lang):
     <div class="source-actions"><a href="{esc(row["url"])}">{tr(lang,"查看原始来源","Original source")} ↗</a><a href="{esc(issue)}">{tr(lang,"建议纠正","Suggest correction")}</a><a href="#{esc(row["id"])}">{tr(lang,"链接","Permalink")}</a></div>
     </article>'''
 
-def render(rows, lang):
+def render(rows, lang, category=None):
     en = lang == "en"
     i = int(en)
     title = tr(lang,"中文卒中资源库｜中国中风康复、照护与公益资源","Chinese Stroke Resources | Stroke Recovery, Care & Community in China")
     desc = tr(lang,"查找中国大陆的卒中科普、康复、医疗机构、职业培训、公益与研究技术资源。查看原始来源，参与双语资源共建。","Find bilingual, source-linked stroke education, rehabilitation, care directories, professional training and research in mainland China. Browse resources and contribute on GitHub.")
-    categories = "".join(f'<option value="{k}">{esc(v[i])}</option>' for k,v in CATS.items())
+    suffix = f"categories/{category}/" if category else ""
+    all_rows = rows
+    if category:
+        rows = [row for row in rows if row["category"] == category]
+        title = f"{CATS[category][i]} | " + tr(lang,"中文卒中资源库","Chinese Stroke Resources")
+        desc = tr(lang,f"浏览{CATS[category][i]}的目录来源、原始链接、核查日期和证据范围。",f"Browse {CATS[category][i].lower()} source listings, original links, check dates and evidence scope.")
+    category_links = "".join(f'<a class="guide" href="{loc(lang, f"categories/{key}/")}"><span>{esc(labels[i])}</span><span>{sum(row["category"] == key for row in all_rows)}</span></a>' for key,labels in CATS.items() if any(row["category"] == key for row in all_rows))
+    categories = "".join(f'<option value="{k}">{esc(v[i])}</option>' for k,v in CATS.items() if not category or category == k)
     guide_cards = "".join(f'<a class="guide" href="{REPO}/blob/main/{p}"><span>{esc((zh,eng)[i])}</span><span aria-hidden="true">↗</span></a>' for zh,eng,p in GUIDES)
     cards = "".join(source_card(r,lang) for r in rows)
     nav = tr(lang,"资源","Resources")
     return f'''<!doctype html><html lang="{"en" if en else "zh-CN"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
-    <link rel="canonical" href="{DOMAIN}{loc(lang)}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}/"><link rel="alternate" hreflang="en" href="{DOMAIN}/en/"><link rel="alternate" hreflang="x-default" href="{DOMAIN}/">
+    <link rel="canonical" href="{DOMAIN}{loc(lang,suffix)}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}{loc("zh",suffix)}"><link rel="alternate" hreflang="en" href="{DOMAIN}{loc("en",suffix)}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{loc("zh",suffix)}">{'<meta name="robots" content="noindex,follow">' if category and len(rows)<3 else ""}
     <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Chinese Stroke Resources"><meta property="og:url" content="{DOMAIN}{loc(lang)}"><meta property="og:locale" content="{"en_US" if en else "zh_CN"}"><meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="/assets/style.css"><script src="/assets/search.js" defer></script></head><body>
     <a class="skip" href="#main">{tr(lang,"跳到内容","Skip to content")}</a>
-    <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark" aria-hidden="true">中</span><span>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#contribute">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en")}">{"中文" if en else "English"}</a></nav></div></header>
+    <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark" aria-hidden="true">中</span><span>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#contribute">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
     <aside class="emergency" aria-label="{tr(lang,"急救提醒","Emergency notice")}"><div class="shell"><strong>{tr(lang,"疑似卒中：在中国大陆立即拨打 120。","Suspected stroke in mainland China: call 120 immediately.")}</strong> {tr(lang,"即使症状缓解，也要立即求助。","Even if symptoms improve.")} <a href="https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml">{tr(lang,"官方科普","Official guidance")}</a></div></aside>
     <main id="main" class="shell">
-    <section class="hero"><div><p class="eyebrow">Stroke Technology · {tr(lang,"公益项目","Public-good project")}</p><h1>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions"><a class="primary" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
+    <section class="hero"><div><p class="eyebrow">Stroke Technology · {tr(lang,"公益项目","Public-good project")}</p><h1>{esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions"><a class="primary" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
     <section id="guides"><div class="section-heading"><h2>{tr(lang,"按主题浏览","Browse by topic")}</h2><p>{tr(lang,"指南在 GitHub 上阅读，保留草稿与审阅状态。","Read the original GitHub guides, including draft and review status.")}</p></div><div class="guide-grid">{guide_cards}</div></section>
-    <section id="resources"><div class="section-heading"><h2>{tr(lang,"查找来源","Find sources")}</h2><p>{tr(lang,"目录仅供参考，不用于急救转诊、诊断或个体治疗。","Directory for reference only, not emergency routing, diagnosis or individual treatment.")}</p></div>
+    <section aria-label="{tr(lang,"资源分类","Resource categories")}"><div class="section-heading"><h2>{tr(lang,"资源分类","Resource categories")}</h2><p><a href="{loc(lang)}#resources">{tr(lang,"查看全部来源","View all sources")}</a></p></div><div class="guide-grid">{category_links}</div></section><section id="resources"><div class="section-heading"><h2>{tr(lang,"查找来源","Find sources")}</h2><p>{tr(lang,"目录仅供参考，不用于急救转诊、诊断或个体治疗。","Directory for reference only, not emergency routing, diagnosis or individual treatment.")}</p></div>
     <div class="filters" hidden><div><label for="query">{tr(lang,"搜索主题（不要输入个人信息）","Search topics (no personal details)")}</label><input id="query" type="search" autocomplete="off" maxlength="120" placeholder="{tr(lang,"例如：康复、深圳、失语","e.g. rehab, Shenzhen, aphasia")}"></div><div><label for="category">{tr(lang,"资源分类","Category")}</label><select id="category"><option value="">{tr(lang,"全部分类","All categories")}</option>{categories}</select></div><button id="reset" type="button">{tr(lang,"清除","Reset")}</button></div>
     <p id="count" role="status" aria-live="polite" data-of="{tr(lang,"条匹配来源","matching sources")}">{len(rows)} {tr(lang,"条目录来源","catalog sources")}</p>
     <p id="empty" hidden>{tr(lang,"未找到匹配来源。请选择更广泛的主题或提交缺失资源。","No matching sources. Broaden your query or propose a missing resource.")} <a href="#contribute">{tr(lang,"参与共建","Contribute")}</a></p>
@@ -110,10 +117,17 @@ def build():
         (OUT / directory).mkdir(exist_ok=True)
     for lang, path in (("zh", "index.html"), ("en", "en/index.html")):
         (OUT / path).write_text(render(rows,lang), encoding="utf-8")
+        for category in CATS:
+            if not any(row["category"] == category for row in rows):
+                continue
+            path = OUT / loc(lang, f"categories/{category}/").strip("/") / "index.html"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(render(rows, lang, category), encoding="utf-8")
     for file in ("style.css", "search.js"):
         shutil.copyfile(ROOT / "web" / file, OUT / "assets" / file)
     (OUT / "data/sources.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    urls = ("https://china.stroke.tools/", "https://china.stroke.tools/en/")
+    urls = [DOMAIN + loc(lang) for lang in ("zh","en")]
+    urls += [DOMAIN + loc(lang, f"categories/{category}/") for lang in ("zh","en") for category in CATS if sum(row["category"] == category for row in rows) >= 3]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+ "".join(f"<url><loc>{xml_escape(u)}</loc></url>" for u in urls) +"</urlset>\n",encoding="utf-8")
     # Preview is not an instruction to deploy or change live crawler policy.
     (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n# Preview only; review policy before production launch.\n",encoding="utf-8")
