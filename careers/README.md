@@ -4,6 +4,7 @@
 
 1. **Find your role / 找方向：** [31 role profiles in Chinese and English](roles/README.md) cover ambulance services, inpatient care, rehabilitation, community care, technical work and research.
 2. **Check entry requirements / 核对入门条件：** [Credential and training pathways](training/README.md) distinguish education, registration, technical exams, placements and short courses.
+- [冷门岗位、证书核查与劳动力数据 / Underlooked careers, credential checks and workforce data](training/credential-evidence.md)
 3. **Find a local route / 查找本地机构：** [Training and employment lookup](institutions/README.md) gives search terms, named examples, and rules for interpreting reputation rankings.
 4. **Contribute without a clinical credential / 参与公益：** [awareness and public materials](../awareness/README.md), [participation pathways](../GET_INVOLVED.md), or [gap and ideas board](../ideas/README.md). Do not offer assessment or clinical advice as a volunteer.
 
