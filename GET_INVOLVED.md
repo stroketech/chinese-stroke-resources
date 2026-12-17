@@ -20,3 +20,5 @@ Pick one verifiable contribution. Do not post medical records, photos, contact d
 - Share a public, dated recruitment or training notice with role, place and prerequisites, or verify one adult rehabilitation or community referral route without contacting patients. [地方查询 / Local lookup](careers/institutions/README.md).
 - Help a clinician or community organizer check a captioned and print-friendly awareness resource. [科普与参与 / Campaign guide](awareness/campaigns/README.md).
 - Take a small mapping idea with a public source and one check. Mark genuine unknowns instead of inferring lack of service. [点子板 / Ideas board](ideas/README.md).
+
+- [公益参与、地方报名和核实 / Community participation and verification](community/participate.md): nonclinical example, official signup routes, closed listing safeguards and registered charity checks. These are not partner endorsements.
