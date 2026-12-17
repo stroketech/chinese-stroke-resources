@@ -10539,5 +10539,1266 @@
         "registry_url": null
       }
     }
+  },
+  {
+    "id": "innermongolia-peoples-hospital-neurorehab",
+    "category": "rehab",
+    "title_zh": "内蒙古自治区人民医院康复医学科",
+    "title_en": "Inner Mongolia People’s Hospital neurorehabilitation",
+    "jurisdiction": "内蒙古 / Inner Mongolia",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.nmgyy.cn/ksjs/info/433.html",
+    "scope_note": "康复科将脑卒中列入神经康复服务；未核实名额、资格或费用。 / The department lists stroke among its neurological rehabilitation services; current intake and cost not independently verified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "inner-mongolia"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "jilin-province-peoples-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "吉林省人民医院康复医学诊治中心",
+    "title_en": "Jilin Provincial People’s Hospital rehabilitation centre",
+    "jurisdiction": "吉林 / Jilin",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.jilinsrmyy.cn/zdks_1/102.html",
+    "scope_note": "中心列脑卒中康复并介绍语言认知评估相关服务；不是康复疗效证据。 / The centre lists post-stroke rehab and language/cognition assessment capabilities, not patient outcomes.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "jilin"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "aphasia",
+        "cognitive-impairment"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "qinghai-province-peoples-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "青海省人民医院康复医学科",
+    "title_en": "Qinghai Provincial People’s Hospital stroke rehabilitation",
+    "jurisdiction": "青海 / Qinghai",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.qhsrmyy.cn/index.php?c=show&id=750",
+    "scope_note": "医院列脑卒中运动、言语、吞咽和认知康复；请核实转诊和接收情况。 / Hospital lists post-stroke movement, speech, swallowing and cognition rehabilitation; confirm eligibility and intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "qinghai"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "dysphagia",
+        "motor-impairment",
+        "cognitive-impairment"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "hohhot-first-neurorehab",
+    "category": "rehab",
+    "title_zh": "呼和浩特市第一医院神经康复",
+    "title_en": "Hohhot First Hospital neurological rehabilitation",
+    "jurisdiction": "内蒙古 / Inner Mongolia",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.hsdyyy.org.cn/index/Index/show/id/51",
+    "scope_note": "医院报告卒中康复及运动、作业与言语治疗；未核实预约。 / Hospital describes post-stroke movement, occupational and speech therapy; appointments not verified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "inner-mongolia"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "liaoning-second-veterans-rehab",
+    "category": "rehab",
+    "title_zh": "辽宁省第二荣军优抚医院康复医学科",
+    "title_en": "Liaoning Second Veterans Welfare Hospital rehabilitation",
+    "jurisdiction": "辽宁 / Liaoning",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.lnrongyuan.com/?page_id=1741",
+    "scope_note": "医院列脑卒中服务及物理、作业、言语康复；不推断普通公众、退役军人或保险资格。 / Hospital lists stroke and PT, OT and speech capabilities; public, veteran and insurance eligibility must be confirmed.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "liaoning"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "ningxia-uni-hospital-stroke-rehab-group",
+    "category": "rehab",
+    "title_zh": "宁夏医科大学总医院卒中康复组",
+    "title_en": "Ningxia Medical University General Hospital stroke rehabilitation group",
+    "jurisdiction": "宁夏 / Ningxia",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.nyfy.com.cn/department_details_g7yU_233.html",
+    "scope_note": "医院列卒中相关运动、认知、言语及吞咽康复组，不代表独立转诊或费用信息。 / Hospital lists a team addressing post-stroke movement, cognition, speech and swallowing; current referrals and costs unverified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "ningxia"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment",
+        "cognitive-impairment",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "gansu-lunghua-affiliated-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "上海中医药大学附属龙华医院甘肃医院康复医学科",
+    "title_en": "Longhua Hospital Gansu campus stroke rehabilitation",
+    "jurisdiction": "甘肃 / Gansu",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://zyxyfy.com/ksdh/ywjg/lcks/nkxt/kfyxk/ksjs27",
+    "scope_note": "甘肃院区列明卒中后吞咽、言语和肢体康复及物理、作业和言语治疗；不评价所列疗法疗效。 / Gansu campus describes PT, OT and speech services for post-stroke impairments; no endorsement of treatments listed.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "gansu"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "dysphagia",
+        "motor-impairment"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "qinghai-redcross-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "青海红十字医院卒中康复",
+    "title_en": "Qinghai Red Cross Hospital stroke rehabilitation",
+    "jurisdiction": "青海 / Qinghai",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.qhrch.cn/nkxt/213.html",
+    "scope_note": "康复科列脑卒中相关偏瘫、失语及吞咽障碍服务；未核实当前就诊名额。 / Department lists post-stroke hemiplegia, aphasia and dysphagia rehabilitation; no live slots confirmed.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "qinghai"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment",
+        "aphasia",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "jilin-faw-aphasia-rehab",
+    "category": "rehab",
+    "title_zh": "吉林省一汽总医院失语康复",
+    "title_en": "Jilin FAW General Hospital aphasia rehabilitation",
+    "jurisdiction": "吉林 / Jilin",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.jlyqzyy.cn/specialized_Details/1.html",
+    "scope_note": "医院介绍卒中后失语服务以及语言治疗团队；属于院方服务记录，不验证效果或当前接收。 / Hospital documents post-stroke aphasia services and speech staffing; this verifies neither outcomes nor current intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "jilin"
+      ],
+      "services": [
+        "speech-language",
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "aphasia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "yunnan-xiangyun-county-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "云南祥云县人民医院卒中康复",
+    "title_en": "Xiangyun County People’s Hospital stroke rehabilitation",
+    "jurisdiction": "云南 / Yunnan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.xyxrmyy.cn/index.php/construction/introduce/32.html",
+    "scope_note": "县医院描述卒中后运动、言语、吞咽与日常活动康复，以及与乡镇的工作站协作；不据此推断各乡镇接收。 / County hospital documents movement, speech, swallowing and daily-living rehabilitation plus township links; no intake inferred for individual township sites.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "yunnan"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing",
+        "rural-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "yunnan-baoshan-stroke-speech-swallow",
+    "category": "rehab",
+    "title_zh": "保山市人民医院卒中言语及吞咽康复",
+    "title_en": "Baoshan People’s Hospital stroke speech and swallowing rehabilitation",
+    "jurisdiction": "云南 / Yunnan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.baoshan.gov.cn/info/23636/9798804.htm",
+    "scope_note": "市政府刊载医院科室资料，列卒中失语、构音和吞咽康复；预约以医院评估为准。 / Municipal publisher reproduces department information including post-stroke aphasia, dysarthria and dysphagia; access requires provider confirmation.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "yunnan"
+      ],
+      "services": [
+        "speech-language",
+        "swallowing",
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "aphasia",
+        "dysarthria",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "gansu-zhangye-tcm-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "张掖市中医医院卒中康复科服务记录",
+    "title_en": "Zhangye TCM Hospital stroke rehabilitation service profile",
+    "jurisdiction": "甘肃 / Gansu",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.zhangye.gov.cn/wjw/dzdt/gzdt/202510/t20251015_1464718.html",
+    "scope_note": "市卫健委报道该院神经康复及乡镇科普；不采纳报道中的疗效或对比结论。 / The health commission documents a hospital neurorehab service and township outreach; the report does not independently establish clinical outcomes.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2025-10-15",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "gansu"
+      ],
+      "services": [
+        "rehabilitation",
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "yunnan-university-affiliated-neurorehab",
+    "category": "rehab",
+    "title_zh": "云南大学附属医院神经康复",
+    "title_en": "Affiliated Hospital of Yunnan University neurological rehabilitation",
+    "jurisdiction": "云南 / Yunnan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.ynshhyy.com/KeShiJieShao/KangFuYiXueKe/index.html",
+    "scope_note": "院方列脑血管病康复亚专业，并在门诊设物理、作业和言语治疗；请确认具体院内安排。 / Department lists a cerebrovascular rehabilitation specialty and outpatient PT, OT and speech services; confirm availability and placement.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "yunnan"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "xian-jiaotong-second-stroke-speech-cognition",
+    "category": "rehab",
+    "title_zh": "西安交通大学第二附属医院卒中言语及认知康复",
+    "title_en": "Xi’an Jiaotong University Second Hospital stroke speech and cognitive rehabilitation",
+    "jurisdiction": "陕西 / Shaanxi",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.xjefy.cn/defsyy/info/7851/415101.htm",
+    "scope_note": "院方介绍卒中相关失语、构音和认知评估及康复；非自助治疗指导。 / Hospital lists post-stroke aphasia, dysarthria and cognitive assessment and rehabilitation; not self-treatment guidance.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "shaanxi"
+      ],
+      "services": [
+        "speech-language",
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "aphasia",
+        "dysarthria",
+        "cognitive-impairment"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "hainan-second-peoples-neurorehab",
+    "category": "rehab",
+    "title_zh": "海南省第二人民医院神经康复",
+    "title_en": "Hainan Second People’s Hospital neurological rehabilitation",
+    "jurisdiction": "海南 / Hainan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.hnwzs.cn/sys-nd/1153.html",
+    "scope_note": "医院康复科列卒中并设物理、作业和言语治疗；不推断省内其他机构提供同等服务。 / The hospital lists stroke and PT, OT and speech services; this does not imply equivalent services elsewhere in Hainan.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "hainan"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shanghai-huashan-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "复旦大学附属华山医院卒中康复",
+    "title_en": "Fudan University Huashan Hospital stroke rehabilitation",
+    "jurisdiction": "上海 / Shanghai",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.huashan.org.cn/info/4861/217361.htm",
+    "scope_note": "院方列卒中后运动、言语与吞咽康复；不同院区与预约资格须另核实。 / Hospital lists post-stroke movement, speech and swallowing rehabilitation; confirm the campus and availability.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "ningxia-stroke-rehab-training-history",
+    "category": "training",
+    "title_zh": "宁夏医科大学总医院基层卒中康复培训记录",
+    "title_en": "Ningxia Medical University General Hospital rural workforce training on stroke rehabilitation",
+    "jurisdiction": "宁夏 / Ningxia",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.nyfy.com.cn/hospital_updates/detail_g7yU_705/18567.html",
+    "scope_note": "院方报道已举办卒中后偏瘫康复培训；不作当前课程报名、认证或疗效。 / Hospital documents a past training course about post-stroke hemiplegia rehabilitation, not current enrollment, certification or effectiveness.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "ningxia"
+      ],
+      "services": [
+        "training",
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "gansu-aphasia-dysphagia-cme-archive",
+    "category": "training",
+    "title_zh": "甘肃省康复中心医院失语吞咽继续教育存档",
+    "title_en": "Gansu Rehabilitation Centre Hospital archived aphasia and dysphagia training",
+    "jurisdiction": "甘肃 / Gansu",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.gsdpf.org.cn/contents/14/338.html",
+    "scope_note": "省残联存档为2015年继续教育活动，含卒中失语及吞咽；不是当前招生或治疗。 / Provincial federation archives a 2015 continuing education course addressing post-stroke aphasia and dysphagia; not a current course or patient referral.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "gansu"
+      ],
+      "services": [
+        "training",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "aphasia",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shaanxi-province-peoples-neurological-rehab",
+    "category": "rehab",
+    "title_zh": "陕西省人民医院卒中神经康复",
+    "title_en": "Shaanxi Provincial People’s Hospital neurological rehabilitation",
+    "jurisdiction": "陕西 / Shaanxi",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.spph-sx.com/ksdh1/zyq/nk/kfyxk/ksjj.htm",
+    "scope_note": "院方资料列卒中早期康复；设备清单不意味着疗效或每项服务均可预约。 / Department lists early stroke rehabilitation; its equipment inventory does not prove outcomes or availability of individual modalities.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "shaanxi"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "chongqing-southwest-university-hospital-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "重庆西南大学医院神经康复",
+    "title_en": "Southwest University Hospital neurorehabilitation in Chongqing",
+    "jurisdiction": "重庆 / Chongqing",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://xndxyy.swu.edu.cn/info/1220/3478.htm",
+    "scope_note": "校医院列卒中后遗症、言语及吞咽康复；未核实非本校人员接收。 / University hospital lists post-stroke, speech and swallowing rehabilitation; off-campus access not verified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "chongqing"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "wuhan-hust-campus-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "华中科技大学医院卒中康复",
+    "title_en": "Huazhong University of Science and Technology Hospital stroke rehabilitation",
+    "jurisdiction": "湖北 / Hubei",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://hospital.hust.edu.cn/ksdh/kfyxk.htm",
+    "scope_note": "大学医院将脑卒中与言语、吞咽及认知障碍纳入诊疗范围；不代表同济医院或非校内人员接收。 / University hospital lists stroke and speech, swallowing and cognitive disorders; not the Tongji affiliate or proof of public access.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "hubei"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "dysphagia",
+        "cognitive-impairment"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "xianning-hbust-second-hospital-rehab",
+    "category": "rehab",
+    "title_zh": "湖北科技学院附属第二医院神经康复",
+    "title_en": "Hubei University of Science and Technology Second Affiliated Hospital neurorehabilitation",
+    "jurisdiction": "湖北 / Hubei",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://lcyx.hbust.edu.cn/ksdh/lcyjks/ylks/kfyxk.htm",
+    "scope_note": "咸宁院方列卒中后遗症神经康复；未核实费用、治疗排期或转介方式。 / Xianning hospital describes neurological rehabilitation for stroke sequelae; fees, schedule and referral process remain unverified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "hubei"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "chengdu-university-affiliated-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "成都大学附属医院卒中康复",
+    "title_en": "Chengdu University Affiliated Hospital stroke rehabilitation",
+    "jurisdiction": "四川 / Sichuan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://cdfy120.cdu.edu.cn/ylksn/fssks/kfyxk/kfyxkjs.htm",
+    "scope_note": "院方列脑卒中偏瘫及康复评估；未核实接收时间或适合的治疗方案。 / Hospital describes assessment and rehabilitation including post-stroke hemiplegia; availability and individual suitability are unknown.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "sichuan"
+      ],
+      "services": [
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "taiyuan-taihang-neurorehab",
+    "category": "rehab",
+    "title_zh": "太原太航医院脑血管病后康复",
+    "title_en": "Taiyuan Taihang Hospital rehabilitation after cerebrovascular events",
+    "jurisdiction": "山西 / Shanxi",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.tysthyy.cn/index.php?a=show&c=index&catid=30&id=71&m=content",
+    "scope_note": "院方科室页将脑出血、脑栓塞与相应肢体、语言和吞咽障碍列入服务范围；未核实接收。 / Department lists services for impairments after cerebral hemorrhage or embolism, including language and swallowing; not verified intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "shanxi"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shandong-provincial-hospital-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "山东省立医院脑血管病康复组",
+    "title_en": "Shandong Provincial Hospital cerebrovascular rehabilitation",
+    "jurisdiction": "山东 / Shandong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.sph.com.cn/Html/Departments/Main/Index_316.html",
+    "scope_note": "院方明确脑血管康复组，并列肢体、言语和吞咽康复能力；预约请核实院区。 / Hospital describes a cerebrovascular rehab team and movement, speech and swallowing services; confirm campus and booking.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "shandong"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "harbin-medical-university-second-rehab-reopening",
+    "category": "rehab",
+    "title_zh": "哈尔滨医科大学附属第二医院卒中康复开诊记录",
+    "title_en": "Harbin Medical University Second Hospital stroke rehab reopening record",
+    "jurisdiction": "黑龙江 / Heilongjiang",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.hrbmush.edu.cn/info/1788/1882.htm",
+    "scope_note": "院方2023年报道康复门诊和住院服务开诊，涵盖卒中、物理、作业、言语及吞咽；为历史报道。 / A 2023 hospital report documents outpatient and inpatient rehabilitation for stroke, including PT, OT, speech and swallowing; historical service evidence.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2023-04-11",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "historical",
+      "provinces": [
+        "heilongjiang"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "yantai-haigang-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "烟台海港医院卒中康复",
+    "title_en": "Yantai Haigang Hospital stroke rehabilitation",
+    "jurisdiction": "山东 / Shandong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.ythghospital.com/ksdh/lcks/kfyxk/",
+    "scope_note": "院方列脑梗与脑出血后偏瘫、言语和吞咽康复；不从设备或服务介绍推断效果。 / Department lists post-infarct and post-hemorrhage rehabilitation for hemiplegia, speech and swallowing; no outcome or intake inferred.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "shandong"
+      ],
+      "services": [
+        "rehabilitation",
+        "speech-language",
+        "swallowing"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [
+        "motor-impairment",
+        "dysphagia"
+      ],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   }
 ]
