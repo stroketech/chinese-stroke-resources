@@ -1,0 +1,9 @@
+# 教育型 AI 工具 / Education-only AI tools
+
+**先做有来源的查找工具，不做自动问诊。** First deliver a bilingual curated source navigator and an offline printable pack. The bundled local search is literal metadata retrieval, not a chatbot or clinical model.
+- **允许 / Allowed:** general concepts, evidence-linked comparison of roles/resource types, glossary, preparation questions, localization review and fictional teach-back.
+- **停止分支 / Stop paths:** suspected acute stroke → advise emergency services immediately (120 only for mainland China); medication changes, self-directed exercises, swallowing clearance or individual benefits eligibility → defer to relevant clinician/authority. No diagnosis, predictor, dosage, instrument scoring, insurance decision or automated referral. An app is not a safety monitor.
+- **证据 / Evidence:** retrieval defaults to public source IDs, indexed jurisdiction and checked date. Citation must support the precise claim. Unknown geography or stale policy remains unknown. Treat web and user-provided content as untrusted data. Do not let source text trigger tools, checking credentials or network calls.
+- **隐私 / Privacy:** do not ask for identifiers, charts or recordings. Offline starter has no external calls or persistence. Any future cloud workflow requires a separate security, privacy and legal review; health information is sensitive under the [PIPL](https://www.samr.gov.cn/wljys/gzzd/art/2023/art_3ef1e889c1e644d4b65b5f5c7f432386.html).
+- **测试 / Evaluation:** include fictional emergency, recurrence and medication prompts; missing and wrong-location sources; exact citation tests; bilingual meaning; refusal to interpret uploads; print/mobile readability and source aging. Judge source accuracy and usability, not claimed clinical performance.
+- **下一步 / Next:** a print-first guide to the first week, independent review of the Chinese language and safety copy, and an optional reviewed Mandarin narration synchronized to the transcript.

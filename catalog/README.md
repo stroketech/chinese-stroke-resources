@@ -1,0 +1,93 @@
+# 可信来源索引 / Source catalog
+
+57 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+
+## 识别与科普 / Recognition
+
+- [国家卫健委：中风120 / NHC: Stroke 120](https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml) · **全国 / Mainland China** · 政府科普 / public guidance. 疑似卒中立即拨120 / Emergency guidance.
+- [北京：BE FAST 与120 / Beijing: BE FAST and 120](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202610/t20261029_4923017.html) · **北京 / Beijing** · 政府科普 / public guidance. 说明症状、发病时间及地址 / Recognition and dispatch.
+- [世卫组织：卒中 / WHO stroke fact sheet in Chinese](https://www.who.int/zh/news-room/fact-sheets/detail/stroke) · **全球 / Global** · 国际机构 / agency. 中英文科普；急救号码须本地化 / Localize emergency number.
+- [中国卒中学会：公众教育材料 / CSA: public education packet](https://chinastroke.kejie.org.cn/a1445.html?menu_id=153) · **全国 / Mainland China** · 学会资料 / society resources. 海报和手册仅链接，未核实再利用授权 / Link only.
+
+## 预防 / Prevention
+
+- [国家卫健委：脑血管病防治指南 / NHC cerebrovascular guideline, 2024 edition](https://www.nhc.gov.cn/cms-search/downFiles/5683726a96d341dba9aa8090ed2f0734.pdf) · **全国 / Mainland China** · 临床指南 / guideline. 含预防、治疗和康复，供专业参考 / Professional reference.
+- [中国卒中防治报告摘要 / China Stroke Prevention and Control Report summary](https://pmc.ncbi.nlm.nih.gov/articles/PMC12795483/) · **全国 / Mainland China** · 报告 / surveillance synthesis. 报告年份与数据年份不同 / Check dataset year.
+
+## 数据和研究 / Research
+
+- [中国卒中统计2023 / China Stroke Statistics 2023](https://pubmed.ncbi.nlm.nih.gov/42538143/) · **全国 / Mainland China** · 研究 / modeled + hospital data. 新发、现患和死亡不可互除 / Separate denominators.
+- [首次卒中队列随访 / First-stroke outcome cohort](https://pubmed.ncbi.nlm.nih.gov/34329730/) · **全国 / Mainland China** · 研究 / hospital cohort. 生存者复发和出院患者死亡分别计算 / Separate populations.
+- [卒中后运动康复时间研究 / CPASS early motor therapy study](https://pubmed.ncbi.nlm.nih.gov/34544853/) · **美国 / United States** · 研究 / phase II randomized. 上肢研究，不是康复截止日期 / Not a recovery deadline.
+
+## 康复 / Rehabilitation
+
+- [国家卫健委：卒中康复规范 / NHC stroke rehabilitation guidance](https://www.nhc.gov.cn/cms-search/downFiles/674273fa2ec049cc97ff89102c472155.pdf#page=452) · **全国 / Mainland China** · 技术规范 / technical guidance. 个体化与分阶段康复 / Individualized transitions.
+- [国家卫健委：康复双向转诊标准（试行） / NHC rehabilitation referral standard (trial)](https://www.nhc.gov.cn/zwgkzt/pyzgl1/201304/5c574b241c954ee48aa27490156fe4ae.shtml) · **全国 / Mainland China** · 政策 / legacy referral standard. 核实当地现行流程 / Check local implementation.
+- [国家卫健委：脑卒中患者膳食指导 / NHC dietary guidance for stroke](https://www.nhc.gov.cn/ewebeditor/uploadfile/2017/08/20170811094322565.pdf) · **全国 / Mainland China** · 卫生行业标准 / standard. 不是个人吞咽处方 / Not individual swallow clearance.
+- [NICE：卒中后康复 / NICE stroke rehabilitation](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) · **英国 / UK** · 指南 / guideline. 非中国医保或转诊规则 / Not local policy.
+- [北京宣武医院出院与门诊随访案例 / Xuanwu Hospital discharge and follow-up example](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261208_4976354.html) · **北京 / Beijing** · 政府报道 / implementation example. 机构做法，不是疗效证据 / Not measured outcomes.
+
+## 医疗机构与转诊网络 / Care and networks
+
+- [全国卒中急救地图 / National stroke emergency map](https://ditu.chinasdc.cn/) · **全国 / Mainland China** · 项目目录 / network directory. 非实时容量；急症由120调度 / Not live capacity.
+- [国家卫健委：卒中中心建设与管理（2026） / NHC stroke centre standards (2026)](https://www.nhc.gov.cn/yzygj/c100067/202607/24e8f36fdb2a4248864fa80eff5b800c.shtml) · **全国 / Mainland China** · 机构标准 / institutional guidance. 机构规范，非个人资质 / Not personal certification.
+- [深圳市急救中心：120网络 / Shenzhen Emergency Centre 120 network](https://wjw.sz.gov.cn/szsjjzx/jggk_161338/120wl/) · **深圳 / Shenzhen** · 官方目录 / official directory. 急救站点不等于卒中中心 / EMS site ≠ stroke centre.
+- [深圳卒中中心公告 / Official Shenzhen stroke centre announcement](https://wjw.sz.gov.cn/szsjjzx/xxgk/zbgg/content/post_11893669.html) · **深圳 / Shenzhen** · 历史公告 / historical announcement. 不是实时名录或排名 / Not current capacity or rank.
+- [深圳卒中急救地图地方标准 / Shenzhen stroke emergency map standard](https://amr.sz.gov.cn/xxgk/qt/tzgg/bzh/content/post_9931051.html) · **深圳 / Shenzhen** · 地方标准 / local standard. 流程标准，非名录 / Standard, not list.
+- [北京大学深圳医院高级卒中中心 / Peking University Shenzhen Hospital stroke centre](https://www.sz.gov.cn/ztfw/ylws/wyk_183937/content/post_10908046.html) · **深圳 / Shenzhen** · 政府核实 / historical official profile. 2023确认；核实时段与能力 / Confirm current service.
+- [深圳大学附属华南医院 / South China Hospital of Shenzhen University](https://www.sz.gov.cn/hospital/ssyy/szdxfshnyy/content/post_11449424.html) · **深圳 / Shenzhen** · 政府医院页 / hospital profile. 官方医院介绍，非转诊承诺 / Not a referral.
+- [香港大学深圳医院：作业治疗 / HKU Shenzhen Hospital occupational therapy](https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/kfyxb/zyzlk/index.html) · **深圳 / Shenzhen** · 医院科室 / clinical service. 门诊须确认安排 / Verify access.
+- [福田社区康复服务 / Futian community rehabilitation](https://www.szft.gov.cn/bmxx_qt/qcjrlhh/gzdt/cldt/content/post_12626549.html) · **深圳 / Shenzhen** · 区级政府 / local services. 社区服务范例 / Local example.
+- [广州卒中急救地图公告 / Guangzhou emergency network announcement](https://wjw.gz.gov.cn/ztzl/jkgz/content/mpost_9234008.html) · **广州 / Guangzhou** · 市级公告 / municipal notice. 原公布范围；不代表当前覆盖 / Original announced scope.
+- [四川大学华西医院卒中科普与流程 / West China Hospital stroke education and pathway](https://www.wchscu.cn/public/department/nephrology/dynamics/100448.html) · **成都 / Chengdu** · 医院 / provider. 机构信息，不做质量排名 / Not ranked.
+
+## 医保与支持 / Benefits
+
+- [国家医保局：2025年医保公报 / NHSA: 2025 insurance bulletin](https://www.nhsa.gov.cn/art/2026/7/16/art_7_21451.html) · **全国 / Mainland China** · 官方统计 / official bulletin. 参保率不是康复报销率 / Enrollment ≠ reimbursement.
+- [国家政务服务平台：异地就医 / National cross-region care portal](https://gjzwfw.www.gov.cn/col/col857/index.html) · **全国 / Mainland China** · 官方办事 / official service. 按参保地和就医地规则核实 / Confirm both regions.
+- [深圳医保就医管理办法 / Shenzhen basic insurance care administration](https://www.sz.gov.cn/zfgb/2023/gb1315/content/post_11084023.html) · **深圳 / Shenzhen** · 地方规则 / municipal policy. 核对最新条款、定点和项目 / Current rules needed.
+- [深圳：异地就医直接结算 / Shenzhen cross-region direct settlement](https://hsa.sz.gov.cn/ztzl/ydjyzjjs/) · **深圳 / Shenzhen** · 办事指南 / service guide. 结算、个人负担与报销资格不同 / Distinct questions.
+- [深圳家庭病床管理办法 / Shenzhen home-bed policy](https://wjw.sz.gov.cn/gkmlpt/content/11/11671/post_11671645.html) · **深圳 / Shenzhen** · 地方办法 / local policy. 核实资格、范围和续办 / Confirm eligibility.
+- [深圳残疾人辅助器具服务办法 / Shenzhen assistive device service rules](https://www.sz.gov.cn/zfgb/2022/gb1243/content/post_9840937.html) · **深圳 / Shenzhen** · 地方办法 / local policy. 不自动适用于每位卒中患者 / Not automatic.
+- [深圳辅助器具服务目录 / Shenzhen assistive device catalogue](https://www.szns.gov.cn/main/ywzsk/shbz/content/post_12574717.html) · **深圳 / Shenzhen** · 地方目录 / local catalogue. 核对评估、型号和覆盖范围 / Verify assessment and availability.
+
+## 职业培训 / Professional training
+
+- [中华人民共和国医师法 / Physicians Law](https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html) · **全国 / Mainland China** · 法律 / law. 资格和执业注册 / Qualification and registration.
+- [医师执业注册管理办法（更新） / Physician registration rules](https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/202608/t20260819_538650.html) · **全国 / Mainland China** · 规则 / regulation. 请核对生效日与执业范围 / Check effective date and scope.
+- [住院医师规范化培训：康复医学 / Rehabilitation medicine residency standards](https://it.wchscu.cn/byh/upload/files/2025/6/977d8429e6ddf10.pdf#page=135) · **全国 / Mainland China** · 培训标准 / residency. 培训不替代注册 / Training ≠ licence.
+- [护士条例 / Nurses Regulation](https://www.nhc.gov.cn/jnr/gjhsjflfg/201405/e1d9745c0d5649c5a7bbe6683cb47e3b.shtml) · **全国 / Mainland China** · 法规 / regulation. 考试、注册、岗位培训分开 / Separate registration and CPD.
+- [卫生专业技术资格考试专业目录 / Health professional technical exam catalogue](https://www.21wecan.com/wsrcw/c100193/202611/1003488.shtml) · **全国 / Mainland China** · 考试目录 / exam catalogue. 康复医学治疗技术107/209/381 / See current eligibility.
+- [中国康复医学会言语康复专业委员会 / CARM speech rehabilitation committee](https://www.carm.org.cn/gywm/fzjg/zywyh/art/2020/art_62b0554861c74bb483b3c94287292f4d.html) · **全国 / Mainland China** · 专业团体 / society. 未证明独立全国执照 / Not proof of separate licence.
+- [中国康复医学会吞咽康复专科培训 / CARM specialty swallowing training](https://www.carm.org.cn/jypx/tzgg/art/2026/art_785b3879b2544dfcb395d2a588932f57.html) · **全国 / Mainland China** · 继续教育 / CPD. 面向符合要求的专业人员 / Not open practice authorization.
+- [卒中学会：红手环公益志愿服务 / CSA Red Bracelet volunteer pathway](https://www.csa-stroke.com/a1421.html) · **全国 / Mainland China** · 志愿科普 / volunteer education. 不提供临床资格 / Not a clinical credential.
+
+## 器械、监管与研发 / Technology
+
+- [国家药监局：政务服务与器械查询 / NMPA medical device lookup](https://www.nmpa.gov.cn/zwfwqjd/index.html) · **全国 / Mainland China** · 监管 / regulator. 查证号、适用范围、有效期 / Verify exact model, uses and status.
+- [脑机接口器械分类解读 / NMPA classification interpretation for BCI](https://www.nidc.org.cn/xxgk/zcfg/zcjd/202607011610522105082.html) · **全国 / Mainland China** · 监管解读 / classification. 分类不等于获批 / Classification is not clearance.
+- [重庆：脑机接口康复系统案例 / Chongqing BCI rehabilitation example](https://jkq.cq.gov.cn/zwxx/jkdt/202508/t20250825_14933166.html) · **重庆 / Chongqing** · 政府报道 / municipal report. 文中证号渝械注准20252190302；须另查现行登记 / Check registry.
+- [深圳先进院：脑机接口联合体 / SIAT Shenzhen BCI collaboration](https://siat.cas.cn/siatxww/hzjl/202601/t20260127_8119421.html) · **深圳 / Shenzhen** · 研发 / research. 研发，不是产品注册或任何合作承诺 / Research only.
+
+## 应用市场 / App landscape
+
+- [脑康复 / Nao Kang Fu](https://apps.apple.com/cn/app/id6783369392) · **大陆 iOS / Mainland iOS** · 开发者描述 / listing. 认知、沟通和照护功能为发布者描述 / Untested listing claims.
+- [佑宁 / Youning](https://apps.apple.com/cn/app/id6449733475) · **大陆 iOS / Mainland iOS** · 开发者描述 / listing. 卒中康复和二级预防，未验证使用体验 / Not tested.
+- [周浦康医 / Zhoupu Kangyi](https://apps.apple.com/cn/app/id6444270706) · **大陆 iOS / Mainland iOS** · 开发者描述 / listing. 机构管理，核对账号和区域限制 / Provider-oriented.
+- [脑卒中绿道 / Stroke Green Channel](https://apps.apple.com/cn/app/id1523806976) · **大陆 iOS / Mainland iOS** · 开发者描述 / listing. 急救流程工具，不是家庭急救替代品 / Not an emergency substitute.
+- [脉20 / Mai20](https://apps.apple.com/cn/app/id1600382855) · **大陆 iOS / Mainland iOS** · 开发者描述 / listing. 广义血管管理 / Broader vascular focus.
+- [Sprout / Sprout](https://apps.apple.com/cn/app/id6775510458) · **大陆 iOS / Mainland iOS** · 开发者描述 / listing. 居家康复范围较广 / Broader home rehabilitation.
+- [风起航 / 香港大学 / WeRISE, University of Hong Kong](https://stroke-cn.med.hku.hk/werise-app) · **香港 / Hong Kong** · 大学 / research team. 不推断大陆可用性 / Verify mainland availability.
+
+## 项目方免费资源与产品 / First-party resources and products
+
+- [HealStroke 日常康复伴侣 / HealStroke recovery companion](https://www.healstroke.com/) · **项目方 / First-party** · 项目工具 / project product. 有免费资源；不代表大陆上架或临床有效性 / Not China availability or effectiveness.
+- [HandTherapy.app 手功能资源 / HandTherapy.app hand resources](https://www.handtherapy.app/) · **项目方 / First-party** · 项目工具 / project product. 仅在治疗师指导下选择适合的练习 / Clinician-led selection.
+- [stroke.food 饮食资料 / stroke.food education](https://stroke.food/) · **项目方 / First-party** · 项目工具 / project product. 不替代个人吞咽计划 / Not a swallow plan.
+- [stroke.shopping 辅具浏览 / stroke.shopping equipment discovery](https://stroke.shopping/) · **项目方 / First-party** · 项目工具 / project product. 浏览免费，商品费用另计 / Browsing only; products may cost.
+- [StrokeFighter 科普漫画 / StrokeFighter educational comics](https://www.strokefighter.com/) · **项目方 / First-party** · 项目工具 / project product. 教育故事，非临床建议 / Fictional education.
+
+## 隐私 / Privacy
+
+- [个人信息保护法 / Personal Information Protection Law](https://www.samr.gov.cn/wljys/gzzd/art/2023/art_3ef1e889c1e644d4b65b5f5c7f432386.html) · **全国 / Mainland China** · 法律 / law. 健康信息敏感；不能上传病例 / No patient material.

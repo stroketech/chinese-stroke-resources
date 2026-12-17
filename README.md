@@ -11,3 +11,20 @@ We are building plain-language resources in **Simplified Chinese and English**, 
 **欢迎参与 / Contribute:** native-language editing, clinical review, accessibility, directory verification and software. Use public links or fictional examples only. **不要上传病历、照片、处方、联系方式或其他个人信息。** Do not upload patient information. Clinical templates remain labeled as drafts until local language and professional review.
 
 [Stroke Technology](https://www.stroke.technology/) · [HealStroke](https://www.healstroke.com/)
+
+## 从这里开始 / Start here
+| 我要做什么 / What I need | 阅读 / Read |
+| --- | --- |
+| 识别卒中、了解医院救治与复发预防 / Recognize stroke, understand treatment and prevention | [卒中入门 / Stroke basics](guides/stroke-basics.md) |
+| 准备出院与居家康复 / Plan the first week and understand rehabilitation | [出院清单 / First-week checklist](guides/first-week-home.md) · [康复路径 / Rehabilitation pathways](guides/rehab.md) |
+| 查卒中中心和康复服务 / Find stroke-center and rehabilitation contacts | [医疗机构 / Care directory](guides/care-directory.md) |
+| 查医保、异地结算、家庭病床和辅具 / Find benefits and official channels | [医保与支持 / Benefits](guides/benefits.md) |
+| 了解在中国从事卒中照护的职业路径 / Explore stroke-care careers in China | [职业与培训 / Training routes](guides/professionals.md) |
+| 了解应用、辅具、技术以及证据门槛 / Compare apps and technology | [产品与技术 / Apps and tools](guides/technology.md) |
+| 查所有来源或贡献数据 / Browse or contribute a source | [来源目录 / Source catalog](catalog/README.md) · [JSON](catalog/sources.json) |
+| 建设可信的中英文教育工具 / Build a source-grounded education tool | [离线查询 / Offline search](tools/README.md) · [AI 教育边界 / AI guardrails](guides/education-ai.md) · [可复用技能 / Reusable skills](skills/README.md) |
+
+## 一起做 / Work with us
+Open an issue to report a broken link, correct a translation or propose a new city entry. [贡献指南 / CONTRIBUTING](CONTRIBUTING.md) explains review states, source fields and what not to share. Public-good resources and company products are identified separately; no requirement to use a product to read this project. The catalog is a starting set, not a complete census, ranking, clinical clearance or affiliation list.
+
+**Version:** initial public review · 2026-12-17. Links are provided for reference; linked assets retain their own rights. Do not assume a reuse license for this repository’s text or assets until one is explicitly published.

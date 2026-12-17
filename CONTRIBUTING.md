@@ -1,0 +1,18 @@
+# 贡献指南 / Contributing
+
+## 我能帮什么？ / Where to start
+- **中文与英语编辑 / Language:** improve plain-language terminology; native reviewer signs off independently.
+- **临床审阅 / Clinical:** a locally qualified clinician checks applicability, source, emergency wording and any risk of self-treatment. Separate reviewer from author where possible.
+- **目录核实 / Directory:** report issuer URL, jurisdiction, date checked, evidence type, exact limitation, and next check. Verify current service before changing a record from historical or untested.
+- **无障碍 / Accessibility:** verify keyboard, zoom, contrast, linear reading order, readable printed black-and-white page, and optional audio transcript.
+- **工具 / Tools:** use fictional fixtures and keep education separate from triage, dosing and individual medical advice.
+
+## 从草稿到发布 / Review gates
+1. Add stable ID, original Chinese and English text, short evidence notes, exact source, region and checked date. Prefer authorities, regulators, hospitals, professional standards and primary research. For product listings state **publisher claim**, not outcomes.
+2. Link out unless reuse or translation rights are verified for the specific asset. Do not copy provider text, screenshots, logos or instruments into this resource directory. The original project materials' reuse license remains an owner decision.
+3. Require an independent language check. Require a local clinical check for new/changed health guidance; a licence/benefit specialist for an eligibility claim. “Source checked” is not a clinical endorsement.
+4. Test both languages, mobile/print, links, abbreviations, relevant emergency numbers and dates. Record review disposition; keep a draft marked until approved. Correct unsafe information promptly and keep a simple, dated changelog.
+5. Never post identifiable patient information, photos, case records, contact lists, logins, prescription labels or filled checklists. Use fake names and neutral examples. Do not contact patients or collect health data via this repo.
+
+## 建议议题 / Good first contributions
+Verify a city’s current stroke-network notice, improve the first-week checklist wording, review the difference between aphasia and dysphagia, or test the print layout. Include one proposed change per pull request, with links and any questions. For more languages, follow [the locale checklist](guides/languages.md).
