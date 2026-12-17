@@ -31,7 +31,7 @@ SOURCE_BASE = {"id", "category", "title_zh", "title_en", "jurisdiction",
                "evidence_type", "url", "scope_note", "checked", "reuse"}
 SOURCE_OPTIONAL = {"publication_date", "province", "locality", "publisher", "languages",
                    "audiences", "topics", "related_ids"}
-# The website uses these wrappers; the public manifest exports neither.
+# Accept site-only keys but project only the publication date into v1.
 SOURCE_SITE_ONLY = {"directory", "published"}
 NONPUBLIC = {"draft", "internal", "unreviewed-draft"}
 STATE = {"indexed", "proposed"}
@@ -115,6 +115,8 @@ def build(root=ROOT):
         url_index[url] = x["id"]
         catalog[x["id"]] = x
         options = {k: x[k] for k in SOURCE_OPTIONAL if k in x}
+        if x.get("published"):
+            options.setdefault("publication_date", x["published"])
         records.append(make("source", x["id"], x["category"], x["title_zh"], x["title_en"], catalog_path,
                             url=x["url"], jurisdiction=x["jurisdiction"], evidence_type=x["evidence_type"],
                             scope_note=x["scope_note"], verified_on=x["checked"], **options))

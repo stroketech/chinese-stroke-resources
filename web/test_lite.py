@@ -1,7 +1,20 @@
+from html.parser import HTMLParser
 import tempfile
 import unittest
 from pathlib import Path
 from lite import make_lite,ROOT_BUDGET,CATEGORY_BUDGET
+
+class ScriptAudit(HTMLParser):
+    def __init__(self, html):
+        super().__init__()
+        self.executable = []
+        self.feed(html)
+
+    def handle_starttag(self, tag, pairs):
+        attrs = dict(pairs)
+        if tag == "script" and (attrs.get("type") != "application/ld+json" or "src" in attrs):
+            self.executable.append(attrs)
+
 
 class LiteTests(unittest.TestCase):
     def test_small_bilingual_no_script_paths(self):
@@ -15,7 +28,7 @@ class LiteTests(unittest.TestCase):
                     self.assertLessEqual(len(s.encode()),budget)
                     self.assertIn('noindex,follow',s)
                     self.assertIn('120',s)
-                    self.assertNotRegex(s, r'<script\b(?! type="application/ld\+json">)')
+                    self.assertEqual(ScriptAudit(s).executable, [])
                     self.assertNotIn('<img',s)
                 self.assertIn('https://example.org/source',(root/"rehab"/"index.html").read_text())
                 self.assertIn('/en/lite/' if not prefix else '/lite/',(root/"index.html").read_text())

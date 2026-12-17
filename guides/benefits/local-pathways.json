@@ -401,6 +401,82 @@
         "shenzhen-eldercare-vouchers-2026-rule",
         "shenzhen-eldercare-vouchers-2026-application"
       ]
+    },
+    {
+      "id": "shantou-means-tested-aid",
+      "type": "means-tested-aid",
+      "region": "汕头 / Shantou",
+      "title_zh": "困难群众医疗救助",
+      "title_en": "Means-tested medical assistance",
+      "when": "2026-01-08 部门问答 / agency FAQ",
+      "criteria": "须由当地认定部门核实救助类别；卒中诊断不自动获得资格。 / Local authorities confirm the category; stroke itself does not establish eligibility.",
+      "documents": "向主管部门询问本类别的材料。 / Ask the authority for the exact documents required for your category.",
+      "channel": "联系当地医保经办或定点医院医保办，核实一站式结算或零星报销。 / Ask the local insurance office or designated provider about integrated settlement or manual reimbursement.",
+      "limit": "仅适用于符合规定的费用；不保证某个康复项目、辅具或居家照护报销。 / Eligible costs only; no guarantee of coverage for a specific rehab item, device or home care.",
+      "sources": [
+        "shantou-medical-assistance-faq"
+      ]
+    },
+    {
+      "id": "chaozhou-means-tested-aid",
+      "type": "means-tested-aid",
+      "region": "潮州 / Chaozhou",
+      "title_zh": "困难群众医疗救助",
+      "title_en": "Means-tested medical assistance",
+      "when": "2024-01-01 生效，公布有效期至2028-12-31；核对后续规定 / effective through the published term, subject to newer rules",
+      "criteria": "须由当地认定部门核实救助类别；卒中诊断不自动获得资格。 / Local authorities confirm the category; stroke itself does not establish eligibility.",
+      "documents": "向主管部门询问本类别的材料。 / Ask the authority for the exact documents required for your category.",
+      "channel": "联系当地医保经办或定点医院医保办，核实一站式结算或零星报销。 / Ask the local insurance office or designated provider about integrated settlement or manual reimbursement.",
+      "limit": "仅适用于符合规定的费用；不保证某个康复项目、辅具或居家照护报销。 / Eligible costs only; no guarantee of coverage for a specific rehab item, device or home care.",
+      "sources": [
+        "chaozhou-medical-assistance-rules"
+      ]
+    },
+    {
+      "id": "shanwei-means-tested-aid",
+      "type": "means-tested-aid",
+      "region": "汕尾 / Shanwei",
+      "title_zh": "困难群众医疗救助",
+      "title_en": "Means-tested medical assistance",
+      "when": "2026年待遇清单援引2024年细则 / 2026 schedule references the 2024 rules",
+      "criteria": "须由当地认定部门核实救助类别；卒中诊断不自动获得资格。 / Local authorities confirm the category; stroke itself does not establish eligibility.",
+      "documents": "向主管部门询问本类别的材料。 / Ask the authority for the exact documents required for your category.",
+      "channel": "联系当地医保经办或定点医院医保办，核实一站式结算或零星报销。 / Ask the local insurance office or designated provider about integrated settlement or manual reimbursement.",
+      "limit": "仅适用于符合规定的费用；不保证某个康复项目、辅具或居家照护报销。 / Eligible costs only; no guarantee of coverage for a specific rehab item, device or home care.",
+      "sources": [
+        "shanwei-medical-assistance-rules",
+        "shanwei-medical-benefits-2026"
+      ]
+    },
+    {
+      "id": "gx-hardship-elder-nursing",
+      "type": "means-tested-aid",
+      "region": "广西 / Guangxi",
+      "title_zh": "经济困难老年人护理补贴：向认定低保的街镇询问",
+      "title_en": "Means-tested nursing allowance: start with the township or street office handling minimum-income support",
+      "when": "2026年1月1日起，以现行政策与地方认定为准 / from Jan 1, 2026; check current policy and local determination",
+      "criteria": "自治区公布范围为70周岁及以上、纳入广西低保且重度或完全失能；核对当地扩展与排除情形。 / Published baseline: 70+, enrolled in Guangxi minimum-income support, with severe or complete dependency; check local extensions and exclusions.",
+      "documents": "先核对申请表、评估认定、低保身份和代办要求；可问书面渠道。 / Ask for the form, assessment evidence, minimum-income record, proxy rules and written application option.",
+      "channel": "向纳入低保的乡镇政府或街道办提出书面或线上申请，由县级民政审核。 / Apply in writing or online to the township or street office handling minimum-income support, subject to county civil-affairs review.",
+      "limit": "公布标准为每月200元；与重度残疾人护理补贴不可同时领取；若长护险已支付基本护理费用则不发放。非卒中专属或家属工资。 / Published baseline ¥200 monthly; not combined with severe-disability nursing allowance, and unavailable when LTC insurance already pays basic nursing costs. Not stroke-specific or caregiver wages.",
+      "sources": [
+        "guangxi-hardship-eldercare-allowance-2026"
+      ]
+    },
+    {
+      "id": "gx-ltc-rollout-check",
+      "type": "long-term-care",
+      "region": "广西 / Guangxi",
+      "title_zh": "长护险：先核对本地是否已经受理",
+      "title_en": "Long-term care insurance: verify whether local intake has opened",
+      "when": "2026实施方案，目标2028年底建成制度；未就业居民进度按各市与人群划分。 / 2026 implementation plan targets a regional system by end-2028; resident schedules vary by city and enrollee group.",
+      "criteria": "按现行地区规则核对参保、持续失能及认定；起步阶段重点保障重度失能人员。 / Confirm current local enrollment, sustained functional impairment and formal assessment; initial coverage focuses on severe dependency.",
+      "documents": "只有在确认开放后，向经办机构核对表格、失能评估和定点服务名单。 / Once intake is confirmed, ask the insurer about forms, care dependency assessment and designated providers.",
+      "channel": "先问参保地医保经办机构：有没有发布实施日期、我的参保类别是否开放、去哪里评估？ / Ask the insurance-region office for the start date, whether your enrollee category is open and where to be assessed.",
+      "limit": "钦州、防城港、河池和来宾等地未就业居民原则上2027年征缴、最迟2028年，不代表待遇现在可申请。 / For non-employed residents in Qinzhou, Fangchenggang, Hechi and Laibin, planned premium collection is in 2027 in principle and by 2028 at the latest. This does not establish current benefit intake.",
+      "sources": [
+        "guangxi-long-term-care-rollout-2026"
+      ]
     }
   ]
 }

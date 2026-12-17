@@ -65,6 +65,31 @@ For each city, distinguish acute hospitals and stroke designation from actual re
 - **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
 - **待核实 / Next verification:** 查找正式发布的卒中质控统计及当前康复转诊方式 / Seek published quality indicators and current rehab referral pathways.
 
+### 汕头 / Shantou
+
+- **职业与教育 / Careers and education:** A local public vocational college describes [康复治疗技术 / rehabilitation therapy technology](https://www.gdstpec.edu.cn/zsw/info/1005/1347.htm), including movement and occupational therapy coursework, and a separate [视觉训练与康复 / visual training and rehabilitation program](https://www.gdstpec.edu.cn/zsw/info/1005/1346.htm) centered on eye and visual function. 专业介绍不是当年招生计划、实习保证或执业资格；视觉项目也不等同于卒中后偏盲或忽略专科资质。
+- **费用支持 / Financial support:** [医保部门问答 / Municipal aid FAQ](https://www.shantou.gov.cn/ylbzj/zwgk/zcfg/content/post_2305868.html). [长期护理险答复 / Long-term care response](https://www.shantou.gov.cn/cnst/jdhy/hygq/rdhy/content/post_2580827.html) said the system had not started as of October 27, 2026; the later [provider-network consultation](https://www.shantou.gov.cn/stsylbzj/gkmlpt/content/2/2587/post_2587189.html) does not verify enrollment. 不将征求意见当作可申请待遇。
+- **缺口 / Gaps:** 核实最新省级卒中中心名单、在院与出院后服务、已发表研究及全市人群卒中指标。 / Verify current designation, rehab and follow-up intake, attributable published studies and citywide stroke measures.
+
+### 潮州 / Chaozhou
+
+- **卒中中心 / Stroke center evidence:** The [municipal 2022 performance review](https://www.chaozhou.gov.cn/attachment/0/537/537636/3874314.pdf#page=54) mentions stroke center development at the central hospital. 不是现行认证、服务能力或转诊确认。 / Not current certification, capability or referral evidence.
+- **费用支持 / Financial support:** [地方医疗救助细则 / Municipal medical assistance rules](https://www.chaozhou.gov.cn/attachment/0/538/538435/3879328.pdf#page=13) address designated-provider settlement and cross-region referrals. 请按参保地及当前规则核实。 / Confirm current requirements with the home insurance authority.
+- **缺口 / Gaps:** 最新中心名录、康复分科、职业训练、研究人员及人群统计待核实。 / Current center list, discipline-specific care, training, researchers and population data remain unverified.
+
+### 揭阳 / Jieyang
+
+- **医院 / Hospital:** [市人民医院急诊科 / City People's Hospital emergency department](https://www.jysrmyy.cn/200/index.jhtml) describes its support for a stroke center. 医院自述，不是实时接诊或主管部门等级证明。 / Hospital profile, not live intake or issuer designation.
+- **费用支持 / Financial support:** [揭阳12345 / Jieyang government services](https://12345.jieyang.gov.cn/) is for locating the responsible nonemergency office. 不是医疗救助申请，也不能代替120。 / Not an aid application or a substitute for 120.
+- **缺口 / Gaps:** 优先查县区具名卒中地图、经核实的康复项目、招生及实习公告、原始研究与全市人群数据。 / Seek named county roster entries, confirmed rehabilitation, training and placements, original studies and citywide data.
+
+### 汕尾 / Shanwei
+
+- **历史确认 / Dated designations:** The [municipal health authority's September 2024 notice](https://www.shanwei.gov.cn/swwjj/yaowen/tpxx/content/post_1076571.html) names Sun Yat-sen Memorial Hospital Shenshan Center as a tertiary hospital stroke center and Pengpai Memorial Hospital as a secondary hospital stroke center. 两家具名；五家为当时全市报告总数，不是现行名单、治疗次数或卒中发病。 / Two named records; five was the city total then, not a current roster, treatment count or incidence.
+- **费用与研究 / Benefits and research:** [2026待遇清单 / 2026 benefits schedule](https://www.shanwei.gov.cn/swsybj/gkmlpt/content/1/1215/post_1215759.html) references city assistance rules. [2024拟立项公示 / 2024 proposed research roster](https://www.shanwei.gov.cn/swskxjsj/gkmlpt/content/1/1082/post_1082089.html) is a follow-up lead, not funding or outcomes. [长护险第四次征求意见 / Fourth long-term care draft](https://www.shanwei.gov.cn/swsybj/gkmlpt/content/1/1284/post_1284119.html) is not a benefit application.
+- **缺口 / Gaps:** 复核全市最新有名名录、康复预约与分科、从业培训及居民卒中统计。 / Verify latest complete named roster, rehab intake and specialties, training, and resident-level stroke data.
+
+
 ## 广西 / Guangxi
 
 ### 南宁 / Nanning
@@ -120,7 +145,7 @@ For each city, distinguish acute hospitals and stroke designation from actual re
 - **待核实 / Next verification:** 核实最新定点医院名单、康复转诊和本地研究 / Seek current designated hospital roster, rehab referral and named local studies.
 
 ## 下一批与核查方式 / Next batches and audit protocol
-- 优先补广东其余地市（下一批：潮州、汕头、揭阳、汕尾），和广西其余地市（下一批：钦州、防城港、河池、来宾）；覆盖继续延伸到其他省份与直辖市。 / Continue remaining Guangdong and Guangxi cities first, then other provinces and municipalities. Track autonomous prefectures and other non-city units in a parallel pass; label county examples under their proper parent or as directly administered.
+- 优先补广东地市（东部四市完成首轮，下一批复核县级入口），和广西其余地市（下一批：钦州、防城港、河池、来宾）；覆盖继续延伸到其他省份与直辖市。 / Continue Guangdong county verification and the remaining Guangxi cities first, then other provinces and municipalities. Track autonomous prefectures and other non-city units in a parallel pass; label county examples under their proper parent or as directly administered.
 - Use a dated Ministry of Civil Affairs roster for the audit denominator and record boundary changes. [Official administrative-code rules](https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/202512/t20251204_528920.html) describe the annual release. One row per stable geography, with checked date and missing fields; do not count a district, hospital or publication as a city.
 - Verify each clinical claim using the appropriate issuer, hospital or department; check original papers or university pages before assigning a research specialty. Keep clinical qualification, continuous education, degree programs and historical recruitment separate.
 - Record statistical metric and subtype, age, year, case definition, geographic and population denominator, and crude versus standardized method. Keep published case counts, district data, hospital and program numbers out of citywide rate charts.

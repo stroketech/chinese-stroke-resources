@@ -1,8 +1,21 @@
+from html.parser import HTMLParser
 import json
 import unittest
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 import contribute
+
+
+class ScriptAudit(HTMLParser):
+    def __init__(self, html):
+        super().__init__()
+        self.executable = []
+        self.feed(html)
+
+    def handle_starttag(self, tag, pairs):
+        attrs = dict(pairs)
+        if tag == "script" and (attrs.get("type") != "application/ld+json" or "src" in attrs):
+            self.executable.append(attrs)
 
 
 class ContributionTests(unittest.TestCase):
@@ -14,7 +27,7 @@ class ContributionTests(unittest.TestCase):
             self.assertIn(f'href="{other}"', s)
             self.assertIn("public-resource-template.md", s)
             self.assertNotIn("<form", s)
-            self.assertNotRegex(s, r'<script\b(?! type="application/ld\+json">)')
+            self.assertEqual(ScriptAudit(s).executable, [])
             warning = contribute.WARNING_EN if lang == "en" else contribute.WARNING_ZH
             self.assertLess(s.index(warning), s.index("/issues/new"))
 
