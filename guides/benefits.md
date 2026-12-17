@@ -6,6 +6,8 @@
 
 **先看 [26个地方办事入口 / 26 local pathways](benefits/local-pathways.md).** Includes Guangxi, Guangdong, Beijing, Shanghai, Fujian, Jilin, Jiangsu, Chongqing and a Chengdu–Chongqing arrangement. Each entry distinguishes where to apply, which materials to verify, dates and limits. 全国政策另列，不计作地方入口。These are selected examples, not a nationwide census or verification of queue, stock or an award.
 
+[按谁获益浏览：康复者与照护者 / Browse by beneficiary: survivor and caregiver](benefits/caregiver-survivor-routes.md) · [网页](https://china.stroke.tools/benefits/) · [English web guide](https://china.stroke.tools/en/benefits/).
+
 ## First three calls / 家庭先问三处
 
 1. **医院医保办与康复团队 / Hospital insurance desk and rehab team:** ask for an itemized estimate, item codes, proposed date and whether the location and exact services are designated. Separate inpatient, ordinary outpatient, outpatient-specific disease, devices, home services and transport. 先拿费用清单，再问项目、限额、机构和目录，不只问“医保能不能报”。
