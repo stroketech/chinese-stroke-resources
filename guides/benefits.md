@@ -1,22 +1,34 @@
-# 医保、家庭支持和辅具 / Insurance and support
-> 供公众阅读或审阅的教育资料，不替代急救、诊疗或个人康复计划。  
-> Educational reference. Draft clinical templates need local professional and language review before distribution.
+# 卒中康复费用与家庭支持 / Stroke recovery costs and family support
 
-2025年底，国家医保局报告基本医保参保率约95%。参保不等于每项康复费用可报销，不代表医院、项目、设备和家庭照护都在范围内。  
-Basic medical insurance enrollment around 95% at end-2025 does not mean 95% of costs are paid or everyone has the same rehab access. [NHSA bulletin](https://www.nhsa.gov.cn/art/2026/7/16/art_7_21451.html).
+**中国大陆 / Mainland China. 核实日期 / Checked: 2026-12-17.** 政策查询与办事导航，不是法律、医疗或个人资格判断。Navigation to published policies, not legal advice, treatment advice, an application service or a decision on personal eligibility.
 
-| 问题 / Question | 官方入口或核实方法 / Official route |
+> 疑似卒中立即拨打120。不要先办医保手续。 / For suspected stroke in mainland China, call 120 now. Do not delay for insurance paperwork.
+
+**先看 [23个地方办事入口 / 23 local pathways](benefits/local-pathways.md).** Includes Guangdong, Beijing, Shanghai, Fujian, Jilin, Jiangsu, Chongqing and a Chengdu–Chongqing arrangement. Each entry distinguishes where to apply, which materials to verify, dates and limits. 全国政策另列，不计作地方入口。These are selected examples, not a nationwide census or verification of queue, stock or an award.
+
+## First three calls / 家庭先问三处
+
+1. **医院医保办与康复团队 / Hospital insurance desk and rehab team:** ask for an itemized estimate, item codes, proposed date and whether the location and exact services are designated. Separate inpatient, ordinary outpatient, outpatient-specific disease, devices, home services and transport. 先拿费用清单，再问项目、限额、机构和目录，不只问“医保能不能报”。
+2. **参保地医保经办机构 / Insurance coordination office:** confirm patient plan, out-of-area filing, designated connected provider, treatment and claim date, approvals, copays and annual cap. For nonurgent out-of-province care, use the [national direct settlement guide](https://www.nhsa.gov.cn/art/2025/3/16/art_14_16010.html) and [government services portal](https://gjzwfw.www.gov.cn/col/col857/index.html). 备案成功不等于涉及的每一项费用都可直接结算。
+3. **街镇、社区卫生服务或残联 / Township or neighborhood support, community health, and disability federation:** ask which office handles assessments, equipment, welfare and assistance; request the official current checklist before sharing documents or buying anything. 残疾等级、照护评估和医疗救助资格必须分别办；如可代办，向官方核对委托材料。
+
+At end-2025 the [NHSA bulletin](https://www.nhsa.gov.cn/art/2026/7/16/art_7_21451.html) reported around 95% basic-insurance enrollment; that is not a reimbursement rate and does not establish anyone’s coverage. **参保率不是报销比例。**
+
+## Know which program you are asking about / 不把不同保障混为一谈
+
+| 类别 / Route | 核心问题 / Check first |
 | --- | --- |
-| 基本医保能支付什么？ / What can basic insurance cover? | 问参保地经办机构与接诊定点机构，带项目名称与费用清单，核对自费、限额、适用条件和现行日期。 / Ask the insurer and designated provider with the exact service and date. |
-| 跨省就医怎么核实？ / Out-of-region care | [国家政务服务平台](https://gjzwfw.www.gov.cn/col/col857/index.html) · [深圳异地结算专区](https://hsa.sz.gov.cn/ztzl/ydjyzjjs/). Check eligibility and provider connection, without delaying emergency care. |
-| 深圳家庭病床？ / Home-bed services in Shenzhen | [深圳卫健委办法](https://wjw.sz.gov.cn/gkmlpt/content/11/11671/post_11671645.html). Ask about eligibility, participating sites, covered visits and renewal. |
-| 深圳辅具服务？ / Assistive equipment | [深圳办法](https://www.sz.gov.cn/zfgb/2022/gb1243/content/post_9840937.html) · [目录](https://www.szns.gov.cn/main/ywzsk/shbz/content/post_12574717.html). Check assessment, residency, disability documentation and whether it is purchase support, rental or neither. |
-| 长期照护和医疗救助？ / Long-term care and medical assistance | 与当地医保经办、民政或残联核对现行政策，不把征求意见稿、外地政策或医保编码视为待遇承诺。 / Don't equate consultation drafts, product codes or another city’s rules with entitlement. |
+| 基本医保与康复治疗 / Basic medical insurance and treatment | Exact medical service codes and designated provider. Stroke diagnosis does not make every therapy, product or home visit reimbursable. 要核对项目、定点、次数、时限、限额和自费。 |
+| 大病保险与医疗救助 / Serious-illness insurance and medical assistance | [Three layers](https://www.nhsa.gov.cn/art/2021/11/19/art_104_7359.html) are separate. Ask about insured category, local hardship recognition, automatic settlement versus application, remaining out-of-pocket costs and required bills. 低保、特困、农村返贫致贫风险等人群按本地规则核实。 |
+| 残疾人证与补贴 / Disability certificate and allowances | [CDPF cross-province guidance](https://jzkf.cdpf.org.cn/api?dealtype=21&method=zclWssp.sxzs.sxzs&nature=CJRKSTB&sxid=47eaba337975416ea08d600684d24291) describes official intake and an assigned assessment, not automatic approval. A certificate does not itself start separate allowances, therapy support, equipment or long-term care. 持证不是所有补贴自动到账。 |
+| 长期护理保险 / Long-term care insurance | The [national 2026 rollout](https://www.nhsa.gov.cn/art/2026/3/26/art_104_20039.html) links treatment to enrollment, sustained functional impairment (generally 6 months or longer) and formal assessment. [Official application-form guide](https://www.nhsa.gov.cn/art/2026/7/28/art_14_21583.html). Check the actual local start, criteria, approved provider and what costs are included. 自评不是审批；长护险不是家属工资，也不覆盖所有医疗费用。 |
+| 辅具租赁、购买与适配 / Equipment rental, purchase and fitting | Check equipment-specific professional fit, whether the service rents or purchases, preapproval, refundable deposit, fit/maintenance, delivery and stock. 政府目录不是库存或免费承诺。 |
+| 家庭病床与照护床位 / Home medical bed and family care bed | Ask who supplies the service, whether it's health care or social care, geographic radius, covered visits, caregiver arrangements and any limits. 不是同一项目，也不是现金津贴。 |
+| 社工及慈善帮助 / Work with social services and charities | Use the [community directory and charity verification](../community/participate.md). Ask hospital social work about a named, public local program. China's Medical Foundation December 2026 notice concerns in-kind support for eligible public institutions, not cash for families. 没有核实到面向所有卒中家庭的慈善现金救助，不代募捐、不代申请。 |
 
-预算时把医疗、康复、辅具、交通、照护时间和自付费用分开记。记录发布日期、生效日期和经办渠道。我们不代申请，也不收集证件或医疗数据。  
-Separate treatment, rehab, equipment, transport and caregiver time. Record policy dates. No applications or identifiable documents through this project.
+## Two common mistakes / 两类易误解的信息
 
-### 深圳可问的具体问题 / One practical Shenzhen question
-“我可以在哪里咨询脑血管疾病后遗症的门诊特定病种认定？哪些项目属于医保支付范围？” 该市[政策](https://hsa.sz.gov.cn/zwgk/zcfgjzcjd/gfxwj/content/post_10862122.html)列出脑血管疾病后遗症为二类门诊特定病种。认定机构、实际治疗机构和可支付项目要分别确认。可先查[定点名单入口](https://www.sz.gov.cn/ztfw/shbz/wyc_183997/ylbx_184001/content/post_13032225.html)。
+- **Drafts and local rollout.** [Shenzhen's 2026 consultation listings](https://hsa.sz.gov.cn/hdjl/zjdc/zjzt/) and [Shanghai's October 2026 proposal](https://ybj.sh.gov.cn/gsgg/20261010/c746887e8d36471b92cc00d5112fcd5b.html) are not operating rules. Shanghai also publishes separate active assessment rules and service lists. Do not substitute one city's package in another city. 征求意见稿不作为现行待遇依据。
+- **A payment window is not a medical deadline.** Beijing's published reimbursement time limits for certain central nervous system conditions regulate payment for qualifying services; they say nothing about whether a person can benefit from rehabilitation after the window. 报销期满不是康复期结束，请与康复团队讨论。
 
-“Where can I ask about recognition under the special outpatient program for lasting effects of cerebrovascular disease, and which services are eligible for payment?” Shenzhen lists this as a Type 2 outpatient condition. Check the designated recognition site, designated treatment site and covered items separately. Neither listing nor hospital discharge establishes eligibility.
+**Documents / 材料与隐私：** check a single official list for ID, coverage certificate, itemized costs, documented assessment or discharge summary, household/eligibility evidence and proxy authorization. Some authorities can verify information electronically; do not submit unnecessary duplicates. Use only official submission routes, never share IDs, medical documents or private chats here.
