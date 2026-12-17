@@ -1,0 +1,17 @@
+name: "数据或工具 / Dataset or tool"
+description: "Add one dataset or tool with original owner, exact version, license, access terms, limitations a"
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 原始资料与验证范围 / Primary source and verification scope
+      description: "Add one dataset or tool with original owner, exact version, license, access terms, limitations and evidence stage. Do not attach health data or executable files."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私 / Privacy
+      options:
+        - label: 未附个人健康信息 / I did not attach personal health information.
+          required: true

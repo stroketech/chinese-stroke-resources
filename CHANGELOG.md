@@ -17,3 +17,7 @@ Added 16 source-linked named hospital records, seven dated city/network roster l
 ### Swallowing terminology and dated assessments
 
 Added NHC 2026 nutrition guidance and Simplified Chinese IDDSI v2.2 without a crosswalk; the first-week template now asks the care team to identify the framework. Added two dated Guizhou records and one Fujian record, plus a conditional physician scope reference. No product-rule change or clinical review claim. Catalog: 108 sources; named records in the directory: 19.
+
+## 2026-12-17 · BCI, ageing technology and public participation
+
+Added 28 canonical source links, 12 Shanghai rental-catalogue device models, 10 engineering references, metadata-only dataset cards and five public service/participation entries. One EEG dataset is listed once with its paper and mirror. New bilingual contribution paths keep open code, dataset permissions, device registration, and clinical evidence separate. No patient data, outreach, or hosted CI.

@@ -7,3 +7,6 @@
 
 - [中国研究机构与研究人员 / China research institutions and researchers](china-ecosystem/README.md)
 - [中国卒中史与宣传行动 / China history and public campaigns](history/china/README.md)
+
+- [卒中与康复研究数据 / Stroke and rehabilitation datasets](datasets/README.md)
+- [开源与可审阅工具 / Open and inspectable tools](open-tools/README.md)

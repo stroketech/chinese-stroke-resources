@@ -1,8 +1,39 @@
 # 可信来源索引 / Source catalog
 
-109 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+137 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
 
 [120 技术与地方试点 / NHC 120 technology and local pilots](https://www.nhc.gov.cn/wjw/jiany/202610/2570a4e9258642d9ba822aacafa481e3.shtml) · 非全国覆盖承诺 / Not nationwide availability.
+
+## 老年科技、公益与研究补充 / Ageing, community, and research addendum
+
+- [上海社区租赁辅具2025版目录 / Shanghai 2025 community assistive equipment rental list](https://mzj.sh.gov.cn/MZ_zhuzhan23_0-2-8/20251114/270f5abfd79c4f8e88db16badfc7666a.html) · 产品编号与供应商；不代表有货或疗效 / Model and supplier evidence; not inventory or efficacy
+- [上海社区辅具租赁政策 / Shanghai assistive equipment rental policy](https://mzj.sh.gov.cn/MZ_zhuzhan2739_0-2-8-15-55/20251219/fafcafaa22314ff0b31df464f5a452d6.html) · 核实地点、补贴和服务日期 / Confirm service location, benefit and current date
+- [上海辅具租赁目录更新咨询 / Shanghai consultation on rental catalogue updates](https://www.shanghai.gov.cn/nw17239/20261125/dcff1067118c4dd495b2b39a6ee3cf52.html) · 不是替代目录 / Not a replacement roster
+- [深圳基本养老服务清单2026解读 / Shenzhen basic elderly services explanation 2026](https://www.sz.gov.cn/szzt2010/wgkzl/jcgk/jchgk/content/post_12779748.html) · 适老化、助餐、颐年卡；资格各异 / Home adaptation, meals and card; distinct eligibility
+- [深圳智慧养老颐年卡申请渠道 / Shenzhen elderly services card application channels](https://www.sz.gov.cn/hdjlpt/detail?pid=3554111&via=pc) · 不是医疗资格或现金补助保证 / No medical or benefit entitlement
+- [智慧健康养老产品和服务2024推广目录 / Mainland smart ageing promotional catalogue, 2024 edition](https://www.miit.gov.cn/zwgk/zcwj/wjfb/tg/art/2025/art_bfa9511fecfb4b22b804f82d5f864690.html) · 推广不等于药监注册 / Promotional listing is not registration
+- [中国残联2025年事业发展公报 / CDPF 2025 disability services statistics](https://www.cdpf.org.cn/zwgk/zccx/tjgb/a3d72eba115440349dfd19c73104d548.htm) · 全残障口径，不是卒中人口 / All disability scope, not stroke cohort
+- [中国残疾人福利基金会 / China Foundation for Disabled Persons](https://www.cfdp.org.cn/) · 逐项目核实资格，不推断开放捐助或募款 / Verify program eligibility and current participation
+- [中国红十字基金会 / Chinese Red Cross Foundation](https://www.crcf.org.cn/) · 官方入口，不转载支付账户 / Official entry point; no payment accounts republished
+- [北京博爱医院神经康复一科 / Beijing Bo’ai Hospital neurological rehabilitation department](https://www.crrc.com.cn/Html/Departments/Main/Detail_129.html) · 术后恢复路径；非急救路线 / Recovery service, not emergency routing
+- [北京博爱医院门诊康复部 / Beijing Bo’ai Hospital outpatient rehabilitation](https://www.crrc.com.cn/Html/Departments/Main/Index_497.html) · 出院后康复机构入口，不保证预约 / Outpatient route, no appointment guarantee
+- [宣武医院团队急性卒中脑电数据v5 / Xuanwu-led acute stroke EEG dataset v5](https://doi.org/10.6084/m9.figshare.21679035.v5) · 50例，镜像不重复计数 / 50 participants; do not count mirrors separately
+- [宣武医院团队急性卒中脑电论文 / Xuanwu-led acute stroke EEG research paper](https://pubmed.ncbi.nlm.nih.gov/38272904/) · 发表年2024，与数据版本年分开 / Publication year distinct from data deposit
+- [120例卒中康复运动学数据论文 / Kinematics dataset paper on 120 stroke participants](https://pubmed.ncbi.nlm.nih.gov/42557255/) · 未核实底层文件访问及许可 / Data files and reuse terms not verified
+- [港大粤语失语症语料库 / HKU Cantonese AphasiaBank](https://speech.edu.hku.hk/caphbank/search/) · 粤语与普通话分开，访问须核实 / Cantonese is not Mandarin; verify access
+- [TalkBank普通话与粤语失语入口 / TalkBank AphasiaBank language index](https://talkbank.org/aphasia/access/Protocol.html) · 项目收录不等于开放下载 / Index is not blanket download authorization
+- [药监：脑机接口器械分类原则解读 / Chinese BCI device classification interpretation](https://mpa.shaanxi.gov.cn/sxsypjdglj/zfxxgk/fdzdgknr/zcfg/jsypf/202611/t20261111_3723902.html) · 产品用途和模型决定路径；不是注册证 / Classification is not product registration
+- [王伊龙机构资料 / Yilong Wang institutional research profile](https://yjsh.ccmu.edu.cn/dsdw/dsjj/ssyjsds/sdykdxfsbjttyy1/sjbx16/h016614_1.htm) · 专业与论文线索，不建立最新任职或合作 / Research lead, not current appointment or partnership
+- [BrainFlow / BrainFlow](https://github.com/brainflow-dev/brainflow) · MIT core per upstream; separate third-party notices; 信号采集 SDK / Biosignal SDK; not a diagnostic tool
+- [MNE-Python / MNE-Python](https://github.com/mne-tools/mne-python) · BSD-3-Clause; 研究分析与复现 / Research analysis; no device approval
+- [OpenSim Core / OpenSim Core](https://github.com/opensim-org/opensim-core) · Apache-2.0; 运动生物力学仿真 / Biomechanics and simulation; validate models separately
+- [OpenCap / OpenCap](https://github.com/opencap-org/opencap-core) · Component terms; verify exact release before use; 处理流程；云端服务与源码不同 / Processing pipeline; service and source rights differ
+- [MediaPipe / MediaPipe](https://github.com/google-ai-edge/mediapipe) · Apache-2.0 repository; verify model terms; 姿态或手部感知原型 / Camera-based hand or pose research, not exercise clearance
+- [ROS 2 / ROS 2](https://github.com/ros2/ros2) · Meta-repository; per package; 机器人软件生态 / Robotics tooling, not a safety controller
+- [Cboard / Cboard](https://github.com/cboard-org/cboard) · GPL v3 as upstream states; symbols/voices separate; 辅助沟通软件；普通话语音、符号和卒中适配需核验 / AAC; verify Mandarin voices, symbols and stroke fit
+- [RehabTrainerHub / RehabTrainerHub](https://github.com/ian030590/RehabTrainerHub) · AGPL-3.0-only for original source; other assets not inferred; 居家活动档案与游戏，非卒中临床验证 / Browser practice archive; not clinical proof
+- [Open Wobble Switch / Open Wobble Switch](https://github.com/makersmakingchange/Open-Wobble-Switch) · Check design and documentation license per artifact; 非紧急辅助输入 / Accessible input, not an emergency alarm
+- [Awesome EEG Learning / Awesome EEG Learning](https://github.com/ZHMM1216/awesome-eeg-learning) · MIT repository; referenced datasets have independent terms; 中文教育线索 / Educational examples; no clinical performance claim
 
 ## 吞咽与医疗机构补充 / Swallowing and facility addendum
 
