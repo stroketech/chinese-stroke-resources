@@ -24,4 +24,6 @@ Selected by publicly documented institutional roles and contributions to specifi
 | 陶春蓉 / Chunrong Tao | ATTENTION 论文第一作者，中国科大附一院。 / First author on ATTENTION, First Affiliated Hospital of USTC. [原始论文 / Trial](https://pubmed.ncbi.nlm.nih.gov/36239644/) |
 | 胡伟伟 / Weiwei Hu | 中国科大校方记录指其参与牵头 ATTENTION。 / USTC credits Hu with co-leading ATTENTION. [校方记录 / University record](https://zgkdb.ustc.edu.cn/download/1329#page=1) |
 
+[精选研究证据与团队 / Eight additional research team profiles](study-evidence.md) link institutions and original studies separately; these include 15 contributor roles. [Structured entry data](records.json).
+
 Next add independently sourced contributors in rehabilitation, speech/swallowing, cognition, epidemiology, pediatric stroke and rural implementation, not just acute intervention.
