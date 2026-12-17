@@ -11800,5 +11800,113 @@
         "registry_url": null
       }
     }
+  },
+  {
+    "id": "hechi-peoples-hospital-rehab",
+    "category": "rehab",
+    "title_zh": "河池市人民医院：康复医学科",
+    "title_en": "Hechi People’s Hospital rehabilitation department",
+    "jurisdiction": "广西·河池 / Guangxi · Hechi",
+    "evidence_type": "医院科室 / hospital department",
+    "url": "https://www.hchos.cn/ksdh1/qtlcks/kfyxk/ksjs.htm",
+    "scope_note": "医院列有神经康复及言语吞咽服务、临床教学；未核实排期和报销。 / Documents neurorehabilitation, speech/swallowing and clinical teaching; no verified appointments or coverage.",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "hechi-third-hospital-rehab",
+    "category": "rehab",
+    "title_zh": "河池市第三人民医院：成人神经康复",
+    "title_en": "Hechi Third People’s Hospital adult neurorehabilitation",
+    "jurisdiction": "广西·河池 / Guangxi · Hechi",
+    "evidence_type": "医院科室 / hospital department",
+    "url": "https://hc3yy.com/department/kfuyxkksjj/252.html",
+    "scope_note": "成人卒中康复范围含认知、运动、言语、吞咽及生活自理；未核实床位与入院条件。 / Describes adult stroke rehabilitation, including cognition, movement, communication, swallowing and daily living; beds and intake unverified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "laibin-peoples-hospital-rehab-roster",
+    "category": "rehab",
+    "title_zh": "来宾市人民医院：康复医学科人员目录",
+    "title_en": "Laibin People’s Hospital rehabilitation department roster",
+    "jurisdiction": "广西·来宾 / Guangxi · Laibin",
+    "evidence_type": "医院目录 / hospital roster",
+    "url": "https://www.lbsrmyy.com/h-col-277.html",
+    "scope_note": "科室存在；卒中服务细项、排期、转诊和居家服务均待核实。 / Confirms department, not stroke specialty, intake, referrals or home service.",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "qinzhou-second-hospital-stroke-network-history",
+    "category": "hospital",
+    "title_zh": "钦州市第二人民医院：卒中服务网络历史",
+    "title_en": "Qinzhou Second People’s Hospital historical stroke network",
+    "jurisdiction": "广西·钦州 / Guangxi · Qinzhou",
+    "evidence_type": "医院转载的历史报道 / historical report hosted by a hospital",
+    "url": "https://www.hbbfyfy.com/index.php?s=/Mobile/Show/index/cid/27/id/2704.html",
+    "scope_note": "2023年发布，回顾2022年；不代表目前认证、急救转运、康复接诊或上门服务。 / 2023 report on 2022 activity, not current certification, routing or rehab intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "guangxi-cross-province-hospital-faq",
+    "category": "benefits",
+    "title_zh": "广西跨省异地就医备案：医院问答",
+    "title_en": "Guangxi cross-province care filing: hospital FAQ",
+    "jurisdiction": "广西 / Guangxi",
+    "evidence_type": "医院医保办事指南 / hospital insurance guidance",
+    "url": "https://www.gxmzyy.cn/hzfw/ybyd/392349.html",
+    "scope_note": "线上及线下备案；待遇和康复项目由参保地确认。 / Online and offline filing routes; ask the home insurer about specific rehab coverage.",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "guangxi-assistive-device-in-kind-rule",
+    "category": "benefits",
+    "title_zh": "广西残疾人基本型辅助器具适配实物补贴办法",
+    "title_en": "Guangxi in-kind assistive-device fitting policy",
+    "jurisdiction": "广西 / Guangxi",
+    "evidence_type": "残联政策档案 / disability federation policy archive",
+    "url": "https://www.cdpf.org.cn/ztzl/zxzt1/2023/cjyfkpzszyk2023/fgzc2023/dfcm2023/fxdly1/kffwcj2/fzqjsp1/85ec2ec9bc77427d84cb7fd5ebad3f15.htm",
+    "scope_note": "政策档案载明县级残联入口；本年度目录、资金和可申请状态须另核。 / Archived policy describes county federation intake; current funding, catalog and applications are unverified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "shenzhen-eldercare-vouchers-2026-rule",
+    "category": "benefits",
+    "title_zh": "深圳市民政局：2026年养老服务消费补贴",
+    "title_en": "Shenzhen Civil Affairs: 2026 eldercare service vouchers",
+    "jurisdiction": "广东·深圳 / Guangdong · Shenzhen",
+    "evidence_type": "民政局通告 / civil affairs notice",
+    "url": "https://mzj.sz.gov.cn/gkmlpt/content/12/12614/post_12614356.html",
+    "scope_note": "原通告为2026年12个自然月；电子消费券，不是现金、医保或卒中专属补助。 / Original notice covers 12 calendar months in 2026; not cash, health insurance or stroke-specific.",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "shenzhen-eldercare-vouchers-2026-application",
+    "category": "benefits",
+    "title_zh": "深圳市民政局：养老服务消费补贴申请流程",
+    "title_en": "Shenzhen Civil Affairs: eldercare voucher application steps",
+    "jurisdiction": "广东·深圳 / Guangdong · Shenzhen",
+    "evidence_type": "民政局问答 / civil affairs FAQ",
+    "url": "https://mzj.sz.gov.cn/szsmzjwzgkml/szsmzjwzgkml/ywzsk/shgz/content/post_13065772.html",
+    "scope_note": "民政通可代办，须评估并经区民政部门审核；不证明项目续期。 / Proxy application may be possible; district approval required. Does not establish renewal.",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "nhsa-cross-province-policy-explainer",
+    "category": "benefits",
+    "title_zh": "国家医保局：跨省直接结算政策解读",
+    "title_en": "NHSA: cross-province direct settlement explainer",
+    "jurisdiction": "全国 / Mainland China",
+    "evidence_type": "医保局政策解读 / insurer policy explainer",
+    "url": "https://www.nhsa.gov.cn/art/2022/7/26/art_105_8630.html",
+    "scope_note": "区分住院、普通门诊和门诊慢特病；不承诺所有康复服务可直接结算。 / Distinguishes inpatient, routine outpatient and chronic/special outpatient care; not a promise of rehab settlement.",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
   }
 ]
