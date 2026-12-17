@@ -1294,5 +1294,17 @@
     "scope_note": "省卫健委转载专项质管结果；非全院服务评级 / Provincial repost: specific quality-management domains, not whole-hospital rating",
     "checked": "2026-12-17",
     "reuse": "link-only"
+  },
+  {
+    "id": "nhc-local-120-digital-pilots",
+    "category": "tech",
+    "title_zh": "国家卫健委：120呼叫技术及地方试点答复",
+    "title_en": "NHC response on 120 calling tools and local pilots",
+    "jurisdiction": "全国答复；地方例子 / National response; local examples",
+    "evidence_type": "政策答复 / official response",
+    "url": "https://www.nhc.gov.cn/wjw/jiany/202610/2570a4e9258642d9ba822aacafa481e3.shtml",
+    "scope_note": "定位和视频指导为地方例子；不是全国功能或第三方派车能力 / Local pilots, not nationwide availability or third-party dispatch",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
   }
 ]

@@ -1,6 +1,8 @@
 # 可信来源索引 / Source catalog
 
-108 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+109 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+
+[120 技术与地方试点 / NHC 120 technology and local pilots](https://www.nhc.gov.cn/wjw/jiany/202610/2570a4e9258642d9ba822aacafa481e3.shtml) · 非全国覆盖承诺 / Not nationwide availability.
 
 ## 吞咽与医疗机构补充 / Swallowing and facility addendum
 

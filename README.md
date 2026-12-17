@@ -12,6 +12,8 @@ We are building plain-language resources in **Simplified Chinese and English**, 
 
 [Stroke Technology](https://www.stroke.technology/) · [HealStroke](https://www.healstroke.com/)
 
+**从演讲或二维码来到这里？ / Here from the talk or a QR code?** [从一件小事开始 / Start with one contribution](START-HERE.md).
+
 ## 从这里开始 / Start here
 
 1. **[急救响应 / Emergency response](emergency/README.md)**

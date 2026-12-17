@@ -10,3 +10,5 @@ An adaptive switch or caregiver alert cannot diagnose stroke or replace 120. Tre
 - [深圳市急救中心：120网络 / Shenzhen Emergency Centre 120 network](https://wjw.sz.gov.cn/szsjjzx/jggk_161338/120wl/)：急救站点不等于卒中中心 / EMS site ≠ stroke centre.
 
 [器械贡献要求 / Hardware submission rules](../README.md)
+
+**中国实施案例 / Mainland implementation example.** The NHC's dated response to a legislative proposal describes localized 120 caller-location and video guidance pilots in parts of Zhejiang and Guangdong. It is not a nationwide feature list, device endorsement, or evidence that any third-party alarm sends an ambulance. / 国家卫健委答复介绍浙江、广东等地的部分急救定位及视频指导试点；不代表全国开通，也不意味着第三方报警器可以直接派车。[原始答复 / NHC response](https://www.nhc.gov.cn/wjw/jiany/202610/2570a4e9258642d9ba822aacafa481e3.shtml)
