@@ -53,6 +53,36 @@ class WebTests(unittest.TestCase):
                 self.assertIn(f'hreflang="en" href="{build.DOMAIN}/en/categories/{category}/"',markup)
                 self.assertEqual(build.DOMAIN+route in sitemap, len(expected)>=3)
                 self.assertEqual('name="robots" content="noindex,follow"' in markup, len(expected)<3)
+    def test_province_routes_and_export(self):
+        from geography import PROVINCES, province_ids, read_ledger
+        geography = json.loads((build.OUT/"data/geography.json").read_text())
+        ledger = read_ledger(build.ROOT/"directory/coverage.md")
+        self.assertEqual(len(geography["provinces"]),31)
+        sitemap = (build.OUT/"sitemap.xml").read_text()
+        for region in geography["provinces"]:
+            key = region["id"]
+            expected = [r["id"] for r in self.rows if key in province_ids(r)]
+            self.assertEqual(region["source_ids"],expected)
+            self.assertEqual(region["batch_named_records"],ledger[key]["batch_named_records"])
+            self.assertEqual(region["coverage_status"],"incomplete")
+            for lang in ("zh","en"):
+                route = build.loc(lang,f"provinces/{key}/")
+                markup = (build.OUT/route.strip("/")/"index.html").read_text()
+                audit = Audit(); audit.feed(markup)
+                self.assertEqual(audit.source_count,len(expected))
+                self.assertTrue(all(id_ in audit.ids for id_ in expected))
+                self.assertIn(f'rel="canonical" href="{build.DOMAIN}{route}"',markup)
+                self.assertIn(f'hreflang="en" href="{build.DOMAIN}/en/provinces/{key}/"',markup)
+                self.assertIn('name="robots" content="noindex,follow"',markup)
+                self.assertNotIn(build.DOMAIN+route,sitemap)
+        assigned = {id_ for region in geography["provinces"] for id_ in region["source_ids"]}
+        national = set(geography["national_scope_source_ids"])
+        other = set(geography["unassigned_or_other_scope_source_ids"])
+        self.assertFalse(assigned & national or assigned & other or national & other)
+        self.assertEqual(assigned | national | other,{r["id"] for r in self.rows})
+        self.assertEqual(province_ids({"jurisdiction":"深圳 / Shenzhen"}),("guangdong",))
+        for scope in ("香港 / Hong Kong","全国 / Mainland China","Hypothetical unknown"):
+            self.assertEqual(province_ids({"jurisdiction":scope}),())
     def test_export_parity(self):
         self.assertEqual(json.loads((build.OUT/"data/sources.json").read_text()),self.rows)
         self.assertIn("Disallow: /",(build.OUT/"robots.txt").read_text())
