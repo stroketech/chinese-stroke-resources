@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-17",
+  "scope": "selected-mainland-china-programs",
+  "teams": [
+    {
+      "id": "dku-sinema",
+      "jurisdiction": "江苏昆山；试验现场河北农村 / Kunshan, Jiangsu; rural Hebei study sites",
+      "title_zh": "昆山杜克大学全球健康研究中心：IRoNman / SINEMA",
+      "title_en": "Duke Kunshan Global Health Research Center: IRoNman and SINEMA",
+      "topic": "implementation-science",
+      "publication_year": "2021",
+      "scope_zh": "村医工作流程、技术支持与卒中二级预防实施。",
+      "scope_en": "Primary-care implementation and digital support for secondary prevention.",
+      "limit_zh": "河北省50个村、1,299名既往卒中参与者；集群随机试验。项目地点不等于机构所在地。",
+      "limit_en": "Cluster-randomized trial, 1,299 people with stroke history in 50 Hebei villages. Institution and study sites are different; not a national service or rate.",
+      "institution_source": "research-dku-sinema-program",
+      "publication_source": "research-dku-sinema-trial",
+      "recruitment_status": "not-verified",
+      "investigators": [
+        {
+          "id": "lijing-yan",
+          "name_zh": "阎丽静",
+          "name_en": "Lijing L. Yan",
+          "role": "论文首位署名；校方列项目负责人 / First listed author; university lists project lead",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-dku-sinema-trial",
+          "institution_support_source": "research-dku-yan-profile"
+        },
+        {
+          "id": "enying-gong",
+          "name_zh": "宫恩莹",
+          "name_en": "Enying Gong",
+          "role": "论文作者；昆山杜克当时署名 / Co-author with DKU publication affiliation",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-dku-sinema-trial",
+          "institution_support_source": "research-dku-sinema-program"
+        }
+      ]
+    },
+    {
+      "id": "sysu-dysphagia",
+      "jurisdiction": "广东广州 / Guangzhou, Guangdong",
+      "title_zh": "中山大学附属第三医院康复医学科",
+      "title_en": "Third Affiliated Hospital of Sun Yat-sen University, Rehabilitation Medicine",
+      "topic": "dysphagia",
+      "publication_year": "2023",
+      "scope_zh": "卒中后吞咽障碍、社区康复与患者生活质量。",
+      "scope_en": "Post-stroke dysphagia and community group rehabilitation.",
+      "limit_zh": "单机构出院人群；64人随机匹配试验，2023年线上／2024年卷期。不代表所有吞咽干预可家庭自用。",
+      "limit_en": "Single institution discharge population; 64-person matched randomized study, online 2023 / issue 2024. Not an at-home swallowing procedure.",
+      "institution_source": "research-sysu-rehab-unit",
+      "publication_source": "research-sysu-dysphagia-community",
+      "recruitment_status": "not-verified",
+      "investigators": [
+        {
+          "id": "zulin-dou",
+          "name_zh": "窦祖林",
+          "name_en": "Zulin Dou",
+          "role": "共同作者；医院介绍确认吞咽研究方向 / Co-author; institution describes swallowing research focus",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-sysu-dysphagia-community",
+          "institution_support_source": "research-sysu-dou-profile"
+        },
+        {
+          "id": "xiaomei-wei",
+          "name_zh": "卫小梅",
+          "name_en": "Xiaomei Wei",
+          "role": "论文共同作者；同机构署名 / Co-author with departmental affiliation in paper",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-sysu-dysphagia-community",
+          "institution_support_source": "research-sysu-rehab-unit"
+        }
+      ]
+    },
+    {
+      "id": "zhujiang-aphasia",
+      "jurisdiction": "广东广州 / Guangzhou, Guangdong",
+      "title_zh": "南方医科大学珠江医院运动与康复研究所",
+      "title_en": "Zhujiang Hospital Institute of Exercise and Rehabilitation Science, Southern Medical University",
+      "topic": "aphasia",
+      "publication_year": "2025",
+      "scope_zh": "卒中后失语、小样本神经调控研究和语言评估。",
+      "scope_en": "Post-stroke aphasia, neuromodulation research and language assessment.",
+      "limit_zh": "单中心小样本（16人入组）；两组语言评分均有改善，未调整比较未显著。不得据此自行干预。",
+      "limit_en": "Small single-center study enrolled 16. Both groups improved; unadjusted between-group comparison was not significant. Not self-treatment guidance.",
+      "institution_source": "research-zhujiang-institute",
+      "publication_source": "research-zhujiang-aphasia-trial",
+      "recruitment_status": "not-verified",
+      "investigators": [
+        {
+          "id": "xiaoyi-xu",
+          "name_zh": null,
+          "name_en": "Xiaoyi Xu",
+          "role": "论文首位作者；珠江康复团队署名 / First author with Zhujiang rehabilitation affiliation",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-zhujiang-aphasia-trial",
+          "institution_support_source": null
+        },
+        {
+          "id": "qing-zeng",
+          "name_zh": null,
+          "name_en": "Qing Zeng",
+          "role": "论文共同作者；珠江康复团队署名 / Co-author with Zhujiang rehabilitation affiliation",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-zhujiang-aphasia-trial",
+          "institution_support_source": null
+        }
+      ]
+    },
+    {
+      "id": "west-china-cognition",
+      "jurisdiction": "四川成都 / Chengdu, Sichuan",
+      "title_zh": "四川大学华西医院康复医学中心与四川省康复医学重点实验室",
+      "title_en": "West China Hospital Rehabilitation Medicine Center and Sichuan Provincial Key Laboratory of Rehabilitation Medicine",
+      "topic": "cognition",
+      "publication_year": "2024",
+      "scope_zh": "卒中后认知功能康复；研究测量不等于诊疗指南。",
+      "scope_en": "Post-stroke cognitive rehabilitation; study measures are not a treatment guide.",
+      "limit_zh": "针对选定的缺血性卒中后认知受损成人；试验不涵盖所有认知或失语表现。",
+      "limit_en": "Selected adults with cognitive impairment after ischemic stroke. Not generalizable to all cognitive or language profiles.",
+      "institution_source": "research-westchina-rehab-center",
+      "publication_source": "research-westchina-cognition-trial",
+      "recruitment_status": "not-verified",
+      "investigators": [
+        {
+          "id": "yin-chen",
+          "name_zh": null,
+          "name_en": "Yin Chen",
+          "role": "论文首位作者 / First listed author",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-westchina-cognition-trial",
+          "institution_support_source": null
+        },
+        {
+          "id": "tingting-wang",
+          "name_zh": "王婷婷",
+          "name_en": "Tingting Wang",
+          "role": "共同作者；医院活动记录有卒中云康复报告 / Co-author; hospital record also documents a stroke telerehabilitation presentation",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-westchina-cognition-trial",
+          "institution_support_source": "research-westchina-telerehab-news"
+        }
+      ]
+    },
+    {
+      "id": "xjtu-smart-rehab",
+      "jurisdiction": "陕西西安 / Xi’an, Shaanxi",
+      "title_zh": "西安交通大学第一附属医院康复医学科·智能辅具研究与转化中心",
+      "title_en": "First Affiliated Hospital of Xi’an Jiaotong University: intelligent rehabilitation assistive devices center",
+      "topic": "bci-rehabilitation",
+      "publication_year": "2025",
+      "scope_zh": "卒中康复中的脑机接口和上肢运动功能研究。",
+      "scope_en": "Post-stroke brain–computer interface and upper-limb motor research.",
+      "limit_zh": "康复技术随机试验；机构介绍与论文的跨校作者单位分开核对，不证明器械获批、上市或适合个人。",
+      "limit_en": "Randomized rehabilitation research with cross-institution affiliations. No claim of device approval, retail access or suitability.",
+      "institution_source": "research-xjtu-rehab-center",
+      "publication_source": "research-xjtu-bci-trial",
+      "recruitment_status": "not-verified",
+      "investigators": [
+        {
+          "id": "juan-he",
+          "name_zh": "何娟",
+          "name_en": "Juan He",
+          "role": "共同第一作者；附一院康复科和辅具中心署名 / Equal-contribution first listed author with both hospital affiliations",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-xjtu-bci-trial",
+          "institution_support_source": null
+        },
+        {
+          "id": "ziwen-yuan",
+          "name_zh": "袁子文",
+          "name_en": "Ziwen Yuan",
+          "role": "共同第一作者；医院与工科实验室署名 / Equal-contribution author across clinical and engineering affiliations",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-xjtu-bci-trial",
+          "institution_support_source": null
+        }
+      ]
+    },
+    {
+      "id": "srrsh-motor-imagery",
+      "jurisdiction": "浙江杭州 / Hangzhou, Zhejiang",
+      "title_zh": "浙江大学医学院附属邵逸夫医院康复医学科",
+      "title_en": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine, rehabilitation department",
+      "topic": "bci-rehabilitation",
+      "publication_year": "2026",
+      "scope_zh": "亚急性卒中上肢运动想象脑机接口。",
+      "scope_en": "有假刺激对照；入组地点为浙江省人民医院康复科，论文作者包括邵逸夫医院人员。入组地点与作者署名不能混同。",
+      "limit_zh": "Sham-controlled study; participants were screened at Zhejiang Provincial People's Hospital, while the author list includes Sir Run Run Shaw Hospital affiliates. Publication affiliation is distinct from enrollment site.",
+      "limit_en": "Sham-controlled research with selected participants able to engage in study tasks; not proof across severity or timepoints.",
+      "institution_source": "research-srrsh-rehab-unit",
+      "publication_source": "research-srrsh-bci-trial",
+      "recruitment_status": "not-verified",
+      "investigators": [
+        {
+          "id": "qifeng-tong",
+          "name_zh": null,
+          "name_en": "Qifeng Tong",
+          "role": "论文共同贡献首位作者之一；邵逸夫医院署名 / Equal-contribution first listed author with hospital affiliation",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-srrsh-bci-trial",
+          "institution_support_source": null
+        },
+        {
+          "id": "jianqiu-gong",
+          "name_zh": null,
+          "name_en": "Jianqiu Gong",
+          "role": "论文共同作者；邵逸夫医院署名 / Co-author with hospital affiliation",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-srrsh-bci-trial",
+          "institution_support_source": null
+        }
+      ]
+    },
+    {
+      "id": "bch-coist",
+      "jurisdiction": "北京 / Beijing",
+      "title_zh": "北京儿童医院神经内科：儿童动脉缺血性卒中研究",
+      "title_en": "Beijing Children’s Hospital Neurology: childhood arterial ischemic stroke research",
+      "topic": "pediatric-stroke",
+      "publication_year": "2025",
+      "scope_zh": "COIST分类下的病因与近期结局。",
+      "scope_en": "Etiology and short-term outcomes using the childhood COIST classification.",
+      "limit_zh": "单中心回顾性，380名首次动脉缺血性卒中患儿，2015年9月至2024年4月收治；不含全部儿童脑卒中类型，也不是全国发病率。",
+      "limit_en": "Single-center retrospective series of 380 children with first arterial ischemic stroke seen Sep 2015–Apr 2024; not all pediatric stroke types or nationwide incidence.",
+      "institution_source": "research-bch-neurology",
+      "publication_source": "research-bch-coist-study",
+      "recruitment_status": "not-verified",
+      "investigators": [
+        {
+          "id": "zm-yu",
+          "name_zh": null,
+          "name_en": "Z. M. Yu",
+          "role": "论文首位作者，按期刊索引姓名 / First listed author as indexed; initials retained",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-bch-coist-study",
+          "institution_support_source": null
+        }
+      ]
+    },
+    {
+      "id": "xuanwu-conditioning",
+      "jurisdiction": "北京 / Beijing",
+      "title_zh": "首都医科大学宣武医院低氧适应转化研究",
+      "title_en": "Xuanwu Hospital, Capital Medical University: hypoxic conditioning translational research",
+      "topic": "cerebrovascular-research",
+      "publication_year": "2024",
+      "scope_zh": "临床合作中的缺血适应与脑保护研究。",
+      "scope_en": "Ischemic conditioning and neuroprotection in clinical collaborations.",
+      "limit_zh": "所列试验同时要求缺血性卒中并急性心肌梗死，属于较窄人群，不代表普遍卒中康复。",
+      "limit_en": "The cited trial addresses a narrower population with ischemic stroke complicating acute myocardial infarction; not general stroke rehabilitation.",
+      "institution_source": "research-xuanwu-ren-profile",
+      "publication_source": "research-xuanwu-ric-trial",
+      "recruitment_status": "not-verified",
+      "investigators": [
+        {
+          "id": "changhong-ren",
+          "name_zh": "任长虹",
+          "name_en": "Changhong Ren",
+          "role": "共同作者；论文列低氧适应转化医学北京市重点实验室，另有校方简介 / Co-author with paper-time laboratory affiliation and official profile",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-xuanwu-ric-trial",
+          "institution_support_source": "research-xuanwu-ren-profile"
+        },
+        {
+          "id": "xunming-ji",
+          "name_zh": "吉训明",
+          "name_en": "Xunming Ji",
+          "role": "共同作者与通讯作者之一；文献中的宣武署名不是当前职务断言 / Co-author and one corresponding author; paper affiliation, not current appointment",
+          "affiliation_verified_as": "publication-time",
+          "publication_source": "research-xuanwu-ric-trial",
+          "institution_support_source": null
+        }
+      ]
+    }
+  ]
+}

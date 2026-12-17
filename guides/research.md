@@ -16,3 +16,7 @@ Record data year, publication year, geography, ages, denominator, outcome, obser
 - [中国卒中统计2023 / China Stroke Statistics 2023](https://pubmed.ncbi.nlm.nih.gov/42538143/) — 新发、现患和死亡不可互除 / Separate denominators.
 - [首次卒中队列随访 / First-stroke outcome cohort](https://pubmed.ncbi.nlm.nih.gov/34329730/) — 生存者复发和出院患者死亡分别计算 / Separate populations.
 - [卒中后运动康复时间研究 / CPASS early motor therapy study](https://pubmed.ncbi.nlm.nih.gov/34544853/) — 上肢研究，不是康复截止日期 / Not a recovery deadline.
+
+## 找研究团队 / Find research teams
+
+[机构与研究人员 / Institutions and researchers](../research/china-ecosystem/README.md) · [原始研究与可核查署名 / Publications and affiliation checks](../research/china-ecosystem/study-evidence.md). 不用于急救导航，不能从论文推断目前正在招募。
