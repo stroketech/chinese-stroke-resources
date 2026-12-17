@@ -1,5 +1,6 @@
 """HTML-first contributor landing and a no-personal-data submission template."""
 from html import escape
+from site_brand import BRAND_STYLE, page_metadata, socials_and_products
 import json
 from pathlib import Path
 from urllib.parse import urlencode
@@ -72,6 +73,7 @@ def render(lang):
     tasks="".join(f'<li><a href="{REPO}/issues/{r["number"]}">#{r["number"]} · {esc(tr(r["zh"],r["en"]))}</a></li>' for r in snap["open_tasks"])
     return f'''<!doctype html><html lang="{tr("zh-CN","en")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title>
 <meta name="description" content="{tr("为中文卒中资源库贡献公开、可核实的信息。","Contribute verifiable public information to the Chinese Stroke Resources project.")}">
+{page_metadata(lang,title,tr("为中文卒中资源库贡献公开、可核实的信息。","Contribute verifiable public information to Chinese Stroke Resources."),DOMAIN+own)}{BRAND_STYLE}
 <link rel="canonical" href="{DOMAIN}{own}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}/contribute/"><link rel="alternate" hreflang="en" href="{DOMAIN}/en/contribute/"><link rel="alternate" hreflang="x-default" href="{DOMAIN}/contribute/">
 <link rel="icon" type="image/png" href="/assets/stroke-technology-icon.png"><meta name="theme-color" content="#0e3134"><link rel="stylesheet" href="/assets/style.css"></head>
 <body><a class="skip" href="#main">{tr("跳到内容","Skip to content")}</a><header><div class="shell bar"><a class="brand" href="{root}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" width="36" height="36" alt=""></span><span class="brand-name">Stroke Technology<small>{tr("中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr("导航","Navigation")}"><a href="{root}">{tr("返回资源库","Browse resources")}</a><a href="{REPO}">GitHub ↗</a><a href="{other}" lang="{tr("en","zh-CN")}">{tr("English","中文")}</a></nav></div></header>
@@ -82,4 +84,4 @@ def render(lang):
 <section aria-labelledby="role-heading"><h2 id="role-heading">{tr("选择参与方式","Choose how to contribute")}</h2><nav class="contribute-roles-nav" aria-label="{tr("按角色跳转","Jump to a role")}">{"".join(role_nav)}</nav><div class="contribute-roles-grid">{"".join(cards)}</div></section>
 <section aria-labelledby="starter-heading"><h2 id="starter-heading">{tr("可参与的任务","Starter tasks")}</h2><p>{tr("以下为核查时开放的任务，并非实时状态。请查看 GitHub 最新状态。","These issues were open when checked; GitHub is the live source of status.")} <time datetime="{esc(snap["checked"])}">{esc(snap["checked"])}</time>.</p><ul class="contribute-tasks">{tasks}</ul><a href="{REPO}/issues">{tr("查看所有实时任务","See all current GitHub issues")} ↗</a></section>
 <section aria-labelledby="copy-heading"><h2 id="copy-heading">{tr("复制内容","Copy the submission template")}</h2><p>{tr("没有 GitHub 帐号时，也可离线准备；此站不会接收或上传任何内容。","You can prepare this offline without a GitHub account. This site does not accept or upload submissions.")}</p><pre class="contribute-template">{esc(TEMPLATE)}</pre><a href="{REPO}/blob/main/GET_INVOLVED.md">{tr("阅读完整参与指南","Read the full participation guide")} ↗</a></section>
-</main><footer class="shell"><p>{tr("Stroke Technology 公益项目；非政府机构，亦非临床认可。","A public-good project from Stroke Technology, not a government or clinical service.")}</p><a href="{REPO}/blob/main/CONTRIBUTING.md">{tr("贡献与审阅指南","Contribution and review guide")} ↗</a></footer></body></html>'''
+</main><footer class="shell"><p>{tr("Stroke Technology 公益项目；非政府机构，亦非临床认可。","A public-good project from Stroke Technology, not a government or clinical service.")}</p><a href="{REPO}/blob/main/CONTRIBUTING.md">{tr("贡献与审阅指南","Contribution and review guide")} ↗</a>{socials_and_products(lang)}</footer></body></html>'''
