@@ -25,3 +25,11 @@ Visit http://127.0.0.1:8080/ and /en/. Host the contents of web/dist only after 
 ## Before public launch
 
 Review clinical copy and naming in both languages; check plain-language accessibility, links, source aging and approval status; decide licensing, hosting, production crawler policy and privacy review; verify actual mainland accessibility. Do not introduce automated hosted CI or paid services without prior approval, consistent with CONTRIBUTING.md.
+
+## Province discovery and language matching
+
+- Both locale versions now generate one route per mainland province-level jurisdiction (31 × 2), plus regional browse links. These pages are noindex pending independent editorial/coverage review. They are not emergency routing tools or a representation of complete service coverage.
+- `geography.py` maps exact existing catalog jurisdiction labels (including known city labels) to stable province IDs. Unrecognized, international, Hong Kong, and nationwide scopes are not guessed or copied to provinces. The separate `data/geography.json` export links source IDs to region IDs and includes the ledger's batch-specific named-record counts. Multiple-region sources can be listed in multiple regions; source counts are not facility counts.
+- The build reads `directory/coverage.md`, preserving its own audit meaning. Zero catalog entries does not mean no local services. Future map layers must consume this geographic index, verify licensed geometry and jurisdiction-specific boundaries, and undergo accessibility review.
+- Search now supports selected Simplified/Traditional spelling aliases, unspaced Chinese combinations, full-width normalization, bilingual terminology and simple pinyin aliases. These are retrieval aids only, not a Traditional Chinese UI or clinical translation. No locale inference from IP. Native-language search relevance and full locale review remain outstanding.
+- Run `node web/test_search.js` for the dependency-free alias regression fixtures, in addition to the Python tests.

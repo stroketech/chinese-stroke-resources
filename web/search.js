@@ -1,24 +1,64 @@
-(() => {
+/* Local retrieval only: explicit starter aliases, not automatic translation or diagnosis. */
+(function () {
+  const normalize = text => text.normalize('NFKC').toLowerCase().trim();
+  const groups = [
+    ['中风','中風','卒中','脑卒中','腦卒中','stroke','zhongfeng','zhong feng','naocuzhong','nao cu zhong'],
+    ['失语','失語','aphasia','shiyu','shi yu'],
+    ['吞咽困难','吞嚥困難','吞咽障碍','吞嚥障礙','dysphagia','tunyan'],
+    ['康复','康復','rehab','rehabilitation','kangfu','kang fu'],
+    ['医院','醫院','hospital','yiyuan','yi yuan'],
+    ['护理','護理','nursing','huli'], ['照护','照護','caregiving','zhaohu'],
+    ['辅具','輔具','assistive device','fuju'], ['医保','醫保','health insurance','yibao'],
+    ['脑机接口','腦機介面','腦機接口','brain computer interface','bci'],
+    ['深圳','shenzhen','shen zhen'], ['北京','beijing','bei jing'],
+    ['上海','shanghai','shang hai'], ['广州','廣州','guangzhou','guang zhou'],
+    ['广东','廣東','guangdong','guang dong'], ['广西','廣西','guangxi'],
+    ['浙江','zhejiang'], ['江苏','江蘇','jiangsu'], ['山东','山東','shandong'],
+    ['河北','hebei'], ['河南','henan'], ['湖北','hubei'], ['湖南','hunan'],
+    ['四川','sichuan'], ['重庆','重慶','chongqing'], ['贵州','貴州','guizhou'],
+    ['云南','雲南','yunnan'], ['福建','fujian'], ['安徽','anhui'],
+    ['江西','jiangxi'], ['辽宁','遼寧','liaoning'], ['吉林','jilin'],
+    ['黑龙江','黑龍江','heilongjiang'], ['内蒙古','內蒙古','inner mongolia'],
+    ['山西','shanxi'], ['陕西','陝西','shaanxi'], ['甘肃','甘肅','gansu'],
+    ['青海','qinghai'], ['宁夏','寧夏','ningxia'], ['新疆','xinjiang'],
+    ['西藏','tibet','xizang'], ['天津','tianjin'], ['海南','hainan'],
+  ];
+  const lookup = new Map(groups.flatMap(group => group.map(alias => [alias,group])));
+  const knownHan = [...lookup.keys()].filter(s => /^\p{Script=Han}+$/u.test(s)).sort((a,b)=>b.length-a.length);
+  function splitHan(chunk) {
+    const output = [];
+    let index=0, unmatched='';
+    while(index<chunk.length){
+      const known=knownHan.find(term=>chunk.startsWith(term,index));
+      if(known){if(unmatched){output.push(unmatched);unmatched='';}output.push(known);index+=known.length;}
+      else{unmatched+=chunk[index++];}
+    }
+    if(unmatched)output.push(unmatched);
+    return output;
+  }
+  function tokenize(value) {
+    const normalized = normalize(value);
+    if(lookup.has(normalized))return [normalized];
+    const chunks = normalized.match(/\p{Script=Han}+|[\p{L}\p{N}]+/gu)||[];
+    return chunks.flatMap(chunk => /^\p{Script=Han}+$/u.test(chunk)?splitHan(chunk):[chunk]);
+  }
+  function matches(text, value) {
+    const content=normalize(text);
+    return tokenize(value).every(word=>(lookup.get(word)||[word]).some(term=>content.includes(term)));
+  }
+  if(typeof module==='object' && module.exports){module.exports={tokenize,matches};return;}
   const filters = document.querySelector('.filters');
   const query = document.querySelector('#query');
   const category = document.querySelector('#category');
   const reset = document.querySelector('#reset');
   const count = document.querySelector('#count');
   const empty = document.querySelector('#empty');
-  const normalize = text => text.normalize('NFKC').toLowerCase();
-  const aliases = [
-    ['中风', '卒中', '脑卒中', 'stroke'],
-    ['失语', 'aphasia'], ['吞咽困难', 'dysphagia'],
-    ['康复', 'rehab', 'rehabilitation'], ['深圳', 'shenzhen'],
-    ['北京', 'beijing'], ['上海', 'shanghai'], ['广州', 'guangzhou']
-  ];
-  const cards = [...document.querySelectorAll('.source')].map(el => ({el, text:normalize(el.dataset.query)}));
+  if(!filters||!query||!category||!reset||!count||!empty)return;
+  const cards = [...document.querySelectorAll('.source')].map(el => ({el, text:el.dataset.query}));
   function apply(){
-    const words = normalize(query.value).trim().split(/\s+/u).filter(Boolean);
     let visible = 0;
     for (const {el,text} of cards) {
-      const matches = words.every(word => (aliases.find(group => group.includes(word)) || [word]).some(term => text.includes(term)));
-      el.hidden = !(matches && (!category.value || el.dataset.category === category.value));
+      el.hidden = !(matches(text,query.value) && (!category.value || el.dataset.category === category.value));
       if (!el.hidden) visible++;
     }
     count.textContent = visible + ' ' + count.dataset.of;
