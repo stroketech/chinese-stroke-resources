@@ -84,7 +84,33 @@ def source_card(row, lang):
     <div class="source-actions"><a href="{esc(row["url"])}">{tr(lang,"查看原始来源","Original source")} ↗</a><a href="{esc(issue)}">{tr(lang,"建议纠正","Suggest correction")}</a><a href="#{esc(row["id"])}">{tr(lang,"链接","Permalink")}</a></div>
     </article>'''
 
-def render(rows, lang, category=None, province=None, ledger=None):
+def city_evidence(markdown):
+    """Read city headings from the public ledger without treating them as services."""
+    sections = {}
+    province = None
+    lookup = {f"{names[0]} / {names[1]}": key for key, names in PROVINCES.items()}
+    for line in markdown.splitlines():
+        if line.startswith("## "):
+            province = lookup.get(line[3:].strip())
+        elif province and line.startswith("### "):
+            heading = line[4:].strip()
+            names = heading.split(" / ", 1)
+            if len(names) == 2 and all(names):
+                sections.setdefault(province, []).append((names[0], names[1]))
+    return sections
+
+
+def city_section(lang, cities):
+    if not cities:
+        return ""
+    links = "".join(f'<li><span lang="zh-CN">{esc(zh)}</span> · <span lang="en">{esc(en)}</span></li>' for zh, en in cities)
+    title = tr(lang, "已核查的城市资料", "Cities in the evidence ledger")
+    note = tr(lang, "城市收录不代表医疗机构认证、服务可用或覆盖完整。原始台账列有来源和待核查缺口。", "A city entry does not establish facility certification, live service availability, or complete coverage. See the original ledger for sources and gaps.")
+    label = tr(lang, "查看双语城市台账", "Read the bilingual city ledger")
+    return f'<section class="contribute" id="city-evidence" aria-labelledby="city-evidence-title"><h2 id="city-evidence-title">{title}</h2><p>{note}</p><ul>{links}</ul><p><a href="{REPO}/blob/main/directory/city-evidence.md">{label}</a></p></section>'
+
+
+def render(rows, lang, category=None, province=None, ledger=None, cities=None):
     en = lang == "en"
     i = int(en)
     title = tr(lang,"中文卒中资源库｜中国中风康复、照护与公益资源","Chinese Stroke Resources | Stroke Recovery, Care & Community in China")
@@ -124,6 +150,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     <main id="main" class="shell">
     <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions">{f'<a class="primary" href="{loc(lang,next_steps.PATH)}">{tr(lang,"出院后下一步","After discharge: next steps")}</a>' if not province and not category else ""}<a class="{"secondary" if not province and not category else "primary"}" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a><a class="secondary" href="{loc(lang,'organizations/')}">{tr(lang,"机构与公益","Organizations")}</a><a class="secondary builder-link" href="{loc(lang,'builders/')}">{builder_label}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
     {current_coverage}
+    {city_section(lang, (cities or {}).get(province, []))}
     <section id="provinces"><div class="section-heading"><h2>{tr(lang,"按省级地区浏览","Browse mainland regions")}</h2><p>{tr(lang,"31 个省级地区，数字为当前明确归属的目录来源数；零表示尚未收录，不表示没有服务。","31 mainland jurisdictions. Counts reflect explicitly assigned catalog sources; zero means not listed here, not absence of services.")}</p></div><details {"open" if not province and not category else ""}><summary>{tr(lang,"查看全部省级地区","Show all province-level regions")}</summary><div class="guide-grid province-grid">{province_links}</div></details></section>
     <section id="guides"><div class="section-heading"><h2>{tr(lang,"按主题浏览","Browse by topic")}</h2><p>{tr(lang,"指南在 GitHub 上阅读，保留草稿与审阅状态。","Read the original GitHub guides, including draft and review status.")}</p></div><div class="guide-grid">{guide_cards}</div></section>
     <section aria-label="{tr(lang,"资源分类","Resource categories")}"><div class="section-heading"><h2>{tr(lang,"资源分类","Resource categories")}</h2><p><a href="{loc(lang)}#resources">{tr(lang,"查看全部来源","View all sources")}</a></p></div><div class="guide-grid">{category_links}</div></section><section id="resources"><div class="section-heading"><h2>{tr(lang,"查找来源","Find sources")}</h2><p>{tr(lang,"目录仅供参考，不用于急救转诊、诊断或个体治疗。","Directory for reference only, not emergency routing, diagnosis or individual treatment.")}</p></div>
@@ -138,6 +165,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
 def build():
     rows = validate(json.loads((ROOT / "catalog/sources.json").read_text(encoding="utf-8")))
     ledger = read_ledger(ROOT / "directory/coverage.md")
+    cities = city_evidence((ROOT / "directory/city-evidence.md").read_text(encoding="utf-8"))
     OUT.mkdir(exist_ok=True)
     for directory in ("en", "assets", "data"):
         (OUT / directory).mkdir(exist_ok=True)
@@ -152,7 +180,7 @@ def build():
         for province in PROVINCES:
             path = OUT / loc(lang, f"provinces/{province}/").strip("/") / "index.html"
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(render(rows, lang, province=province, ledger=ledger), encoding="utf-8")
+            path.write_text(render(rows, lang, province=province, ledger=ledger, cities=cities), encoding="utf-8")
     for file in ("style.css", "search.js", "site-brand.css"):
         shutil.copyfile(ROOT / "web" / file, OUT / "assets" / file)
     shutil.copyfile(ROOT / "web" / "brand" / "stroke-technology-icon.png", OUT / "assets" / "stroke-technology-icon.png")

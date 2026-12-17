@@ -31,7 +31,7 @@ class Scan(HTMLParser):
             self.id.append(attrs["id"])
         if tag == "a":
             self.anchors.append(attrs)
-        if tag == "script" and attrs.get("type") != "application/ld+json":
+        if tag == "script" and (attrs.get("type") != "application/ld+json" or "src" in attrs):
             self.script_count += 1
 
 

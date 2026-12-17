@@ -6,6 +6,40 @@
 
 [家庭病床和下转专题 / Home medical beds and step-down care](#出院后到家家庭病床和下转--after-discharge-home-medical-beds-and-step-down-care)
 
+## 粤东医疗救助 / Eastern Guangdong medical assistance
+
+### 汕头 / Shantou
+
+**2026-01-08 部门问答 / agency FAQ**
+
+- **资格 / Eligibility:** 须由当地认定部门核实救助类别；卒中诊断不自动获得资格。 / Local authorities confirm the category; stroke itself does not establish eligibility.
+- **材料 / Documents:** 向主管部门询问本类别的材料。 / Ask the authority for the exact documents required for your category.
+- **入口 / Where to start:** 联系当地医保经办或定点医院医保办，核实一站式结算或零星报销。 / Ask the local insurance office or designated provider about integrated settlement or manual reimbursement.
+- **限制 / Limits:** 仅适用于符合规定的费用；不保证某个康复项目、辅具或居家照护报销。 / Eligible costs only; no guarantee of coverage for a specific rehab item, device or home care.
+- **官方依据 / Official sources:** [汕头市困难群众医疗救助问答 / Shantou medical assistance FAQ](https://www.shantou.gov.cn/ylbzj/zwgk/zcfg/content/post_2305868.html)
+
+### 潮州 / Chaozhou
+
+**2024-01-01 生效，公布有效期至2028-12-31；核对后续规定 / effective through the published term, subject to newer rules**
+
+- **资格 / Eligibility:** 须由当地认定部门核实救助类别；卒中诊断不自动获得资格。 / Local authorities confirm the category; stroke itself does not establish eligibility.
+- **材料 / Documents:** 向主管部门询问本类别的材料。 / Ask the authority for the exact documents required for your category.
+- **入口 / Where to start:** 联系当地医保经办或定点医院医保办，核实一站式结算或零星报销。 / Ask the local insurance office or designated provider about integrated settlement or manual reimbursement.
+- **限制 / Limits:** 仅适用于符合规定的费用；不保证某个康复项目、辅具或居家照护报销。 / Eligible costs only; no guarantee of coverage for a specific rehab item, device or home care.
+- **官方依据 / Official sources:** [潮州市医疗救助管理实施细则 / Chaozhou medical assistance implementing rules](https://www.chaozhou.gov.cn/attachment/0/538/538435/3879328.pdf#page=13)
+
+### 汕尾 / Shanwei
+
+**2026年待遇清单援引2024年细则 / 2026 schedule references the 2024 rules**
+
+- **资格 / Eligibility:** 须由当地认定部门核实救助类别；卒中诊断不自动获得资格。 / Local authorities confirm the category; stroke itself does not establish eligibility.
+- **材料 / Documents:** 向主管部门询问本类别的材料。 / Ask the authority for the exact documents required for your category.
+- **入口 / Where to start:** 联系当地医保经办或定点医院医保办，核实一站式结算或零星报销。 / Ask the local insurance office or designated provider about integrated settlement or manual reimbursement.
+- **限制 / Limits:** 仅适用于符合规定的费用；不保证某个康复项目、辅具或居家照护报销。 / Eligible costs only; no guarantee of coverage for a specific rehab item, device or home care.
+- **官方依据 / Official sources:** [汕尾市医疗救助实施细则 / Shanwei medical assistance implementing rules](https://www.shanwei.gov.cn/shanwei/zwgk/zfgb/2024/1/content/post_1167965.html) · [汕尾市医疗保障待遇清单（2026年版） / Shanwei 2026 health insurance benefits list](https://www.shanwei.gov.cn/swsybj/gkmlpt/content/1/1215/post_1215759.html)
+
+**不要混淆 / Keep separate:** 汕头与汕尾的长护险咨询文件不是申请入口。 / The Shantou and Shanwei long-term care consultations are not benefit applications.
+
 ## 广东 / Guangdong
 
 ### 基本医保：住院和门诊康复费用 / Basic insurance: inpatient and outpatient rehab charges
@@ -346,3 +380,25 @@
 - **入口 / Where to start:** 民政通提交、区民政部门审核；使用前核对参与机构。 / File in Minzhengtong, subject to district review; verify the provider before purchase.
 - **限制 / What not to assume:** 合规居家服务抵扣50%，机构或日托40%，月上限800元；不可提现、不可跨月，不是长护险。 / 50% on qualifying home services or 40% on institutional/day care, capped at ¥800 monthly; no cash-out or rollover; not long-term care insurance.
 - **官方依据 / Official sources:** [深圳市民政局：2026年养老服务消费补贴](https://mzj.sz.gov.cn/gkmlpt/content/12/12614/post_12614356.html) · [深圳市民政局：养老服务消费补贴申请流程](https://mzj.sz.gov.cn/szsmzjwzgkml/szsmzjwzgkml/ywzsk/shgz/content/post_13065772.html)
+
+## 广西：失能照护补贴与长护险进度 / Guangxi nursing allowance and LTC rollout
+
+### 经济困难老年人护理补贴：向认定低保的街镇询问 / Means-tested nursing allowance: start with the township or street office handling minimum-income support
+
+**广西 / Guangxi · 2026年1月1日起，以现行政策与地方认定为准 / from Jan 1, 2026; check current policy and local determination**
+
+- **资格 / Who may qualify:** 自治区公布范围为70周岁及以上、纳入广西低保且重度或完全失能；核对当地扩展与排除情形。 / Published baseline: 70+, enrolled in Guangxi minimum-income support, with severe or complete dependency; check local extensions and exclusions.
+- **材料 / What to prepare:** 先核对申请表、评估认定、低保身份和代办要求；可问书面渠道。 / Ask for the form, assessment evidence, minimum-income record, proxy rules and written application option.
+- **入口 / Where to start:** 向纳入低保的乡镇政府或街道办提出书面或线上申请，由县级民政审核。 / Apply in writing or online to the township or street office handling minimum-income support, subject to county civil-affairs review.
+- **限制 / What not to assume:** 公布标准为每月200元；与重度残疾人护理补贴不可同时领取；若长护险已支付基本护理费用则不发放。非卒中专属或家属工资。 / Published baseline ¥200 monthly; not combined with severe-disability nursing allowance, and unavailable when LTC insurance already pays basic nursing costs. Not stroke-specific or caregiver wages.
+- **官方依据 / Official sources:** [广西经济困难老年人护理补贴](https://www.longlin.gov.cn/index.php?c=show&id=77598)
+
+### 长护险：先核对本地是否已经受理 / Long-term care insurance: verify whether local intake has opened
+
+**广西 / Guangxi · 2026实施方案，目标2028年底建成制度；未就业居民进度按各市与人群划分。 / 2026 implementation plan targets a regional system by end-2028; resident schedules vary by city and enrollee group.**
+
+- **资格 / Who may qualify:** 按现行地区规则核对参保、持续失能及认定；起步阶段重点保障重度失能人员。 / Confirm current local enrollment, sustained functional impairment and formal assessment; initial coverage focuses on severe dependency.
+- **材料 / What to prepare:** 只有在确认开放后，向经办机构核对表格、失能评估和定点服务名单。 / Once intake is confirmed, ask the insurer about forms, care dependency assessment and designated providers.
+- **入口 / Where to start:** 先问参保地医保经办机构：有没有发布实施日期、我的参保类别是否开放、去哪里评估？ / Ask the insurance-region office for the start date, whether your enrollee category is open and where to be assessed.
+- **限制 / What not to assume:** 钦州、防城港、河池和来宾等地未就业居民原则上2027年征缴、最迟2028年，不代表待遇现在可申请。 / For non-employed residents in Qinzhou, Fangchenggang, Hechi and Laibin, planned premium collection is in 2027 in principle and by 2028 at the latest. This does not establish current benefit intake.
+- **官方依据 / Official sources:** [广西长期护理保险实施方案](https://www.nhsa.gov.cn/art/2026/9/8/art_14_22047.html)

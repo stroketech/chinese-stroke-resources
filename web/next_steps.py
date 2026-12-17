@@ -5,7 +5,7 @@ from site_brand import BRAND_STYLE, page_metadata
 PATH = "next-steps/"
 DOMAIN = "https://china.stroke.tools"
 REPO = "https://github.com/stroketech/chinese-stroke-resources/blob/main/"
-LOCAL = ("gx-cross-province", "gx-assistive-device-fitting", "sz-eldercare-voucher-2026")
+LOCAL = ("gx-cross-province", "gx-assistive-device-fitting", "gx-hardship-elder-nursing", "gx-ltc-rollout-check", "sz-eldercare-voucher-2026")
 QUESTIONS = (
     ("no-plan", "没有书面出院计划", "I don’t have a written discharge plan",
      "联系出院病区，请其说明谁负责随访、去哪里复诊、哪些活动或饮食需要遵循团队的个别指示。请接收机构确认是否收到转诊资料。",
@@ -64,7 +64,7 @@ def render(lang, sources, benefits):
     cards = ""
     for id in LOCAL:
         b = benefits[id]
-        warning = t("限期 · 原通告仅覆盖2026年；未核实续期。","Time limited: original notice covers 2026 only; renewal unverified.") if id.startswith("sz-") else t("须向当地经办方核实","Verify with the responsible local office")
+        warning = t("限期 · 原通告仅覆盖2026年；未核实续期。","Time limited: original notice covers 2026 only; renewal unverified.") if id.startswith("sz-") else t("地方实施进度 · 并非现可办理", "Rollout timeline, not confirmed intake") if id == "gx-ltc-rollout-check" else t("须向当地经办方核实","Verify with the responsible local office")
         cards += f'''<details class="ns-card" id="{id}"><summary>{escape(b[label])}</summary><p><strong>{warning}</strong></p>
         <dl>{''.join(f"<dt>{t(zh,eng)}</dt><dd>{escape(b[key].split(' / ',1)[-1 if en else 0])}</dd>" for key,zh,eng in (
             ('when','适用时期','Dates'),('criteria','先确认','Check first'),('documents','准备材料','What to prepare'),('channel','去哪办理','Where to start'),('limit','注意事项','Limits')))}</dl>

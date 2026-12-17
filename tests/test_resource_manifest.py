@@ -25,6 +25,14 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(original,public)
         self.assertIn("nhc-stroke120",{r["id"] for r in find(rows,"stroke 120","awareness")})
 
+    def test_catalog_envelopes_are_projected_not_exported(self):
+        rows = json.loads(CATALOG.read_text(encoding="utf-8"))
+        catalog_record = next(row for row in rows if row.get("directory") and row.get("published"))
+        item = next(row for row in self.good["records"] if row["id"] == catalog_record["id"])
+        self.assertNotIn("directory", item)
+        self.assertNotIn("published", item)
+        self.assertEqual(item["publication_date"], catalog_record.get("publication_date", catalog_record["published"]))
+
     def test_all_structured_inputs_and_types_are_represented(self):
         from collections import Counter
         counts=Counter(r["type"] for r in self.good["records"])
