@@ -2,8 +2,8 @@
 
 **疑似卒中立即拨打 120。此目录不是实时导航。 / Call 120 for suspected stroke. This is not a live routing directory.**
 
-本批逐条收录 19 家有名称和出处的机构。名单年份与当前能力不同，建设单位也不等于正式授牌。本页数目不含下表仅公布总数的点位。  
-This batch documents 19 named facilities with dated evidence. A development site is not a designated center. Network totals below are not counted as named records. No current hours, beds, thrombectomy or referral availability is implied. The [existing care directory](../../guides/care-directory.md) remains available.
+基础批次收录 19 家有名称和出处的机构；河南补充 25 家。名单年份与当前能力不同，建设单位也不等于正式授牌。本页数目不含下表仅公布总数的点位。
+The original batch documents 19 named facilities with dated evidence; the Henan addendum adds 25. A development site is not a designated center. Network totals below are not counted as named records. No current hours, beds, thrombectomy or referral availability is implied. The [existing care directory](../../guides/care-directory.md) remains available.
 
 | 省市 / Area | 机构 / Hospital | 证据与时间 / Dated evidence |
 | --- | --- | --- |
@@ -32,6 +32,37 @@ This batch documents 19 named facilities with dated evidence. A development site
 | 贵州 · 凯里 | 贵州医科大学第二附属医院 / Second Affiliated Hospital of Guizhou Medical University | [2026-09-11](https://www.gydey.cn/index.php?a=show&c=index&catid=21&id=6675&m=content) · 医院报告省级三级卒中中心评估，区别于历史建设单位；不确认院区服务 / Hospital reports provincial tertiary-center assessment, not campus availability |
 | 福建 · 漳州 | 漳州市医院 / Zhangzhou Municipal Hospital | [2026-12-16](https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267507.htm) · 省卫健委转载专项质管结果；非全院服务评级 / Provincial repost: specific quality-management domains, not whole-hospital rating |
 
+## 河南（2026-12-18）补充 / Henan 2026-12-18 addendum
+
+[南阳市中医药管理局2025年公告 / Nanyang municipal authority’s 2025 notice](https://zyy.nanyang.gov.cn/2025/12-16/1361075.html) identifies 21 named participating hospitals and separately identifies Nanyang Central Hospital as the managing unit. These are 22 distinct institution names within the notice, not 22 certifications, proof of an active dispatch destination, or 22 citywide stroke centers. 邓州等地名沿用公告服务地图范围；不用于推定行政统计口径。 / Dengzhou is listed within the published map scope; that does not define a municipal statistical denominator. English names are descriptive translations; the Chinese names follow the notice.
+
+| 地点 / Locality | 具名机构 / Named institution | 公告角色 / Role in the notice |
+| --- | --- | --- |
+| 南阳 | 南阳市中心医院 / Nanyang Central Hospital | 管理单位 / Coordinator |
+| 南阳 | 南阳医学高等专科学校第一附属医院 / First Affiliated Hospital of Nanyang Medical College | 具名参与单位 / Named participant |
+| 南阳 | 南阳市第一人民医院 / Nanyang First People's Hospital | 具名参与单位 / Named participant |
+| 南阳 | 南阳市第二人民医院 / Nanyang Second People's Hospital | 具名参与单位 / Named participant |
+| 南阳 | 南石医院 / Nanshi Hospital | 具名参与单位 / Named participant |
+| 南阳 | 南阳油田医院 / Nanyang Oilfield Hospital | 具名参与单位 / Named participant |
+| 南阳 | 南阳卧龙医院 / Nanyang Wolong Hospital | 具名参与单位 / Named participant |
+| 邓州 | 邓州市中心医院 / Dengzhou Central Hospital | 具名参与单位 / Named participant |
+| 邓州 | 邓州市人民医院 / Dengzhou People's Hospital | 具名参与单位 / Named participant |
+| 桐柏 | 桐柏县人民医院 / Tongbai County People's Hospital | 具名参与单位 / Named participant |
+| 方城 | 方城县人民医院 / Fangcheng County People's Hospital | 具名参与单位 / Named participant |
+| 镇平 | 镇平县人民医院 / Zhenping County People's Hospital | 具名参与单位 / Named participant |
+| 唐河 | 唐河县人民医院 / Tanghe County People's Hospital | 具名参与单位 / Named participant |
+| 南召 | 南召县人民医院 / Nanzhao County People's Hospital | 具名参与单位 / Named participant |
+| 内乡 | 内乡县人民医院 / Neixiang County People's Hospital | 具名参与单位 / Named participant |
+| 西峡 | 西峡县人民医院 / Xixia County People's Hospital | 具名参与单位 / Named participant |
+| 淅川 | 淅川县人民医院 / Xichuan County People's Hospital | 具名参与单位 / Named participant |
+| 社旗 | 社旗县人民医院 / Sheqi County People's Hospital | 具名参与单位 / Named participant |
+| 新野 | 新野县人民医院 / Xinye County People's Hospital | 具名参与单位 / Named participant |
+| 南阳 | 南阳豫西健和医院 / Nanyang Yuxi Jianhe Hospital | 具名参与单位 / Named participant |
+| 淅川 | 淅川县第二人民医院 / Xichuan County Second People's Hospital | 具名参与单位 / Named participant |
+| 镇平 | 镇平县妇幼保健院 / Zhenping County Maternal and Child Health Hospital | 具名参与单位 / Named participant |
+
+Additional named evidence, not part of the Nanyang roster: [Jiyuan’s local health commission](https://wjw.jiyuan.gov.cn/14205/jczwgk/14340/19049/t755887.html) separately describes Jiyuan People’s Hospital (provincial advanced stroke center reported) and Jiyuan Hospital of Traditional Chinese Medicine (stroke specialty and rehabilitation). [Sanmenxia Central Hospital’s dated profile](https://www.smxszxyy.cn/1230/616096512/1009990.html) reports advanced-center status historically; a new issuer roster was not verified. These are not live intake records. See [city-by-city context](../city-evidence.md#河南--henan).
+
 ## 地图与名单线索 / Roster leads
 
 | 地区 / Area | 版本 / Vintage | 原始公告 / Source |
@@ -40,7 +71,7 @@ This batch documents 19 named facilities with dated evidence. A development site
 | 北京 | 2025 | [86 家急性救治医院；不是与2026相同口径 / 86 acute-care hospitals, not assumed comparable](https://www.beijing.gov.cn/ywdt/gzdt/202505/t20250516_4090398.html) |
 | 重庆 | 截至 2025 年底 | [80 个：三级医院 16、二级医院 64 / 80: 16 tertiary, 64 secondary](https://www.cq.gov.cn/ywdt/jrcq/202602/t20260201_15370839.html) |
 | 青岛 | 2024 | [更新公告；不把旧名单当现行地图 / Update notice, not a current match to 2020 names](https://www.qingdao.gov.cn/zwgk/xxgk/wjw/ywfl/yzyg/202412/t20241213_8692564.shtml) |
-| 南阳 | 2025 | [官方介绍；待抽取其名单附件 / Launch notice; roster still to extract](https://zyy.nanyang.gov.cn/2025/12-16/1361075.html) |
+| 南阳 | 2025 | [21 家具名参与医院与管理单位 / 21 named participants and the coordinator](https://zyy.nanyang.gov.cn/2025/12-16/1361075.html) |
 | 武汉 | 2018 回复 / response | [27 家定点医院（历史） / 27 designated hospitals, historical](https://wjw.wuhan.gov.cn/zwgk_28/fdzdgknr/qtzdgknr/jytabl_1/202004/t20200430_1201616.shtml) |
 | 锡林郭勒盟 | 2026 | [地图发布，无逐家核实 / Map launch, names not individually verified](https://wjw.xlgl.gov.cn/wjw/gzdt/dtxx/2026092317111661175/index.html) |
 
