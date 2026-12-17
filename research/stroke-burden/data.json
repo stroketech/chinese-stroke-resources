@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-17",
+  "sources": {
+    "china_counts": {"title": "Trends in Cardiovascular Diseases Burden in China, 1990–2023", "locator": "JACC: Asia, Table 1, Stroke row; counts published in thousands", "url": "https://doi.org/10.1016/j.jacasi.2026.05.005"},
+    "china_statistics": {"title": "China Stroke Statistics 2023", "locator": "Stroke & Vascular Neurology, Tables 1–4, Figure 1 and results narrative", "url": "https://doi.org/10.1136/svn-2026-005565"},
+    "world_counts": {"title": "The Latest Global Stroke Fact Sheet 1990–2023", "locator": "Table 1, all countries/all ages, GBD 2023; rounded counts", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13327665/"},
+    "rehabilitation": {"title": "Evaluating the Rehabilitation Needs of Stroke Patients in China", "locator": "GBD 2019 analysis, results; separate study and year", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11904947/"}
+  },
+  "national": [
+    {"id": "prevalence", "zh": "卒中现患人数", "en": "People living with stroke", "year": 2023, "unit": "people", "china": 26684800, "ui": [24115100, 29665400], "world_rounded": 104800000, "source": "china_counts"},
+    {"id": "incidence", "zh": "新发卒中", "en": "New strokes", "year": 2023, "unit": "cases", "china": 4226700, "ui": [3759000, 4852800], "world_rounded": 13200000, "source": "china_counts"},
+    {"id": "deaths", "zh": "卒中死亡", "en": "Stroke deaths", "year": 2023, "unit": "deaths", "china": 2046600, "ui": [1744300, 2349300], "world_rounded": 6800000, "source": "china_counts"},
+    {"id": "daly", "zh": "伤残调整寿命年", "en": "Disability-adjusted life years (DALYs)", "year": 2023, "unit": "years", "china": 42690800, "ui": [37534200, 47864300], "source": "china_counts"}
+  ],
+  "trends": [
+    {"id": "incidence", "zh": "新发率", "en": "Stroke incidence rate", "change": -21.9, "ui": [-25.7, -16.9], "table": 1},
+    {"id": "prevalence", "zh": "现患率", "en": "Stroke prevalence rate", "change": -2.0, "ui": [-5.6, 1.5], "table": 2},
+    {"id": "deaths", "zh": "死亡率", "en": "Stroke mortality rate", "change": -69.3, "ui": [-75.7, -61.5], "table": 3},
+    {"id": "daly", "zh": "伤残调整寿命年率（DALY）", "en": "Stroke DALY rate", "change": -68.6, "ui": [-74.7, -61.7], "table": 4},
+    {"id": "yll", "zh": "过早死亡损失寿命年率（YLL）", "en": "Stroke years of life lost (YLL) rate", "change": -71.4, "ui": [-77.1, -64.5], "table": 4},
+    {"id": "yld", "zh": "伤残生存年率（YLD）", "en": "Stroke years lived with disability (YLD) rate", "change": -3.2, "ui": [-6.7, 0.7], "table": 4},
+    {"id": "ischemic-yld", "zh": "缺血性卒中伤残生存年率", "en": "Ischemic stroke YLD rate", "change": 10.6, "ui": [5.5, 15.8], "table": 4}
+  ],
+  "surveillance": {
+    "year": 2021,
+    "unit": "crude_rate_per_100000",
+    "source": "china_statistics",
+    "locator": "Figure 1, National Mortality Surveillance System",
+    "rows": [
+      {"id": "national", "zh": "全国", "en": "National", "all": 163.40, "male": 179.82, "female": 146.46},
+      {"id": "urban", "zh": "城市", "en": "Urban", "all": 140.02, "male": 155.32, "female": 124.52},
+      {"id": "rural", "zh": "农村", "en": "Rural", "all": 175.58, "male": 192.41, "female": 158.06}
+    ]
+  },
+  "subtypes": [
+    {"id": "ischemic", "zh": "缺血性卒中", "en": "Ischemic stroke", "incident_millions": 2.66, "incident_ui": [2.21, 3.24], "death_millions": 0.86, "death_ui": [0.71, 1.02]},
+    {"id": "ich", "zh": "脑内出血", "en": "Intracerebral hemorrhage", "incident_millions": 1.38, "incident_ui": [1.15, 1.60], "death_millions": 1.10, "death_ui": [0.93, 1.27]},
+    {"id": "sah", "zh": "蛛网膜下腔出血", "en": "Subarachnoid hemorrhage", "incident_millions": 0.19, "incident_ui": [0.16, 0.22], "death_millions": 0.09, "death_ui": [0.06, 0.12]}
+  ],
+  "rehabilitation": {"year": 2019, "estimate_millions": 25.0, "ui": [22.0, 28.0], "source": "rehabilitation"}
+}
