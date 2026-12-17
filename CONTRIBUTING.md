@@ -33,3 +33,17 @@ Start with one resource or correction. Hardware entries need an evidence stage a
 - [数据与里程碑 / Population data and milestones #2](https://github.com/stroketech/chinese-stroke-resources/issues/2)
 - [急救双语审阅 / Bilingual emergency review #3](https://github.com/stroketech/chinese-stroke-resources/issues/3)
 - [开放硬件核实 / Open hardware inventory #4](https://github.com/stroketech/chinese-stroke-resources/issues/4)
+
+## 本地检查，不消耗 CI 分钟 / Local checks, no hosted CI
+
+文档、来源目录和议题模板在本地检查，不添加每次提交自动运行的工作流，也不触发应用构建、原生测试、部署或付费运行器。临床与语言审阅仍然必需。
+
+Validate documentation, catalog and issue templates locally. Do not add push/PR workflows or trigger app builds, native tests, deployments or paid runners for this repository’s content changes. Preserve any required checks in other Stroke Technology repos; this policy is not a bypass.
+
+```sh
+python3 tools/find_sources.py --check
+python3 -m unittest discover -s tests -v
+git diff --check
+```
+
+Check the exact changed links and both languages manually before publishing. If hosted CI becomes necessary for a future code change, first agree on a narrowly scoped, budgeted check instead of an automatic matrix or repeated reruns.
