@@ -8,7 +8,7 @@
   <text x="44" y="126" font-size="22" font-weight="700" fill="#16354c">Incidence / 发病率</text>
   <g><title>North: 589.4 (542.5–636.3); incidence_per_100k_py</title><rect x="283" y="142" width="220" height="65" rx="10" fill="#8bcad8"/>
     <text x="294" y="164" fill="#112f43" font-size="15">North / 华北</text><text x="294" y="191" fill="#112f43" font-size="21" font-weight="700">589.4</text></g>
-  <g><title>Northeast: 672.7 (606.4–739.0); incidence_per_100k_py</title><rect x="522" y="142" width="220" height="65" rx="10" fill="#397f9c" stroke="#0c3246" stroke-width="3"/>
+  <g><title>Northeast: 672.7 (606.4–739.0); incidence_per_100k_py</title><rect x="522" y="142" width="220" height="65" rx="10" fill="#316f88" stroke="#0c3246" stroke-width="3"/>
     <text x="533" y="164" fill="#fff" font-size="15">Northeast / 东北</text><text x="533" y="191" fill="#fff" font-size="21" font-weight="700">672.7 · highest</text></g>
   <g><title>East: 399.5 (372.4–426.5); incidence_per_100k_py</title><rect x="522" y="218" width="220" height="65" rx="10" fill="#ebf4fa"/>
     <text x="533" y="240" fill="#112f43" font-size="15">East / 华东</text><text x="533" y="267" fill="#112f43" font-size="21" font-weight="700">399.5</text></g>
