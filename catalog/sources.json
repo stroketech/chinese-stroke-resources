@@ -9232,5 +9232,1312 @@
         "registry_url": null
       }
     }
+  },
+  {
+    "id": "guangzhou-liwan-stroke-home-bed",
+    "category": "rehab",
+    "title_zh": "广州荔湾区卒中家庭病床实践",
+    "title_en": "Liwan, Guangzhou: post-stroke home-bed services",
+    "jurisdiction": "广东 / Guangdong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.lw.gov.cn/zzzs/bmdt/content/post_9698532.html",
+    "scope_note": "荔湾卫健局记录逢源中心缺血性卒中居家建床、西村中心出院衔接案例；是否可接收待评估。 / Liwan health bureau documents home-bed and discharge handoff examples at Fengyuan and Xicun; current intake and individual eligibility are unverified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2024-06-12",
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "home-rehabilitation",
+        "discharge-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "zhengzhou-home-bed-request",
+    "category": "rehab",
+    "title_zh": "郑州家庭病床评估与申请",
+    "title_en": "Zhengzhou home-bed assessment and application",
+    "jurisdiction": "河南 / Henan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://public.zhengzhou.gov.cn/D480402X/10211763.jhtml",
+    "scope_note": "公开流程通过符合资质的社区或乡镇机构评估，可查郑好办或市九院官方入口；不是卒中自动获批。 / The published workflow directs applicants to qualified community or township sites for assessment via official channels; no automatic stroke eligibility.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-08-21",
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "posted-call",
+      "provinces": [
+        "henan"
+      ],
+      "services": [
+        "home-rehabilitation",
+        "discharge-support"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "zhengzhou-community-stroke-rehab-route",
+    "category": "rehab",
+    "title_zh": "郑州市基层脑卒中康复支持",
+    "title_en": "Zhengzhou community stroke rehabilitation capacity",
+    "jurisdiction": "河南 / Henan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://public.zhengzhou.gov.cn/D1102X/9676116.jhtml",
+    "scope_note": "市卫健委答复介绍基层设备和康复能力建设；并非完整服务名录、预约或资格证明。 / Municipal response documents local rehabilitation capacity and equipment, not a complete referral directory or proof of intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2025-09-22",
+    "directory": {
+      "kind": "government",
+      "record_type": "program",
+      "status": "public-information",
+      "provinces": [
+        "henan"
+      ],
+      "services": [
+        "community-rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "beijing-changziying-stroke-home-bed",
+    "category": "rehab",
+    "title_zh": "北京长子营镇卒中出院家庭病床",
+    "title_en": "Changziying Township, Beijing: post-stroke home-bed service",
+    "jurisdiction": "北京 / Beijing",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://kfqgw.beijing.gov.cn/ywdt/gsprcgd/lxyz/202505/t20250516_4224164.html",
+    "scope_note": "镇卫生服务中心评估后开展卒中出院居家康复与护理；个案不证明人人适用或报销。 / Township centre documents assessed home therapy and nursing after stroke discharge; not universal intake or insurance coverage.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2025-05-16",
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "beijing"
+      ],
+      "services": [
+        "home-rehabilitation",
+        "discharge-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "fujian-huian-home-bed-framework",
+    "category": "rehab",
+    "title_zh": "福建惠安县家庭病床管理方案",
+    "title_en": "Hui’an County home-bed framework",
+    "jurisdiction": "福建 / Fujian",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.huian.gov.cn/zwgk/zfxxgkzl/bmzfxxgk/wsjkj/zfxxgkml/202410/t20241017_3091734.htm",
+    "scope_note": "县卫健局方案列出卒中康复期建床框架；不是接收名额、医保或预约承诺。 / County framework includes post-stroke home-bed consideration; no appointment, capacity or reimbursement promise.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2024-08-27",
+    "directory": {
+      "kind": "government",
+      "record_type": "program",
+      "status": "public-information",
+      "provinces": [
+        "fujian"
+      ],
+      "services": [
+        "home-rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "fujian-zhenghe-township-home-rehab",
+    "category": "rehab",
+    "title_zh": "福建政和县乡镇家庭病床与居家康复",
+    "title_en": "Zhenghe County township home-bed pathway",
+    "jurisdiction": "福建 / Fujian",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202308/t20230824_6234503.htm",
+    "scope_note": "2023年记录熊山及星溪、东平、石屯、铁山乡镇服务，部分卒中偏瘫可评估；签约或参保条件及现状请向机构核实。 / The 2023 report documents Xiongshan and four township sites, including assessment pathways for some post-stroke hemiplegia cases; confirm present rules and intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2023-08-24",
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "historical",
+      "provinces": [
+        "fujian"
+      ],
+      "services": [
+        "home-rehabilitation",
+        "rural-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "fujian-quanzhou-home-bed-pilot",
+    "category": "rehab",
+    "title_zh": "福建泉州鲤城丰泽家庭病床试点",
+    "title_en": "Quanzhou Licheng and Fengze home-bed pilot",
+    "jurisdiction": "福建 / Fujian",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ylfw/202508/t20250826_3203767.htm",
+    "scope_note": "2025年报道试点列卒中后偏瘫康复，申请后需医师与居家环境评估；当前状态待核实。 / The 2025 pilot report lists post-stroke hemiplegia; a clinical and home assessment is required. Current status unverified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2025-07-04",
+    "directory": {
+      "kind": "government",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "fujian"
+      ],
+      "services": [
+        "home-rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "jiangsu-jintan-rulin-township-home-nursing",
+    "category": "rehab",
+    "title_zh": "江苏金坛儒林镇家庭医生上门服务",
+    "title_en": "Rulin Township, Jintan: home nursing and family doctor service",
+    "jurisdiction": "江苏 / Jiangsu",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.jintan.gov.cn/html/czjt/2026/IJLEQALK_0520/298313.html",
+    "scope_note": "镇卫生服务中心报道卒中后上门护理和随访；不是所有农村患者均可接收。 / Township centre documents post-stroke home nursing and visits; not proof of universal rural intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-05-20",
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "jiangsu"
+      ],
+      "services": [
+        "home-rehabilitation",
+        "rural-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shanghai-chongming-township-stroke-rehab",
+    "category": "rehab",
+    "title_zh": "上海崇明乡镇卒中康复下转",
+    "title_en": "Chongming, Shanghai: township step-down stroke rehabilitation",
+    "jurisdiction": "上海 / Shanghai",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.shcm.gov.cn/xwzx/002003/20251205/4c41878f-d62f-4ffa-ad67-cbbb07613822.html",
+    "scope_note": "区政府记录港西乡镇卒中后下转，以及陈家镇康复中心的综合康复；两机构服务不互相推断。 / District report documents Gangxi post-stroke step-down and Chenjia rehabilitation services; verify each site's actual offerings and intake separately.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2025-12-05",
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "community-rehabilitation",
+        "rural-support",
+        "discharge-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "fujian-shunchang-stepdown-rehab",
+    "category": "rehab",
+    "title_zh": "福建顺昌县总医院下转康复与居家随访",
+    "title_en": "Shunchang County: step-down rehab and home follow-up",
+    "jurisdiction": "福建 / Fujian",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202609/t20260902_7207668.htm",
+    "scope_note": "省卫健委报道县总医院一站式双向转诊、高阳乡康复和居家随访；病种与个案接收需核实。 / Provincial health commission records a county referral hub, Gaoyang rehabilitation and home follow-up; no stroke-specific enrollment or outcome rate.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-09-02",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "fujian"
+      ],
+      "services": [
+        "community-rehabilitation",
+        "rural-support",
+        "discharge-support"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "henan-dancheng-county-continuity",
+    "category": "rehab",
+    "title_zh": "河南郸城县慢病与卒中连续服务路径",
+    "title_en": "Dancheng County integrated chronic-care and stroke pathway",
+    "jurisdiction": "河南 / Henan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://wsjkw.zhoukou.gov.cn/sitesources/wsjkwyh/page_pc/xwdt/xqdt/articlea7e60b0946d44df597d9a11767626d4c.html",
+    "scope_note": "县域医共体将卒中纳入县、乡镇、家庭医生协同管理至康复；未公布个人入组或卒中效果数据。 / County network includes stroke in management from prevention to rehabilitation; no confirmed individual intake or stroke-specific effect.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "government",
+      "record_type": "program",
+      "status": "public-information",
+      "provinces": [
+        "henan"
+      ],
+      "services": [
+        "community-rehabilitation",
+        "rural-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "jiangsu-subei-stroke-family-education",
+    "category": "awareness",
+    "title_zh": "苏北人民医院卒中患者及家属教育",
+    "title_en": "Northern Jiangsu People’s Hospital stroke patient education",
+    "jurisdiction": "江苏 / Jiangsu",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.yzsbh.com/Html/News/Articles/3530.html",
+    "scope_note": "院方举办卒中患者会议，由神经、康复和营养专业人员参与；不是患者自办或持续开放小组。 / Hospital-led stroke education included rehabilitation and nutrition staff; not a survivor-led or ongoing open group.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "jiangsu"
+      ],
+      "services": [
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "anhui-tongling-stroke-family-session",
+    "category": "awareness",
+    "title_zh": "铜陵市人民医院卒中病友和家属交流",
+    "title_en": "Tongling People’s Hospital stroke patient and family session",
+    "jurisdiction": "安徽 / Anhui",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.tlsrmyy.cn/hospitaldynamics/info.aspx?itemid=2108",
+    "scope_note": "病房宣教与家属问答；院方报道过去活动，并无当前入组入口。 / Hospital reports a past stroke ward session with family questions; no current group intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2018-11-12",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "anhui"
+      ],
+      "services": [
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "liwan-shiweitang-stroke-home-team",
+    "category": "rehab",
+    "title_zh": "广州石围塘卒中家庭病床多学科服务",
+    "title_en": "Shiweitang, Guangzhou multidisciplinary post-stroke home-bed service",
+    "jurisdiction": "广东 / Guangdong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.lw.gov.cn/ywdt/bmdt/content/post_10782126.html",
+    "scope_note": "区卫健局记录社区团队涉及卒中肢体和吞咽问题；不代表当前空位。 / District bureau documents a community team addressing post-stroke limb impairment and dysphagia; current slots unverified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-04-22",
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "home-rehabilitation",
+        "dysphagia-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shenzhen-dalang-stepdown-home-bed",
+    "category": "rehab",
+    "title_zh": "深圳宝安大浪社康出院康复衔接",
+    "title_en": "Dalang community health centre, Shenzhen: discharge and home-bed rehab",
+    "jurisdiction": "广东 / Guangdong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_10295725.html",
+    "scope_note": "市政府2022年记录出院后家庭病床及社区康复；现阶段需向机构核实。 / City reports a 2022 post-discharge home-bed and community rehab example; current service to verify.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "historical",
+      "provinces": [
+        "guangdong"
+      ],
+      "services": [
+        "home-rehabilitation",
+        "discharge-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shaanxi-xian-fengcheng-home-bed-department",
+    "category": "rehab",
+    "title_zh": "西安凤城医院家庭病床管理科",
+    "title_en": "Xi’an Fengcheng Hospital home-bed management department",
+    "jurisdiction": "陕西 / Shaanxi",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.fchospital.com/info/1009/10213.htm",
+    "scope_note": "院方列缺血性与出血性卒中后遗症可考虑评估；需要医疗评估和核实服务范围。 / Operator names ischemic and hemorrhagic sequelae for assessment; clinical suitability and catchment must be confirmed.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2024-06-21",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "shaanxi"
+      ],
+      "services": [
+        "home-rehabilitation",
+        "discharge-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "henan-qixian-shiyuan-stepdown-rehab",
+    "category": "project",
+    "title_zh": "河南杞县柿园乡基层康复转诊",
+    "title_en": "Shiyuan Township, Qi County: local rehabilitation referral",
+    "jurisdiction": "河南 / Henan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.huaihe.com.cn/NewsDetail-40359.html",
+    "scope_note": "河南大学淮河医院介绍上转与下转康复协作；属一般转诊，不是卒中专科认证。 / Huaihe Hospital describes referral and step-down collaboration, not a stroke specialty designation.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2025-07-18",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "henan"
+      ],
+      "services": [
+        "rural-support",
+        "discharge-support"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "yunnan-longling-pingda-township-referral",
+    "category": "project",
+    "title_zh": "云南龙陵县平达乡县乡康复转诊",
+    "title_en": "Pingda Township, Longling County: county-to-township rehab referral",
+    "jurisdiction": "云南 / Yunnan",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://longling.gov.cn/info/32234/3811659.htm",
+    "scope_note": "县服务事项列评估、同意与县乡转诊；非卒中专科或即时接收证据。 / County listing documents assessment, consent and transfer; not proof of stroke specialty or immediate access.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2023-09-21",
+    "directory": {
+      "kind": "government",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "yunnan"
+      ],
+      "services": [
+        "rural-support",
+        "discharge-support"
+      ],
+      "conditions": [],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "general-support",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shanghai-pudong-hyacinth-stroke-peer",
+    "category": "awareness",
+    "title_zh": "上海浦东风信子脑卒中健康志愿服务",
+    "title_en": "Pudong Hyacinth stroke peer and caregiver programme",
+    "jurisdiction": "上海 / Shanghai",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.redcross-shpd.org.cn/xwzx/003001/20200831/391b061f-a140-4279-9689-930d29b68605.html",
+    "scope_note": "浦东红十字会记录病友交流、探访与照护教育；为历史报道，无当前联系或报名记录。 / District Red Cross documents peer exchange, visiting and caregiver education; historical, no verified current intake.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2020-08-31",
+    "directory": {
+      "kind": "community",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "peer-support",
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shanghai-seventh-zhizu-changle-peer",
+    "category": "awareness",
+    "title_zh": "上海市第七人民医院知卒常乐小组",
+    "title_en": "Shanghai Seventh People’s Hospital stroke social-work group",
+    "jurisdiction": "上海 / Shanghai",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.hosno7.com/shsqyy/zyff/8691.jhtml",
+    "scope_note": "康复与医务社工组织交流，邀请患者家属参与；活动报道不是开放报名。 / Rehab and social work hosted a stroke group with family participation; historical, not open enrolment.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2021-07-25",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "shanghai"
+      ],
+      "services": [
+        "peer-support",
+        "medical-social-work",
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "anhui-wuhu-neurorehab-inpatient-care",
+    "category": "rehab",
+    "title_zh": "芜湖市第五人民医院神经康复免陪照护",
+    "title_en": "Wuhu Fifth People’s Hospital inpatient neurorehab support",
+    "jurisdiction": "安徽 / Anhui",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://wsjkw.wuhu.gov.cn/xwdt/xqgz/8908995.html",
+    "scope_note": "市卫健委报道自愿住院免陪照护，包含部分卒中康复记录与心理支持；请核实费用与当前容量。 / Municipal notice describes optional inpatient support including stroke rehab documentation and psychosocial help; confirm cost and capacity.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2026-02-11",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "anhui"
+      ],
+      "services": [
+        "psychosocial-support",
+        "rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "beijing-tongzhou-stroke-caregiver-adl-education",
+    "category": "awareness",
+    "title_zh": "北京通州卒中手功能及日常生活照护培训",
+    "title_en": "Tongzhou post-stroke hand function and daily-living caregiver session",
+    "jurisdiction": "北京 / Beijing",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://zyj.beijing.gov.cn/sy/jcdt/202507/t20250718_4152102.html",
+    "scope_note": "院方记录日常活动和辅助餐具照护培训；不说明吞咽已安全，也非当前课程。 / Historical caregiver/attendant workshop on daily activities and adapted utensils; no swallowing clearance or current offering inferred.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2025-07-18",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "beijing"
+      ],
+      "services": [
+        "caregiver-education",
+        "assistive-devices"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "beijing-huairou-stroke-swallow-carer-education",
+    "category": "rehab",
+    "title_zh": "北京怀柔卒中吞咽康复家属宣教",
+    "title_en": "Huairou caregiver education in post-stroke swallowing rehabilitation",
+    "jurisdiction": "北京 / Beijing",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202402/t20240205_3557096.html",
+    "scope_note": "医院报道卒中吞咽照护课程；不是通用治疗指引或现时招募。 / Hospital describes a historical caregiver session, not treatment instructions or a current application.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "beijing"
+      ],
+      "services": [
+        "caregiver-education",
+        "dysphagia-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "beijing-chuiyangliu-post-stroke-family-support",
+    "category": "awareness",
+    "title_zh": "北京垂杨柳医院卒中家庭与社会支持科普",
+    "title_en": "Chuiyangliu Hospital: stroke family and community support education",
+    "jurisdiction": "北京 / Beijing",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://wjw.beijing.gov.cn/jyt2023/jytjksh/202602/t20260214_4516280.html",
+    "scope_note": "面向公众的家庭支持资料；病友互助和社区转介为建议，并未指定入组机构。 / Public education mentions peer groups and community referrals as options; no named enrolment route.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "public-information",
+      "provinces": [
+        "beijing"
+      ],
+      "services": [
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "beijing-tsinghua-changgung-stroke-home-education",
+    "category": "rehab",
+    "title_zh": "北京清华长庚医院卒中居家照护科普",
+    "title_en": "Beijing Tsinghua Changgung Hospital stroke home-care education",
+    "jurisdiction": "北京 / Beijing",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.btch.edu.cn/ksdh/nkb/sjnk/ksdt_sjnk/73208.htm",
+    "scope_note": "院方公开的家庭照护资料，供与自身康复团队讨论；非远程医疗或接收。 / Hospital educational material for discussion with one's care team, not telemedicine or enrolment.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2021-11-25",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "public-information",
+      "provinces": [
+        "beijing"
+      ],
+      "services": [
+        "caregiver-education",
+        "home-rehabilitation"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "anhui-huaibei-stroke-dysphagia-rehab",
+    "category": "rehab",
+    "title_zh": "淮北市人民医院卒中吞咽障碍协同康复",
+    "title_en": "Huaibei People’s Hospital multidisciplinary stroke dysphagia rehabilitation",
+    "jurisdiction": "安徽 / Anhui",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://wjw.huaibei.gov.cn/xxfb/gzdt/58001514.html",
+    "scope_note": "医院介绍吞咽筛查及多学科康复流程；不代表当前可接收或能下载手册。 / Hospital describes screening and interdisciplinary rehabilitation; current intake and public handbook availability unverified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2025-11-14",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "anhui"
+      ],
+      "services": [
+        "rehabilitation",
+        "dysphagia-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shandong-longkou-stroke-public-education",
+    "category": "awareness",
+    "title_zh": "山东龙口市中医医院卒中患者与家属宣教",
+    "title_en": "Longkou TCM Hospital stroke patient and family education",
+    "jurisdiction": "山东 / Shandong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.yantai.gov.cn/art/2024/10/29/art_93843_3259062.html",
+    "scope_note": "世界卒中日病房及门诊宣教记录；非长期开放的互助组或免费服务。 / World Stroke Day patient/family education and public consultation, not a standing group or free-service guarantee.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2024-10-29",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "shandong"
+      ],
+      "services": [
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "hubei-shiyan-discharge-caregiver-practice",
+    "category": "awareness",
+    "title_zh": "十堰市人民医院出院前照护者情景培训",
+    "title_en": "Shiyan People’s Hospital pre-discharge caregiver practice",
+    "jurisdiction": "湖北 / Hubei",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://wjw.hubei.gov.cn/bmdt/mtjj/mtgz/202605/t20260506_5928008.shtml",
+    "scope_note": "省卫健委记录神经外科病区出院前模拟居家照护实践，涉及脑出血；不代表当前课程或经评估效果。 / Provincial health source documents simulated home-care practice before discharge, including hemorrhagic cases. Current class and outcomes unverified.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "hubei"
+      ],
+      "services": [
+        "caregiver-education",
+        "discharge-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "shandong-zibo-older-adult-case-management",
+    "category": "project",
+    "title_zh": "淄博市中心医院老年患者多学科个案管理",
+    "title_en": "Zibo Central Hospital older-adult discharge case management",
+    "jurisdiction": "山东 / Shandong",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://ws.zibo.gov.cn/art/2024/10/24/art_815_2868278.html",
+    "scope_note": "市卫健委报道卒中等七种病的个案管理与延续支持；汇总值并非卒中疗效。 / Municipal account covers stroke among seven conditions, including discharge continuity; aggregate programme results are not stroke outcomes.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": "2024-10-24",
+    "directory": {
+      "kind": "hospital",
+      "record_type": "service",
+      "status": "unverified-intake",
+      "provinces": [
+        "shandong"
+      ],
+      "services": [
+        "medical-social-work",
+        "discharge-support"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-inclusive",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
+  },
+  {
+    "id": "ningxia-wuzhong-stroke-public-education",
+    "category": "awareness",
+    "title_zh": "宁夏吴忠市人民医院卒中公众科普",
+    "title_en": "Wuzhong People’s Hospital public stroke education",
+    "jurisdiction": "宁夏 / Ningxia",
+    "evidence_type": "机构原始资料 / Institutional primary source",
+    "url": "https://www.nxwzrmyy.com/index.php?a=index&aid=914&c=View&m=home",
+    "scope_note": "医院记录世界卒中日线上线下康复教育；非持续病友服务。 / Hospital describes World Stroke Day education online and in person; not ongoing peer support.",
+    "checked": "2026-12-17",
+    "reuse": "link-only",
+    "published": null,
+    "directory": {
+      "kind": "hospital",
+      "record_type": "program",
+      "status": "historical",
+      "provinces": [
+        "ningxia"
+      ],
+      "services": [
+        "caregiver-education"
+      ],
+      "conditions": [
+        "stroke"
+      ],
+      "disabilities": [],
+      "aliases": [],
+      "pinyin": "",
+      "parent_id": null,
+      "parent_name": null,
+      "source_scope": "stroke-specific",
+      "legal": {
+        "registered_name": null,
+        "credit_code": null,
+        "registration_authority": null,
+        "supervisory_authority": null,
+        "charity_recognition": null,
+        "public_fundraising": null,
+        "foreign_participation": null,
+        "registry_url": null
+      }
+    }
   }
 ]
