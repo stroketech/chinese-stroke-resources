@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "python3 web/build.py",
+  "outputDirectory": "web/dist",
+  "git": {
+    "deploymentEnabled": {
+      "web/launch-to-main": false
+    }
+  },
+  "headers": [
+    {"source": "/(.*)", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}]}
+  ]
+}
