@@ -4,3 +4,6 @@
 - [中国卒中人群数据速览 / China population snapshot](china-population/README.md)
 - [卒中技术史 / History](history/README.md)
 - [贡献指南 / Contributing](../CONTRIBUTING.md)
+
+- [中国研究机构与研究人员 / China research institutions and researchers](china-ecosystem/README.md)
+- [中国卒中史与宣传行动 / China history and public campaigns](history/china/README.md)

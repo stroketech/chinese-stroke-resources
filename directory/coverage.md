@@ -1,0 +1,46 @@
+# 覆盖台账 / Coverage ledger
+
+中国大陆 31 个省级行政区是一轮核查范围，**不是已完成地区数**。港澳台不套用大陆急救与监管规则；如以后收录，分别建表。  
+This is the 31-jurisdiction mainland research queue, not a statement of complete coverage. Each province remains incomplete until the governing roster and individual rows can be reconciled. Treat the Xinjiang Production and Construction Corps as a separate source scope where listed, not an additional province.
+
+| 地区 / Jurisdiction | 新批具名记录 / New named records | 当前线索 / Audit status |
+| --- | --- | --- |
+| 北京 / Beijing | 0 | Existing guide + 2025/26 map scope |
+| 天津 / Tianjin | 0 | 待查 / Not yet verified in this batch |
+| 河北 / Hebei | 10 | Dated evidence added; reconcile current roster |
+| 山西 / Shanxi | 0 | 待查 / Not yet verified in this batch |
+| 内蒙古 / Inner Mongolia | 0 | Xilingol map lead |
+| 辽宁 / Liaoning | 0 | Existing guide; reconcile facility identities |
+| 吉林 / Jilin | 0 | 待查 / Not yet verified in this batch |
+| 黑龙江 / Heilongjiang | 0 | 待查 / Not yet verified in this batch |
+| 上海 / Shanghai | 0 | Existing guide; verify municipal roster |
+| 江苏 / Jiangsu | 0 | Existing guide; confirm provincial roster |
+| 浙江 / Zhejiang | 0 | Prioritize provincial roster |
+| 安徽 / Anhui | 1 | Dated evidence added; reconcile current roster |
+| 福建 / Fujian | 0 | Prevention and awareness guides only; roster needed |
+| 江西 / Jiangxi | 0 | 待查 / Not yet verified in this batch |
+| 山东 / Shandong | 4 | Dated evidence added; reconcile current roster |
+| 河南 / Henan | 0 | Nanyang launch; extract named list |
+| 湖北 / Hubei | 0 | Wuhan historical program; find current list |
+| 湖南 / Hunan | 0 | Existing guide; current roster needed |
+| 广东 / Guangdong | 1 | Dated evidence added; reconcile current roster |
+| 广西 / Guangxi | 0 | 待查 / Not yet verified in this batch |
+| 海南 / Hainan | 0 | 待查 / Not yet verified in this batch |
+| 重庆 / Chongqing | 0 | 80-center total; find public name-level attachment |
+| 四川 / Sichuan | 0 | Existing guide; find province / prefecture rosters |
+| 贵州 / Guizhou | 0 | 待查 / Not yet verified in this batch |
+| 云南 / Yunnan | 0 | 待查 / Not yet verified in this batch |
+| 西藏 / Tibet | 0 | 待查 / Not yet verified in this batch |
+| 陕西 / Shaanxi | 0 | 待查 / Not yet verified in this batch |
+| 甘肃 / Gansu | 0 | 待查 / Not yet verified in this batch |
+| 青海 / Qinghai | 0 | 待查 / Not yet verified in this batch |
+| 宁夏 / Ningxia | 0 | 待查 / Not yet verified in this batch |
+| 新疆 / Xinjiang | 0 | Audit separately from the Production and Construction Corps source |
+
+## 构建规则 / Intake rules
+
+1. Search in Chinese by province, city and county: `卒中急救地图 医院名单`, `卒中中心 现场指导`, `高级卒中中心 授牌`, `卒中中心 名单 附件`, `脑血管病 国家临床医学研究中心`.
+2. Record issuer, publication date and the exact label for every row. Keep EMS inclusion, designation, development, study affiliation, research institutes and rehab-only providers separate.
+3. Preserve official Chinese names and campus aliases. Deduplicate with stable local identifiers where public; do not merge two campuses without evidence. Track missing names separately from missing capabilities.
+4. Reconcile by dated scope rather than trying to force totals to agree. Do not scrape restricted maps or imply a directory supplies live dispatch. Report unknown provinces and inaccessible attachments rather than filling them by guesswork.
+5. Track research center, researcher, company/product and campaign as separate entity types. Store regulatory registration, clinical outcomes and media rights independently.

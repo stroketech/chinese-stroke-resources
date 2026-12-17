@@ -1,0 +1,178 @@
+[
+  {
+    "province": "河北",
+    "locality": "石家庄",
+    "name_zh": "石家庄市人民医院",
+    "name_en": "Shijiazhuang People's Hospital",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "河北",
+    "locality": "石家庄",
+    "name_zh": "河北医科大学第二医院",
+    "name_en": "Second Hospital of Hebei Medical University",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "河北",
+    "locality": "石家庄",
+    "name_zh": "河北省人民医院",
+    "name_en": "Hebei General Hospital",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "河北",
+    "locality": "石家庄",
+    "name_zh": "河北医科大学第一医院",
+    "name_en": "First Hospital of Hebei Medical University",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "河北",
+    "locality": "石家庄",
+    "name_zh": "河北省中医院",
+    "name_en": "Hebei Provincial Hospital of Traditional Chinese Medicine",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "河北",
+    "locality": "石家庄",
+    "name_zh": "石家庄市第三医院",
+    "name_en": "Shijiazhuang Third Hospital",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "河北",
+    "locality": "正定",
+    "name_zh": "正定县人民医院",
+    "name_en": "Zhengding County People's Hospital",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "河北",
+    "locality": "深泽",
+    "name_zh": "深泽县医院",
+    "name_en": "Shenze County Hospital",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "河北",
+    "locality": "井陉",
+    "name_zh": "井陉县医院",
+    "name_en": "Jingxing County Hospital",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "河北",
+    "locality": "新乐",
+    "name_zh": "新乐市人民医院",
+    "name_en": "Xinle People's Hospital",
+    "source_url": "https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html",
+    "source_year": 2022,
+    "evidence_class": "ems-network-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "山东",
+    "locality": "青岛",
+    "name_zh": "青岛大学附属医院",
+    "name_en": "Affiliated Hospital of Qingdao University",
+    "source_url": "https://www.xihaian.gov.cn/ztzl/sydw/ylws/yy/rmyy/zzbs/zdyjpt/202409/t20240927_8325741.shtml",
+    "source_year": 2020,
+    "evidence_class": "center-designation-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "山东",
+    "locality": "青岛",
+    "name_zh": "青岛市市立医院",
+    "name_en": "Qingdao Municipal Hospital",
+    "source_url": "https://www.xihaian.gov.cn/ztzl/sydw/ylws/yy/rmyy/zzbs/zdyjpt/202409/t20240927_8325741.shtml",
+    "source_year": 2020,
+    "evidence_class": "center-designation-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "山东",
+    "locality": "青岛",
+    "name_zh": "青岛市海慈医疗集团",
+    "name_en": "Qingdao Hiser Medical Group",
+    "source_url": "https://www.xihaian.gov.cn/ztzl/sydw/ylws/yy/rmyy/zzbs/zdyjpt/202409/t20240927_8325741.shtml",
+    "source_year": 2020,
+    "evidence_class": "center-development-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "山东",
+    "locality": "青岛",
+    "name_zh": "青岛市中心医院",
+    "name_en": "Qingdao Central Hospital",
+    "source_url": "https://www.xihaian.gov.cn/ztzl/sydw/ylws/yy/rmyy/zzbs/zdyjpt/202409/t20240927_8325741.shtml",
+    "source_year": 2020,
+    "evidence_class": "center-development-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "广东",
+    "locality": "汕头",
+    "name_zh": "汕头大学医学院第二附属医院",
+    "name_en": "Second Affiliated Hospital of Shantou University Medical College",
+    "source_url": "https://www.stu.edu.cn/info/1085/43146.htm",
+    "source_year": 2025,
+    "evidence_class": "center-designation-dated",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  },
+  {
+    "province": "安徽",
+    "locality": "合肥",
+    "name_zh": "中国科学技术大学附属第一医院（安徽省立医院）",
+    "name_en": "First Affiliated Hospital of USTC (Anhui Provincial Hospital)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36239644/",
+    "source_year": 2022,
+    "evidence_class": "trial-stroke-center-historical",
+    "verified_on": "2026-12-17",
+    "current_capacity": null
+  }
+]

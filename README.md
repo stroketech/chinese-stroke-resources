@@ -19,6 +19,7 @@ We are building plain-language resources in **Simplified Chinese and English**, 
 3. [康复分科 / Recovery by specialty](recovery/README.md) · [出院后第一周 / First week home](guides/first-week-home.md)
 4. [人群数据与研究 / Population and research](research/README.md) · [卒中技术史 / History](research/history/README.md)
 5. [辅助器具与开源硬件 / Hardware and open designs](hardware/README.md)
+6. [中国卒中目录 / China stroke directory](directory/README.md) · [省级覆盖台账 / Coverage ledger](directory/coverage.md)
 
 | 我要做什么 / What I need | 阅读 / Read |
 | --- | --- |

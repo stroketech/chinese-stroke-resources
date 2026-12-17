@@ -1,6 +1,28 @@
 # 可信来源索引 / Source catalog
 
-83 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+102 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+
+## 大陆名录扩展 / Mainland directory evidence
+
+- [石家庄市2022卒中急救网络 / Shijiazhuang 2022 stroke response network](https://www.sjz.gov.cn/columns/ed7a778c-866d-4622-ad90-1ed5a0a857fc/202202/22/a1992c1f-a6fe-411e-9587-d06cb0d6dc8d.html) · 10家医院与120分别核算；历史 / Count hospitals separately from EMS; dated.
+- [青岛转发2019年下半年评价结果 / Qingdao notice forwarding 2019 H2 evaluations](https://www.xihaian.gov.cn/ztzl/sydw/ylws/yy/rmyy/zzbs/zdyjpt/202409/t20240927_8325741.shtml) · 授牌与建设分开 / Separates designation from development.
+- [汕头大学医学院第二附属医院卒中中心 / Shantou University Medical College Second Affiliated Hospital](https://www.stu.edu.cn/info/1085/43146.htm) · 有日期的卒中中心公告 / Dated center announcement.
+- [北京市2026卒中救治数字地图 / Beijing 2026 digital stroke map](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261202_4962974.html) · 地图76点位，非逐条核实 / 76 mapped points, not verified individually.
+- [重庆卒中中心建设进展 / Chongqing stroke-center development snapshot](https://www.cq.gov.cn/ywdt/jrcq/202602/t20260201_15370839.html) · 2025年底80家，不含逐条名单 / 80 at end of 2025, not a name-level list.
+- [锡林郭勒盟卒中急救地图 / Xilingol stroke emergency map](https://wjw.xlgl.gov.cn/wjw/gzdt/dtxx/2026092317111661175/index.html) · 2026发布，待逐条核实 / Published 2026, not verified individually.
+- [脑卒中筛查与防治基地网络 / National stroke screening and prevention network](https://csp.bibd.org.cn/WebManage/StrokeRecognition/BaseNetwork) · 筛查基地不等同救治中心 / Screening base is not acute stroke-center designation.
+- [神经系统疾病国家临床医学研究中心 / National Clinical Research Center for Neurological Diseases at Tiantan](https://zmc.ncrcnd.org.cn/zhongxinjianjie/) · 国家临床研究平台 / National clinical research platform.
+- [国家神经疾病医学中心设置说明 / National Center for Neurological Disorders structure](https://ncnd.huashan.org.cn/cv/about/) · 区分上海主体和北京联合主体 / Separates Shanghai host and Beijing co-hosts.
+- [上交大中风120发展研究中心活动记录 / SJTU Stroke 120 Development Research Center event record](https://www.ioh.sjtu.edu.cn/Web/Show/1452) · 组织角色和研究方向 / Documents program role.
+- [中风1-2-0原始发表 / Original Stroke 1-2-0 publication](https://pmc.ncbi.nlm.nih.gov/articles/PMC5578829/) · 科普记忆法 / Recognition mnemonic.
+- [闵行中风120社区教育研究 / Minhang community Stroke 120 study](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2792371) · 地区观察结果，不外推全国 / Single-district observational results.
+- [ATTENTION：中国基底动脉闭塞试验 / ATTENTION trial in China](https://pubmed.ncbi.nlm.nih.gov/36239644/) · 研究人群特定，不是指南 / Selected population, not a treatment guide.
+- [CHANCE：中国轻型卒中或高风险TIA试验 / CHANCE minor stroke or high-risk TIA trial](https://www.nejm.org/doi/full/10.1056/nejmoa1215340) · 不是公众用药指导 / Not self-medication guidance.
+- [ANGEL-ASPECT：中国大梗死试验 / ANGEL-ASPECT large infarct trial](https://www.nejm.org/doi/full/10.1056/NEJMoa2213379) · 46个试验中心，非现行名录 / 46 trial centers, not a current roster.
+- [世界卒中组织：2025中国活动 / WSO: World Stroke Day China 2025](https://www.world-stroke.org/news-and-blog/news/china-joins-global-efforts-to-accelerate-stroke-prevention-and-care-world-stroke-day-2025) · 活动记录，非疗效 / Event record, not outcomes.
+- [中国卒中学会：双中风120 / Chinese Stroke Association: expanded Stroke 120](https://chinastroke.kejie.org.cn/a1416.html?menu_id=153) · 包含眼与腿的警示 / Eye and leg cues.
+- [上海海每康手功能辅助系统 / Shanghai Haimeikang hand-assistance system announcement](https://www.shanghai.gov.cn/nw4411/20260110/7de4cd2c0ce246f2bf55d80c62838cea.html) · 独立核对具体注册和适应证 / Verify exact registration and label.
+- [博睿康植入式脑机接口监管案例 / Borui Kang implanted BCI regulatory comparator](https://yjj.sh.gov.cn/zjyw/20260313/04985a5fbe284e9c806ff5f370cb00b2.html) · 颈段脊髓损伤，不是卒中适应证 / Cervical spinal cord injury indication, not stroke.
 
 ## 新增来源 / New sources
 

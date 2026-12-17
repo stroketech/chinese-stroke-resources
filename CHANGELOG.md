@@ -9,3 +9,7 @@ Added a second pass: six named hospital source records, the Shenzhen special out
 ## 2026-12-17 · Emergency-first navigation and specialty folders
 
 Added bilingual emergency, prevention, awareness, population research, history, nine recovery paths and five hardware tracks. Preserved the existing guide URLs. 83 catalog sources. Clinical and language sign-off remain separate.
+
+## 2026-12-17 · Mainland directory, first named batch
+
+Added 16 source-linked named hospital records, seven dated city/network roster leads, a 31-jurisdiction research queue, public research profiles, a China campaign timeline and an evidence-labeled company landscape. Catalog sources: 102. No current-capacity claims or hosted CI.

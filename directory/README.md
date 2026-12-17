@@ -1,0 +1,9 @@
+# 中国卒中目录 / China stroke directory
+
+- [卒中医院与急救网络 / Hospitals and response networks](hospitals/README.md)
+- [31 个大陆省级地区核查台账 / Mainland coverage ledger](coverage.md)
+- [研究中心与研究人员 / Research centers and researchers](../research/china-ecosystem/README.md)
+- [企业与创新项目 / Companies and innovators](../hardware/china-innovators/README.md)
+- [中国卒中史和科普行动 / China stroke history and campaigns](../research/history/china/README.md)
+
+目录只作参考；**怀疑卒中，中国大陆拨打 120**。 / Reference only; call 120 in mainland China for suspected stroke.
