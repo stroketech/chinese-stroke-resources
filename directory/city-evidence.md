@@ -33,6 +33,38 @@ For each city, distinguish acute hospitals and stroke designation from actual re
 
 **省级覆盖不能当作城市数据 / Provincial context only:** A [Guangdong stroke-center registry analysis](https://pubmed.ncbi.nlm.nih.gov/41429502/) reported at least one center in 21/21 prefecture-level cities and coverage of 99/122 county-level areas in 2024. These are historical network coverage counts, not a named facility roster, rehab coverage or incidence.
 
+### 中山 / Zhongshan
+
+- **医院与中心 / Hospital and specialty center:** [市人民医院神经内科及脑血管介入 / City People’s Hospital neurology and cerebrovascular intervention](https://www.zsph.com/department_sjnka0_ksjs/) · [介入专科 / Intervention service](https://www.zsph.com/department_nxgjrka0_ksjs/)
+- **康复 / Rehabilitation:** [康复医学科李琳 / Rehabilitation clinician Li Lin](https://m.zsph.com/department_kfyxka0_ysjs/2025/X7axxqay.html)
+- **职业路径与研究 / Training and research:** [医院公示的广东医科大学硕导刘中华 / Guangdong Medical University postgraduate supervisor Liu Zhonghua](https://www.zsph.com/tech_news_kjjy_gdykdx/2023/xe7L18a7.html); supervisor profile, not an admissions notice.
+- **数据范围 / Statistical scope:** [中山市2014年户籍监测研究 / 2014 registered-resident study](https://www.syyfyx.com/CN/10.3969/j.issn.1006-3110.2017.04.017): 年龄标化卒中事件发病率 445.3/10万（2010年人口普查标准） / 445.3 stroke events per 100,000, age-standardized to the 2010 census. Historical; excludes residents without local registration. [市中医院单院业务量 / TCM hospital service report](https://www.zsszyy.com/article.php?articleAction=display&articleId=238334&tack=article) separately reports over 1,500 acute stroke admissions through its 2024 reporting date, not incidence.
+- **待核实 / Next verification:** 核实最新授牌与常住人口数据 / Verify current designation with the issuer and newer permanent-resident data.
+
+### 江门 / Jiangmen
+
+- **医院与中心 / Hospital and specialty center:** [市中心医院历史授牌 / Central Hospital designation history](https://www.jmszxyy.com.cn/byjs/bydt/202502/t1006647.html): hospital reports May 2020 national advanced center, four-star at award; [远程转运 / Tele-stroke transfer service](https://www.jmszxyy.com.cn/zkjs/zkjs/nk_11247/sjnksq_11264/).
+- **康复 / Rehabilitation:** [市中心医院康复医学科 / Central Hospital rehabilitation medicine](https://www.jmszxyy.com.cn/zkjs/zkjs/kfyxk_11475/kfyxk_11476/)
+- **职业路径与研究 / Training and research:** [2025年医师住培简章（存档） / Archived 2025 physician residency notice](https://www.jiangmen.gov.cn/gzhd/ws/content/post_3247706.html). [神经内科研究团队 / Neurology research team](https://www.jmszxyy.com.cn/zkjs/zkjs/nk_11247/sjnkyq_11256/) reports participation in TASTE-2, DEVT and RESCUE BT2; not outcome evidence.
+- **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
+- **待核实 / Next verification:** 核实市级死亡与发病监测及最新医院名录 / Seek city surveillance and current issuer roster.
+
+### 惠州 / Huizhou
+
+- **医院与中心 / Hospital and specialty center:** [市第三人民医院（广医附属）卒中中心 / Third People’s Hospital (Guangzhou Medical University affiliate)](https://www.hzdsrmyy.com/?a=7279) describes its advanced center, integrative rehab and clinician Li Xuesong; hospital statement, not an independent live roster.
+- **康复 / Rehabilitation:** [广州医科大学康复医学科介绍 / University profile of affiliated rehab department](https://ygc.gzhmu.edu.cn/info/1692/3425.htm)
+- **职业路径与研究 / Training and research:** [2025年市级岗位招聘（存档） / Archived municipal hiring notice](https://rsj.huizhou.gov.cn/ywzt/sydwrsgl/content/post_5620235.html); an employment route, not a license or current opening.
+- **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
+- **待核实 / Next verification:** 核实卒中论文、本地培训资格与全市监测 / Verify a stroke research publication, training prerequisites and city surveillance.
+
+### 肇庆 / Zhaoqing
+
+- **医院与中心 / Hospital and specialty center:** [市第一人民医院 / First People’s Hospital](https://www.zqts.com/info/1491/343071.htm) reports national advanced-center certification in 2021; not live accreditation.
+- **康复 / Rehabilitation:** [市一医院卒中康复 / First People’s Hospital stroke rehab](https://www.zqts.com/ksjs/lcyxzx/zyjkfyxzx/kfyxk.htm) · [中山三院肇庆医院康复科 / SYSU Third Hospital Zhaoqing rehab](https://www.zssyzqyy.cn/cat/638)
+- **职业路径与研究 / Training and research:** [医师住培 / Physician residency](https://www.zqts.com/kyjx/zyysgfhpx.htm) · [2025年卒中继续教育活动（存档） / Archived 2025 stroke CME event](https://www.zqts.com/info/21841/334441.htm). [胡昔权专业与研究方向 / Hu Xiquan research profile](https://www.zssyzqyy.cn/node/14700) covers post-stroke motor and cognitive rehabilitation and neuroplasticity.
+- **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
+- **待核实 / Next verification:** 查找正式发布的卒中质控统计及当前康复转诊方式 / Seek published quality indicators and current rehab referral pathways.
+
 ## 广西 / Guangxi
 
 ### 南宁 / Nanning
@@ -55,8 +87,40 @@ For each city, distinguish acute hospitals and stroke designation from actual re
 - **高校与职业 / University affiliations and careers:** [梧州红会医院2026年住培公告 / 2026 residency and teaching notice](https://www.wzhh120.com/yiyuanzhuanti/yiyuandongtai/xinwendongtai/2026-04-14/3597.html); [2025神经内科住培 / neurology residency requirements from 2025](https://www.wzhh120.com/keyanjiaoxue/zhuyuanyishiguifanhuapeixun/2025-04-25/2903.html) are historical, not open seats.
 - **项目数据 / Program, not population:** [2025年12月4日市发布会 / December 2025 city briefing](https://gxxwfb.gxnews.com.cn/staticpages/20251208/newgx69364468-21881300.shtml) reports 4,116 screened and 725 identified as high risk through the program. Not population prevalence, incidence or treatment efficacy. 下一步 / Next: named study team and citywide denominator-backed measure.
 
+### 玉林 / Yulin
+
+- **医院与中心 / Hospital and specialty center:** [市第一人民医院 / First People’s Hospital](https://www.ylsdyrmyy.cn/web/keshi/index.aspx?bid=3&id=17) reports national advanced/comprehensive center and municipal quality-control roles. [市二医院2025年自治区名单（医院公告） / Second People’s Hospital’s report of 2025 regional designation](https://www.ylsdermyy.cn/web/news/view.aspx?id=547).
+- **康复 / Rehabilitation:** [市一医院卒中康复 / First People’s limb, speech and swallowing rehab](https://www.ylsdyrmyy.cn/web/keshi/index.aspx?bid=3&id=17)
+- **职业路径与研究 / Training and research:** [广西医科大学第六附院及2026年住培通知（存档） / Sixth affiliated hospital and archived 2026 physician residency notice](https://www.ylsdyrmyy.cn/m/news/view.aspx?newsid=9995). [林燕妮 / Lin Yanni](https://csp.ncmi.cn/WebManage/StrokeProject/ExpertDetail?Eid=1344) is linked by the program profile to a city stroke-map research project.
+- **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
+- **待核实 / Next verification:** 核实登记覆盖、年份与卒中定义 / Seek surveillance with registry coverage, date and stroke definition.
+
+### 贵港 / Guigang
+
+- **医院与中心 / Hospital and specialty center:** [市人民医院卒中项目档案 / People’s Hospital program profile](https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=24904) records a comprehensive-center assessment passed in 2018; historical, not current accreditation.
+- **康复 / Rehabilitation:** 同一项目档案列有偏瘫康复中心 / The same program profile lists a hemiplegia rehabilitation center; intake not verified.
+- **职业路径与研究 / Training and research:** 同一档案列为广西医科大学第八临床医学院及第八附院，并列住培和继续教育 / Same profile lists the Guangxi Medical University Eighth Clinical College and affiliated hospital, physician residency and CME, not current vacancies. [黄格朗等原始研究 / Huang Gelang et al. primary rehab study](https://nkzz.gxmsi.cn/web/doc/5046) randomized 120 participants, with seven withdrawals; single-study enrollment, not city burden or a treatment recommendation.
+- **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
+- **待核实 / Next verification:** 核实卒中研究人员及当前专科门诊和城市统计 / Seek a named study team, current rehab access and city surveillance.
+
+### 百色 / Baise
+
+- **医院与中心 / Hospital and specialty center:** [右江民族医学院附属医院2020年公告 / Youjiang Medical University for Nationalities Affiliated Hospital 2020 notice](https://gxyyfy.cn/Item/8159.aspx) reports recognition as an advanced stroke center **construction unit**, not verified final accreditation.
+- **康复 / Rehabilitation:** [住院卒中康复科 / Inpatient stroke rehab department](https://www.gxyyfy.cn/Item/18325.aspx)
+- **职业路径与研究 / Training and research:** [康复医学住培基地 / Rehabilitation medicine residency base](https://www.gxyyfy.cn/Item/18325.aspx) · [黄建敏及本地学术团队 / Huang Jianmin and clinical forum presenters](https://www.gxyyfy.cn/Item/13156.aspx), not a clinical outcomes study.
+- **数据范围 / Statistical scope:** [2015–2021百色死因监测研究 / Baise cause-of-death study](https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2023.0427) includes a combined cardiovascular and cerebrovascular group; no stroke-only estimate used here.
+- **待核实 / Next verification:** 核实最新卒中中心授牌和独立卒中统计 / Seek issuer's current status and stroke-only surveillance.
+
+### 北海 / Beihai
+
+- **医院与中心 / Hospital and specialty center:** [北海市人民医院国家项目档案 / People’s Hospital national program profile](https://csp.ncmi.cn/UsersInfo/UserUnit/UserUnitDetailWeb?uid=01287) records a screening/prevention base, not a comprehensive-center designation. [国家卒中急救地图 / National emergency stroke map](https://ditu.chinasdc.cn/) includes Beihai as a city selector; verify facility-level status separately.
+- **康复 / Rehabilitation:** [银滩康复病区开设报道 / Yintan rehabilitation ward opening report](https://gx.cri.cn/n/20260107/47c3b70f-959e-7392-8d2c-88681f753094.html) identifies swallowing services; verify ongoing intake directly.
+- **职业路径与研究 / Training and research:** 同一医院档案列广西医科大学第九临床医学院及医师培训 / Hospital profile lists Guangxi Medical University’s Ninth Clinical College and physician training; not current admissions. [劳小平等 / Lao Xiaoping et al.](https://gxyxzz.gxmsi.cn/web/doc/13112) analyzed 368 treated acute ischemic stroke patients in a two-hospital study, not a citywide cohort.
+- **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
+- **待核实 / Next verification:** 核实最新定点医院名单、康复转诊和本地研究 / Seek current designated hospital roster, rehab referral and named local studies.
+
 ## 下一批与核查方式 / Next batches and audit protocol
-- 优先补广东其余地市（从中山、江门、惠州、肇庆开始），和广西其余地市（从玉林、贵港、百色、北海开始）；覆盖继续延伸到其他省份与直辖市。 / Continue remaining Guangdong and Guangxi cities first, then other provinces and municipalities. Track autonomous prefectures and other non-city units in a parallel pass; label county examples under their proper parent or as directly administered.
+- 优先补广东其余地市（下一批：潮州、汕头、揭阳、汕尾），和广西其余地市（下一批：钦州、防城港、河池、来宾）；覆盖继续延伸到其他省份与直辖市。 / Continue remaining Guangdong and Guangxi cities first, then other provinces and municipalities. Track autonomous prefectures and other non-city units in a parallel pass; label county examples under their proper parent or as directly administered.
 - Use a dated Ministry of Civil Affairs roster for the audit denominator and record boundary changes. [Official administrative-code rules](https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/202512/t20251204_528920.html) describe the annual release. One row per stable geography, with checked date and missing fields; do not count a district, hospital or publication as a city.
 - Verify each clinical claim using the appropriate issuer, hospital or department; check original papers or university pages before assigning a research specialty. Keep clinical qualification, continuous education, degree programs and historical recruitment separate.
 - Record statistical metric and subtype, age, year, case definition, geographic and population denominator, and crude versus standardized method. Keep published case counts, district data, hospital and program numbers out of citywide rate charts.
