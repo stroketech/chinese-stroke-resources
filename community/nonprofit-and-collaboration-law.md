@@ -18,6 +18,12 @@
 4. **参与研究或评估 / Research and evaluation.** 由有资格的合作机构确定伦理审查、招募和数据治理。先做模拟；个保法、出境及行业要求分别核查，不能因公益身份而绕过。 / Use an authorized partner to confirm ethics review, recruitment and data governance. Prototype with fictional data first. Nonprofit status does not remove health-data or cross-border obligations. [NHC research ethics](https://www.nhc.gov.cn/bgt/c100257/202305/c4ffbee411f84edb83b8e19681d9882c/files/1733795771237_39944.pdf#page=27) · [PIPL](https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm) · [CAC cross-border provisions](https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm).
 5. **捐赠技术或器械 / Donating or piloting technology.** 免费不改变器械用途，核查分类、设备测试、机构责任和维修、警报、停止使用与事件上报。 / “Free” does not change intended medical use. Obtain classification, verification, named institutional responsibility, support, safe shutdown and adverse-event routes. [监管与无障碍建设者指南 / Builder guide](../builders/README.md).
 
+## 有登记公示的境外合作例子 / Examples with published registration records
+
+- **世界健康基金会（美国）上海代表处 / Project HOPE Shanghai representative office**: [MPS published registration detail](https://ngo.mps.gov.cn/ngo/portal/viewNgo2.do?p_ageid=7&p_topmenu=3) lists a defined regional health remit under its registered name. [The organization’s 2011 report](https://www.projecthope.org/wp-content/uploads/2024/04/Project-HOPE-2011-AR72.pdf#page=5) documents historic China training covering cerebrovascular as well as other chronic diseases; not a live stroke referral, funded opportunity, or current program authorization. / 公示载明注册名称与活动地域；早年报告记载脑血管病相关培训，并不等于目前提供卒中服务。
+- **国际助残联盟（法国）北京代表处 / Handicap International Beijing representative office**: [Beijing public security registration notice](https://gaj.beijing.gov.cn/zhuanti/ngo/xxgk/202003/t20200320_1723084.html) lists rehabilitation and inclusion among its functions. [Liaoning MPS activity notice](https://ngo.mps.gov.cn/ngo/portal/view.do?p_articleId=482169&p_leftmenu=1&p_topmenu=3) documents past oversight of a Dalian project. No current stroke-specific program confirmed. / 康复与社区融合为公示业务范围，并不表示有现时卒中专项。
+- For either example, verify the latest status, scope and specific activity before any proposed collaboration. Do not treat the registry evidence as a public intake route. / 合作前重新核实当前登记、活动地域及具体项目。
+
 ## 项目准备单 / Collaboration worksheet
 
 - [ ] 写明活动、地区、日期、负责人、国内外合作角色和唯一可核实的正式渠道。 / Define activity, geography, dates, roles and public verification route.
