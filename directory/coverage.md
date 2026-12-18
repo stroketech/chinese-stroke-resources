@@ -32,7 +32,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 云南 / Yunnan | 0 | 待查 / Not yet verified in this batch |
 | 西藏 / Tibet | 0 | 待查 / Not yet verified in this batch |
 | 陕西 / Shaanxi | 0 | 待查 / Not yet verified in this batch |
-| 甘肃 / Gansu | 0 | 待查 / Not yet verified in this batch |
+| 甘肃 / Gansu | 0 | [兰州、天水、嘉峪关 / Lanzhou, Tianshui and Jiayuguan](gansu-city-evidence-lanzhou-tianshui-jiayuguan.md): 3/14 first-pass jurisdiction audits; documentation only |
 | 青海 / Qinghai | 0 | 待查 / Not yet verified in this batch |
 | 宁夏 / Ningxia | 0 | 待查 / Not yet verified in this batch |
 | 新疆 / Xinjiang | 0 | Audit separately from the Production and Construction Corps source |
