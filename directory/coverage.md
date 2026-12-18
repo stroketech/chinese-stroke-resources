@@ -20,7 +20,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 福建 / Fujian | 1 | Dated quality assessment only; provincial roster needed |
 | 江西 / Jiangxi | 0 | 待查 / Not yet verified in this batch |
 | 山东 / Shandong | 4 | Dated evidence added; reconcile current roster |
-| 河南 / Henan | 0 | Nanyang launch; extract named list |
+| 河南 / Henan | 25 | [Nanyang roster: 21 participants + coordinator; Jiyuan and Sanmenxia references](hospitals/README.md#河南2026-12-18补充--henan-2026-12-18-addendum). No province-wide roster or live-capacity claim. |
 | 湖北 / Hubei | 0 | Wuhan historical program; find current list |
 | 湖南 / Hunan | 0 | Existing guide; current roster needed |
 | 广东 / Guangdong | 1 | Dated evidence added; reconcile current roster |

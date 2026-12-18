@@ -119,6 +119,29 @@ For each city, distinguish acute hospitals and stroke designation from actual re
 - **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
 - **待核实 / Next verification:** 核实最新定点医院名单、康复转诊和本地研究 / Seek current designated hospital roster, rehab referral and named local studies.
 
+## 河南 / Henan
+
+**核查 / Checked: 2026-12-18.** 济源单列为省直管县级市及示范区线索，不计入地级市覆盖率。 / Jiyuan is a directly administered county-level city and demonstration-area evidence row, not a prefecture-level city tally.
+
+### 南阳 / Nanyang
+
+- **医院与急救 / Facility and emergency evidence:** [2025年市级公告 / 2025 municipal release](https://zyy.nanyang.gov.cn/2025/12-16/1361075.html) names 21 participants and one separately listed coordinator; [extracted roster](hospitals/README.md#河南2026-12-18补充--henan-2026-12-18-addendum). The [health commission’s 2024 update](https://www.nanyang.gov.cn/2024/05-21/408081.html) gives 16 stroke centers under a different scope. Neither metric is current capacity.
+- **康复 / Rehabilitation:** [南阳医专一附院康复医学科 / Nanyang Medical College First Affiliated Hospital rehabilitation department](https://www.nyyfy.cn/nkks/1034.html) documents neurological rehab and staff training related to speech, cognition or swallowing; outpatient scheduling and post-discharge intake not verified.
+- **职业路径与研究 / Training and study:** [南阳医专质量年报 / Nanyang Medical College quality report](https://yjs.nymc.edu.cn/__local/5/F6/62/543F3A732D969C1930332CBDC30_998B9DC9_9DFCAD.pdf?e=.pdf#page=41) documents the Nanshi Hospital rehabilitation education partnership, not current enrollment or clinical credentials. [刘义锋等 / Liu Yifeng et al.](https://cjournal.hep.com.cn/1673-5110/CN/1159975148095988060) analyzed 143 selected ischemic stroke patients treated at Nanyang Central Hospital from January 2021 through January 2023; original single-center study, not a city metric or treatment recommendation.
+- **城市数据 / City data:** 未核实全市卒中发病、患病或死亡率；[2025年统计公报](https://tj.nanyang.gov.cn/2026/04-20/1398809.html)所列全因死亡不能作为卒中分子。 / No citywide stroke-specific incidence, prevalence or mortality rate verified; the statistical bulletin's all-cause deaths are not a stroke numerator.
+- **下次核查 / Next:** Latest issuer roster and individual county rehabilitation entry points; seek city surveillance with case definition, years and denominator.
+
+### 三门峡 / Sanmenxia
+
+- **医院与中心 / Hospital and center:** [市中心医院历史简介 / Central Hospital historical profile](https://www.smxszxyy.cn/1230/616096512/1009990.html) reports advanced-center and physician residency-base status; independent current issuer list not verified.
+- **康复与研究 / Rehab and research:** Hospital lists a [rehabilitation medicine outpatient department](https://www.smxszxyy.cn/820/616558752/1178557.html) and a [stroke unit and Zhengzhou University–affiliated swallowing research site](https://www.smxszxyy.cn/pageView/ksjs.html?lmid=1103&rlmid=1079). Clinical intake, a named current study team, and application dates not verified.
+- **城市数据 / City data:** 未核实卒中专属人口数据。 / No stroke-specific population measure verified. Next: seek the latest issuer roster and local CDC cause-specific surveillance.
+
+### 济源 / Jiyuan (county-level exception)
+
+- **医院与康复 / Hospital and rehabilitation:** [示范区卫健委2026-07-22资料 / Demonstration-area health authority, 2026-07-22](https://wjw.jiyuan.gov.cn/14205/jczwgk/14340/19049/t755887.html) reports a provincial advanced stroke center at Jiyuan People’s Hospital, separately from the TCM hospital's stroke specialty and regional TCM rehabilitation center. These are not interchangeable designations; no live access verified.
+- **职业路径、研究、数据 / Training, research and data:** 本轮未核实本地卒中培训招生、具名原始研究或全域卒中统计。 / No current local training intake, named primary study or population stroke estimate verified in this pass. Next: local rehab referral notice, practitioner training postings and CDC surveillance.
+
 ## 下一批与核查方式 / Next batches and audit protocol
 - 优先补广东其余地市（下一批：潮州、汕头、揭阳、汕尾），和广西其余地市（下一批：钦州、防城港、河池、来宾）；覆盖继续延伸到其他省份与直辖市。 / Continue remaining Guangdong and Guangxi cities first, then other provinces and municipalities. Track autonomous prefectures and other non-city units in a parallel pass; label county examples under their proper parent or as directly administered.
 - Use a dated Ministry of Civil Affairs roster for the audit denominator and record boundary changes. [Official administrative-code rules](https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/202512/t20251204_528920.html) describe the annual release. One row per stable geography, with checked date and missing fields; do not count a district, hospital or publication as a city.

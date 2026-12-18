@@ -12,3 +12,8 @@ This is the user's collection brief expressed as a queue, not delivered counts. 
 | 自有资源 / First-party imports | Existing links to HealStroke, HandTherapy, stroke.food, StrokeFighter and StrokeHistory retained. | Verify public landing/docs and rights for StrokeSuit, StrokeSiren, AphaSay, HomeStroke, Stroke.shopping and StrokeBill before indexing additional content. Never republish private outreach or internal work. |
 
 Long-term collection targets: authoritative hospital roster reconciliation; 500 papers, 200 researchers, 150 companies, 100 organizations, 100 software repos, 100 research institutions, 50 designs, 50 datasets, 50 participation routes, 30 guidelines. Seek credible coverage, not quotas. Unknown is not zero. Status categories: confirmed source, dated source, incomplete permissions, inaccessible, duplicate, or out of scope.
+
+### 2026-12-18 · 河南具名机构 / Henan named institutions
+- Hospital/EMS data: 19 → 44 named records in the dated hospital roster. Nanyang contributes 21 participants plus one separately named map coordinator; Sanmenxia and Jiyuan contribute three other distinct providers. Do not add these hospital rows to the separate community directory total.
+- Source catalog: 419 → 429 unique links. Cross-linked 2 prefecture-city evidence sections and 1 county-level exception; these sections and their cited studies are not additional hospital records.
+- Housekeeping: preserve publication vintage and unknown live capacity. Still needed: certification-issuer rosters, current county/community referrals, citywide stroke-specific numerator/denominator, and remaining Henan cities. Confirm Dengzhou's distinction between map scope and administrative reporting before any aggregation.
