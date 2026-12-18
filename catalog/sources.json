@@ -12052,5 +12052,113 @@
     "scope_note": "区分住院、普通门诊和门诊慢特病；不承诺所有康复服务可直接结算。 / Distinguishes inpatient, routine outpatient and chronic/special outpatient care; not a promise of rehab settlement.",
     "checked": "2026-12-17",
     "reuse": "link-only"
+  },
+  {
+    "id": "chns-stroke-geography-1997-2015",
+    "category": "research",
+    "title_zh": "中国健康与营养调查：地区卒中发病",
+    "title_en": "CHNS cohort: geographic variation in stroke incidence",
+    "jurisdiction": "12个省级样本 / 12 provincial-level samples",
+    "evidence_type": "原始研究 / original research",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7568967/",
+    "scope_note": "历史社区队列；非当代省级估算 / Historical community cohort; not contemporary provincial estimates",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "ness-incidence-case-fatality-2013",
+    "category": "research",
+    "title_zh": "2013年全国卒中调查：首发、事件和早期病死",
+    "title_en": "2013 NESS-China: first-ever stroke, event rates and early case fatality",
+    "jurisdiction": "全国 / Mainland China",
+    "evidence_type": "原始研究 / original research",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688383/",
+    "scope_note": "2013调查的后续分析；不代表发表当年 / Later analysis of the 2013 survey, not publication-year rates",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "cshpsip-prevalence-2013-2019",
+    "category": "research",
+    "title_zh": "卒中高危筛查项目：2013–2019地区患病率",
+    "title_en": "Stroke screening program: regional prevalence, 2013–2019",
+    "jurisdiction": "全国 / Mainland China",
+    "evidence_type": "原始研究 / original research",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36507089/",
+    "scope_note": "≥40岁筛查加权现患；并非发病率 / Weighted prevalence at age ≥40, not incidence",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "ningbo-stroke-trends-2012-2021",
+    "category": "research",
+    "title_zh": "宁波市卒中发病和死亡趋势",
+    "title_en": "Ningbo stroke incidence and mortality surveillance",
+    "jurisdiction": "浙江宁波 / Ningbo, Zhejiang",
+    "evidence_type": "原始研究 / original research",
+    "url": "https://www.zjyfyxzz.com/CN/10.19485/j.cnki.issn2096-5087.2023.03.009",
+    "scope_note": "2012–2021本地登记；粗发病率升高但标化趋势不显著 / Local registry; crude incidence increased but standardized trend was not significant",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "baoshan-stroke-trends-2017-2023",
+    "category": "research",
+    "title_zh": "上海宝山区卒中发病和空间聚集",
+    "title_en": "Shanghai Baoshan stroke surveillance and spatial clustering",
+    "jurisdiction": "上海宝山区 / Baoshan, Shanghai",
+    "evidence_type": "原始研究 / original research",
+    "url": "https://www.zjyfyxzz.com/CN/Y2026/V38/I9/954",
+    "scope_note": "2017–2023区级急性事件监测；不是上海全市 / District-level acute-event surveillance, not all Shanghai",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "plateau-stroke-screening-2019-2021",
+    "category": "research",
+    "title_zh": "青藏高原卒中患病及相关因素",
+    "title_en": "Qinghai–Tibet Plateau stroke prevalence and associated factors",
+    "jurisdiction": "青藏高原调查点 / Selected Qinghai–Tibet Plateau sites",
+    "evidence_type": "原始研究 / original research",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36414281/",
+    "scope_note": "≥40岁横断面筛查；不是省级发病率或海拔因果证据 / Cross-sectional screening at age ≥40; no provincial incidence or altitude causality",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "tianjin-township-1992-2016",
+    "category": "research",
+    "title_zh": "天津脑研究：乡镇首次卒中监测",
+    "title_en": "Tianjin Brain Study: township first-ever stroke surveillance",
+    "jurisdiction": "天津农村单一乡镇 / One rural Tianjin township",
+    "evidence_type": "原始研究 / original research",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7237581/",
+    "scope_note": "1992–2016队列；不是天津全市 / 1992–2016 cohort, not Tianjin municipality-wide",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "lhasa-staff-registry-2006-2008",
+    "category": "research",
+    "title_zh": "拉萨城镇职工医保卒中登记",
+    "title_en": "Lhasa City Staff Medical Insurance stroke registry",
+    "jurisdiction": "西藏拉萨 / Lhasa, Tibet",
+    "evidence_type": "原始研究 / original research",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20966420/",
+    "scope_note": "2006–2008参保职工及定点医院，不代表全部居民 / 2006–2008 insured-worker registry and designated hospitals, not all residents",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
+  },
+  {
+    "id": "china-cdc-mortality-download-index",
+    "category": "research",
+    "title_zh": "中国疾控中心：2004–2021年死因监测数据集",
+    "title_en": "China CDC: 2004–2021 mortality surveillance downloads",
+    "jurisdiction": "全国 / Mainland China",
+    "evidence_type": "政府数据索引 / official dataset index",
+    "url": "https://ncncd.chinacdc.cn/xzzq/202606/t20260605_1836532.htm",
+    "scope_note": "官方下载索引；未在此提取或核验省级卒中死亡数 / Official index; no provincial stroke mortality figures extracted or verified here",
+    "checked": "2026-12-17",
+    "reuse": "link-only"
   }
 ]
