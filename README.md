@@ -24,6 +24,10 @@ We are building plain-language resources in **Simplified Chinese and English**, 
 
 ## 从这里开始 / Start here
 
+[卒中福利与照护支持 / Stroke benefits and caregiver support](guides/benefits/caregiver-survivor-routes.md) · [中文网页](https://china.stroke.tools/benefits/) · [English web guide](https://china.stroke.tools/en/benefits/).
+
+[出院后下一步 / After discharge: find your next step](https://china.stroke.tools/next-steps/) · [English](https://china.stroke.tools/en/next-steps/). If the site has not been updated, see the [family benefits guide](guides/benefits.md).
+
 1. **[急救响应 / Emergency response](emergency/README.md)**
 2. [卒中科普 / Awareness](awareness/README.md) · [预防与复发 / Prevention](prevention/README.md)
 3. [康复分科 / Recovery by specialty](recovery/README.md) · [出院后第一周 / First week home](guides/first-week-home.md)

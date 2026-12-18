@@ -3,7 +3,7 @@
   const normalize = text => text.normalize('NFKC').toLowerCase().trim();
   const groups = [
     ['中风','中風','卒中','脑卒中','腦卒中','stroke','zhongfeng','zhong feng','naocuzhong','nao cu zhong'],
-    ['失语','失語','aphasia','shiyu','shi yu'],
+    ['失语症','失語症','失语','失語','aphasia','shiyu','shi yu'],
     ['吞咽困难','吞嚥困難','吞咽障碍','吞嚥障礙','dysphagia','tunyan'],
     ['康复','康復','rehab','rehabilitation','kangfu','kang fu'],
     ['医院','醫院','hospital','yiyuan','yi yuan'],
@@ -47,6 +47,7 @@
     return tokenize(value).every(word=>(lookup.get(word)||[word]).some(term=>content.includes(term)));
   }
   if(typeof module==='object' && module.exports){module.exports={tokenize,matches};return;}
+  window.ChinaStrokeSearch = Object.freeze({tokenize,matches});
   const filters = document.querySelector('.filters');
   const query = document.querySelector('#query');
   const category = document.querySelector('#category');
@@ -61,11 +62,15 @@
       el.hidden = !(matches(text,query.value) && (!category.value || el.dataset.category === category.value));
       if (!el.hidden) visible++;
     }
-    count.textContent = visible + ' ' + count.dataset.of;
+    const label = visible + ' ' + count.dataset.of;
+    if (count.textContent !== label) count.textContent = label;
     empty.hidden = visible !== 0;
   }
   filters.hidden = false;
-  query.addEventListener('input', apply);
+  let composing = false;
+  query.addEventListener('compositionstart', () => { composing = true; });
+  query.addEventListener('compositionend', () => { composing = false; apply(); });
+  query.addEventListener('input', event => { if (!composing && !event.isComposing) apply(); });
   category.addEventListener('change', apply);
   reset.addEventListener('click', () => {query.value='';category.value='';apply();query.focus();});
   // No query transmission, persistence, URL parameters, model calls or analytics.

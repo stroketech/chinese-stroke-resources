@@ -16,6 +16,10 @@ Candidate milestones were reconciled with original public sources. This page use
 | 2025 | 世界卒中日中国活动 / World Stroke Day China campaign | 世界卒中组织参与方报道；不由活动规模推断健康结局。 / Partner report; not evidence of clinical impact. | [出处 / Evidence](https://www.world-stroke.org/news-and-blog/news/china-joins-global-efforts-to-accelerate-stroke-prevention-and-care-world-stroke-day-2025) · StrokeHistory candidate |
 | 2026 | 双中风120宣传 / Expanded Stroke 120 awareness | 中国卒中学会发布增加眼与腿的提示，供公众科普；出现疑似信号立即拨 120。 / Society announcement adds eye and leg cues; call 120 immediately for suspected stroke in mainland China. | [出处 / Evidence](https://chinastroke.kejie.org.cn/a1416.html?menu_id=153) · New independent source |
 
+## 临床研究 / Clinical research
+
+[中国卒中临床试验时间线 / China stroke clinical trial timeline](trials.md) adds ten primary trial reports from 2020–2026. It separates the study populations, treatment settings, and primary endpoints so headlines do not become clinical advice. / 按发表年份列出 10 项原始试验，分别记录研究对象、场景和主要结局，不作为个人诊疗方案。
+
 ## 可用于科普的新证据 / Evidence for public education
 
 In a retrospective, pre/post analysis in one Shanghai district, the reported median time to hospital went from **18.72 hours to 6.00 hours**; arrival within three hours was **5.8% vs 33.4%**, and ambulance use **3.2% vs 30.6%**. The study design does not establish the same change nationwide or isolate the campaign from all other influences.  
@@ -26,3 +30,7 @@ For long-term burden, use [China population snapshot](../../china-population/REA
 ## 待复核 / Still to reconcile
 
 From the broader StrokeHistory index: the Tiantan stroke-unit milestone (confirm the exact opening date and institution wording), historical disability laws (distinguish adoption, effective date and later amendments), and the Duke–Peking University training milestone (confirm the start date versus funded period). These are not counted as imported milestones yet.
+
+## 言语治疗与失语 / Speech therapy and aphasia
+
+[中文卒中后失语专题：历史、可用资源与产品设计 / Chinese-language aphasia: history, resources and product design](../../../recovery/speech-language/chinese-aphasia.md)

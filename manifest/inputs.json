@@ -1,0 +1,310 @@
+{
+  "guides": [
+    {
+      "id": "guide-guides-awareness",
+      "path": "guides/awareness.md",
+      "category": "awareness",
+      "title_zh": "卒中识别与科普",
+      "title_en": "Stroke recognition and awareness"
+    },
+    {
+      "id": "guide-guides-benefits",
+      "path": "guides/benefits.md",
+      "category": "benefits",
+      "title_zh": "费用与保障",
+      "title_en": "Costs and coverage"
+    },
+    {
+      "id": "guide-guides-care-directory",
+      "path": "guides/care-directory.md",
+      "category": "hospital",
+      "title_zh": "寻找卒中服务",
+      "title_en": "Finding stroke services"
+    },
+    {
+      "id": "guide-guides-education-ai",
+      "path": "guides/education-ai.md",
+      "category": "tech",
+      "title_zh": "卒中教育与人工智能",
+      "title_en": "Stroke education and AI"
+    },
+    {
+      "id": "guide-guides-emergency",
+      "path": "guides/emergency.md",
+      "category": "awareness",
+      "title_zh": "疑似卒中与急救",
+      "title_en": "Suspected stroke and emergency response"
+    },
+    {
+      "id": "guide-guides-hardware",
+      "path": "guides/hardware.md",
+      "category": "tech",
+      "title_zh": "硬件与辅具入门",
+      "title_en": "Hardware and assistive devices"
+    },
+    {
+      "id": "guide-guides-languages",
+      "path": "guides/languages.md",
+      "category": "awareness",
+      "title_zh": "语言与无障碍",
+      "title_en": "Language and accessibility"
+    },
+    {
+      "id": "guide-guides-prevention",
+      "path": "guides/prevention.md",
+      "category": "prevention",
+      "title_zh": "卒中预防",
+      "title_en": "Stroke prevention"
+    },
+    {
+      "id": "guide-guides-professionals",
+      "path": "guides/professionals.md",
+      "category": "training",
+      "title_zh": "卒中专业人员",
+      "title_en": "Stroke professionals"
+    },
+    {
+      "id": "guide-guides-rehab",
+      "path": "guides/rehab.md",
+      "category": "rehab",
+      "title_zh": "康复路径",
+      "title_en": "Rehabilitation pathways"
+    },
+    {
+      "id": "guide-guides-research",
+      "path": "guides/research.md",
+      "category": "research",
+      "title_zh": "研究证据",
+      "title_en": "Research evidence"
+    },
+    {
+      "id": "guide-guides-stroke-basics",
+      "path": "guides/stroke-basics.md",
+      "category": "awareness",
+      "title_zh": "卒中基础",
+      "title_en": "Stroke basics"
+    },
+    {
+      "id": "guide-guides-technology",
+      "path": "guides/technology.md",
+      "category": "tech",
+      "title_zh": "康复科技",
+      "title_en": "Rehabilitation technology"
+    },
+    {
+      "id": "guide-recovery-cognition-memory",
+      "path": "recovery/cognition-memory/README.md",
+      "category": "rehab",
+      "title_zh": "认知与记忆",
+      "title_en": "Cognition and memory"
+    },
+    {
+      "id": "guide-recovery-complications",
+      "path": "recovery/complications/README.md",
+      "category": "rehab",
+      "title_zh": "并发症",
+      "title_en": "Complications"
+    },
+    {
+      "id": "guide-recovery-hand-upper-limb",
+      "path": "recovery/hand-upper-limb/README.md",
+      "category": "rehab",
+      "title_zh": "手与上肢",
+      "title_en": "Hand and upper limb"
+    },
+    {
+      "id": "guide-recovery-home-participation",
+      "path": "recovery/home-participation/README.md",
+      "category": "rehab",
+      "title_zh": "家庭生活与参与",
+      "title_en": "Home life and participation"
+    },
+    {
+      "id": "guide-recovery-occupational-therapy",
+      "path": "recovery/occupational-therapy/README.md",
+      "category": "rehab",
+      "title_zh": "作业治疗",
+      "title_en": "Occupational therapy"
+    },
+    {
+      "id": "guide-recovery-physical-therapy",
+      "path": "recovery/physical-therapy/README.md",
+      "category": "rehab",
+      "title_zh": "物理治疗",
+      "title_en": "Physical therapy"
+    },
+    {
+      "id": "guide-recovery-speech-language",
+      "path": "recovery/speech-language/README.md",
+      "category": "rehab",
+      "title_zh": "言语与语言",
+      "title_en": "Speech and language"
+    },
+    {
+      "id": "guide-recovery-swallowing",
+      "path": "recovery/swallowing/README.md",
+      "category": "rehab",
+      "title_zh": "吞咽",
+      "title_en": "Swallowing"
+    },
+    {
+      "id": "guide-recovery-vision-perception",
+      "path": "recovery/vision-perception/README.md",
+      "category": "rehab",
+      "title_zh": "视力与感知",
+      "title_en": "Vision and perception"
+    },
+    {
+      "id": "guide-awareness-campaigns",
+      "path": "awareness/campaigns/README.md",
+      "category": "awareness",
+      "title_zh": "科普活动",
+      "title_en": "Awareness campaigns"
+    },
+    {
+      "id": "guide-careers-institutions",
+      "path": "careers/institutions/README.md",
+      "category": "training",
+      "title_zh": "培训机构与地方查询",
+      "title_en": "Training institutions and local lookup"
+    },
+    {
+      "id": "guide-careers-roles",
+      "path": "careers/roles/README.md",
+      "category": "training",
+      "title_zh": "职业角色",
+      "title_en": "Career roles"
+    },
+    {
+      "id": "guide-careers-training",
+      "path": "careers/training/README.md",
+      "category": "training",
+      "title_zh": "资格与培训",
+      "title_en": "Credentials and training"
+    },
+    {
+      "id": "guide-community",
+      "path": "community/README.md",
+      "category": "benefits",
+      "title_zh": "公益组织与参与",
+      "title_en": "Community organizations and participation"
+    },
+    {
+      "id": "guide-directory-hospitals",
+      "path": "directory/hospitals/README.md",
+      "category": "hospital",
+      "title_zh": "具名卒中机构",
+      "title_en": "Named stroke institutions"
+    },
+    {
+      "id": "guide-hardware-elder-care",
+      "path": "hardware/elder-care/README.md",
+      "category": "tech",
+      "title_zh": "照护与辅具租赁",
+      "title_en": "Elder care and assistive rentals"
+    },
+    {
+      "id": "guide-hardware-alerts",
+      "path": "hardware/alerts/README.md",
+      "category": "tech",
+      "title_zh": "紧急提醒相关硬件",
+      "title_en": "Emergency alert hardware"
+    },
+    {
+      "id": "guide-hardware-bci",
+      "path": "hardware/bci/README.md",
+      "category": "tech",
+      "title_zh": "脑机接口",
+      "title_en": "Brain-computer interfaces"
+    },
+    {
+      "id": "guide-hardware-blood-pressure",
+      "path": "hardware/blood-pressure/README.md",
+      "category": "prevention",
+      "title_zh": "血压设备",
+      "title_en": "Blood-pressure devices"
+    },
+    {
+      "id": "guide-hardware-daily-living",
+      "path": "hardware/daily-living/README.md",
+      "category": "tech",
+      "title_zh": "日常生活辅具",
+      "title_en": "Daily-living aids"
+    },
+    {
+      "id": "guide-hardware-exoskeletons",
+      "path": "hardware/exoskeletons/README.md",
+      "category": "tech",
+      "title_zh": "外骨骼",
+      "title_en": "Exoskeletons"
+    },
+    {
+      "id": "guide-hardware-china-innovators",
+      "path": "hardware/china-innovators/README.md",
+      "category": "tech",
+      "title_zh": "中国康复科技团队",
+      "title_en": "China rehabilitation technology teams"
+    },
+    {
+      "id": "guide-research-china-ecosystem",
+      "path": "research/china-ecosystem/README.md",
+      "category": "research",
+      "title_zh": "中国卒中研究生态",
+      "title_en": "China stroke research ecosystem"
+    },
+    {
+      "id": "guide-research-china-population",
+      "path": "research/china-population/README.md",
+      "category": "research",
+      "title_zh": "人群与卒中统计",
+      "title_en": "Population and stroke statistics"
+    },
+    {
+      "id": "guide-research-datasets",
+      "path": "research/datasets/README.md",
+      "category": "research",
+      "title_zh": "数据集与访问条件",
+      "title_en": "Datasets and access conditions"
+    },
+    {
+      "id": "guide-research-history-china",
+      "path": "research/history/china/README.md",
+      "category": "research",
+      "title_zh": "中国卒中史",
+      "title_en": "Stroke history in China"
+    },
+    {
+      "id": "guide-research-open-tools",
+      "path": "research/open-tools/README.md",
+      "category": "tech",
+      "title_zh": "开放工具",
+      "title_en": "Open tools"
+    },
+    {
+      "id": "guide-awareness-campaigns-local-mainland",
+      "path": "awareness/campaigns/local-mainland.md",
+      "category": "awareness",
+      "title_zh": "中国大陆地方卒中科普活动",
+      "title_en": "Local mainland stroke awareness campaigns"
+    },
+    {
+      "id": "guide-community-participate",
+      "path": "community/participate.md",
+      "category": "benefits",
+      "title_zh": "公益活动参与渠道",
+      "title_en": "Community participation routes"
+    }
+  ],
+  "training_sources": [
+    "training-boai-residency",
+    "training-westchina-ptot",
+    "training-hku-sz",
+    "training-carm-ningbo-speech",
+    "training-carm-shanghai-speech",
+    "training-carm-nursing-swallow"
+  ],
+  "redirects": {},
+  "excluded_guides": {
+    "guides/first-week-home.md": "Draft clinical template; excluded until local clinical and language review."
+  }
+}

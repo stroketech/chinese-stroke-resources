@@ -354,6 +354,53 @@
         "cd-cq-care-recognition",
         "sichuan-ltc-transition"
       ]
+    },
+    {
+      "id": "gx-cross-province",
+      "type": "cross-region-settlement",
+      "region": "广西 / Guangxi",
+      "title_zh": "跨省康复费用：备案和项目核对",
+      "title_en": "Cross-province rehab charges: filing and checking services",
+      "when": "公开办事说明，以参保地当前规则为准 / published process; confirm current home-insurer rules",
+      "criteria": "核对参保地、就医地、就医类别及定点联网状态。 / Check home insurance region, destination, visit category and connected provider.",
+      "documents": "先问所需备案或转诊材料、康复项目代码和费用清单。 / Ask about filing/referral documents and get an itemized estimate with codes.",
+      "channel": "国家医保服务平台或医保经办窗口；再与接收机构医保办核对。 / National Healthcare Security Service Platform or insurance service counter; then the receiving facility insurance desk.",
+      "limit": "备案不等于每项获批；普通门诊和门诊慢特病不能混用。 / Filing is not item approval; routine and special outpatient benefits differ.",
+      "sources": [
+        "guangxi-cross-province-hospital-faq",
+        "nhsa-cross-province-policy-explainer"
+      ]
+    },
+    {
+      "id": "gx-assistive-device-fitting",
+      "type": "assistive-device",
+      "region": "广西 / Guangxi",
+      "title_zh": "基本辅具：向县级残联问适配",
+      "title_en": "Basic assistive devices: ask county federation about fitting",
+      "when": "历史政策档案；核对本年度方案和受理情况 / policy archive; verify this year’s plan and intake",
+      "criteria": "成人核对户籍、残疾人证及适配评估，不能仅凭卒中诊断判断。 / For adults, verify household registration, disability certificate and fitting assessment; stroke diagnosis alone is not eligibility.",
+      "documents": "问县级残联要当前清单、申请表及代办要求。 / Request the official checklist, form and proxy requirements.",
+      "channel": "向主管县级残联确认是否开放及可选定点机构。 / Confirm intake and designated providers with the responsible county federation.",
+      "limit": "实物适配不等于现金、免费库存或先购后补；不要先下单。 / In-kind fitting is not cash, guaranteed stock or reimbursement after purchase. Check before buying.",
+      "sources": [
+        "guangxi-assistive-device-in-kind-rule"
+      ]
+    },
+    {
+      "id": "sz-eldercare-voucher-2026",
+      "type": "eldercare-voucher",
+      "region": "深圳 / Shenzhen",
+      "title_zh": "2026年养老服务电子消费券（限期）",
+      "title_en": "2026 eldercare service voucher (time-limited)",
+      "when": "原通告：2026年1月至12月；2027年续期未核实 / Original notice: Jan–Dec 2026; 2027 renewal unverified",
+      "criteria": "年满60岁、在深居住并经评估为中度及以上失能；请核对排除条件。 / Residents aged 60+ with assessed moderate or greater care dependency; verify exclusions.",
+      "documents": "民政通实名申请及能力评估；不便操作可问亲属或社区协助代办。 / Apply and obtain assessment through Minzhengtong; ask about family or community proxy help.",
+      "channel": "民政通提交、区民政部门审核；使用前核对参与机构。 / File in Minzhengtong, subject to district review; verify the provider before purchase.",
+      "limit": "合规居家服务抵扣50%，机构或日托40%，月上限800元；不可提现、不可跨月，不是长护险。 / 50% on qualifying home services or 40% on institutional/day care, capped at ¥800 monthly; no cash-out or rollover; not long-term care insurance.",
+      "sources": [
+        "shenzhen-eldercare-vouchers-2026-rule",
+        "shenzhen-eldercare-vouchers-2026-application"
+      ]
     }
   ]
 }

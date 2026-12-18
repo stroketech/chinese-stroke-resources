@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "scope": "mainland-china",
+  "checked": "2026-12-17",
+  "routes": [
+    {
+      "id": "rehab-costs",
+      "lane": "survivor",
+      "status": "framework",
+      "region": {
+        "zh": "全国框架 · 属地核验",
+        "en": "National framework · local verification"
+      },
+      "title": {
+        "zh": "康复费用与跨省就医",
+        "en": "Rehab bills and cross-province care"
+      },
+      "recipient": {
+        "zh": "参保的卒中康复者",
+        "en": "Insured stroke survivor"
+      },
+      "form": {
+        "zh": "按项目和参保地规则结算；不是现金补贴",
+        "en": "Service-specific reimbursement or settlement, not a cash grant"
+      },
+      "criteria": {
+        "zh": "先分清住院、普通门诊、门诊慢特病和自费项目。",
+        "en": "Distinguish inpatient, routine outpatient, special outpatient and self-pay services."
+      },
+      "start": {
+        "zh": "向医院医保办拿项目代码和估价；向参保地医保查备案、定点、次数、限额及自费。",
+        "en": "Get service codes and an estimate from the hospital. Ask the home insurer about filing, designated providers, visit limits, caps and self-pay."
+      },
+      "limit": {
+        "zh": "备案或医院有资质不保证指定项目能报；急症不等医保手续。",
+        "en": "Registration or a listed provider does not guarantee payment for a particular service. Don’t delay emergency care for paperwork."
+      },
+      "sources": [
+        "nhsa-crossregion-2025",
+        "shenzhen-insurance"
+      ]
+    },
+    {
+      "id": "medical-hardship",
+      "lane": "survivor",
+      "status": "framework",
+      "region": {
+        "zh": "全国框架 · 属地核验",
+        "en": "National framework · local verification"
+      },
+      "title": {
+        "zh": "医疗救助：医保后仍难负担怎么办",
+        "en": "Medical hardship assistance for costs still unaffordable after insurance"
+      },
+      "recipient": {
+        "zh": "按本地认定符合医疗救助条件的人员",
+        "en": "Person assessed under local medical-assistance rules"
+      },
+      "form": {
+        "zh": "基本医保、大病保险、医疗救助分层；不是任意账单全免",
+        "en": "Basic insurance, serious-illness insurance and medical assistance are separate; not a blanket waiver"
+      },
+      "criteria": {
+        "zh": "核对低保、特困、低保边缘或因病致贫等当地分类。",
+        "en": "Check locally defined minimum-income support, extreme hardship, near-poor or medical-expense hardship categories."
+      },
+      "start": {
+        "zh": "拿费用明细和既有支付情况，向参保地医保或街镇救助窗口问是否结算时处理或需另申请。",
+        "en": "Bring the itemized bill and existing payment record. Ask the home insurer or local social assistance window whether it is processed at settlement or requires a separate application."
+      },
+      "limit": {
+        "zh": "未确认前不要假定费用可报，也不要把机构慈善捐赠当成可申领现金。",
+        "en": "Do not assume costs are covered before verification or treat a donation to a facility as cash aid for a household."
+      },
+      "sources": [
+        "nhsa-three-layer-assistance"
+      ]
+    },
+    {
+      "id": "disability-cash",
+      "lane": "survivor",
+      "status": "framework",
+      "region": {
+        "zh": "全国框架 · 福建办理示例",
+        "en": "National framework · Fujian example"
+      },
+      "title": {
+        "zh": "困难残疾人生活补贴／重度残疾人护理补贴",
+        "en": "Disability living allowance and severe-disability nursing subsidy"
+      },
+      "recipient": {
+        "zh": "由民政认定的残疾人，不是照护家属",
+        "en": "Eligible person with a disability, not their caregiver"
+      },
+      "form": {
+        "zh": "两项分别认定的补贴；金额由当地公布",
+        "en": "Two separately assessed allowances; local amounts"
+      },
+      "criteria": {
+        "zh": "卒中诊断本身不够。问残疾人证、等级、收入或低保条件，两项分别核对。",
+        "en": "A stroke diagnosis alone is not enough. Ask about certification, severity and the income or minimum-income support rules for each allowance."
+      },
+      "start": {
+        "zh": "向户籍地街镇民政窗口咨询；可问异地窗口、代办及线上入口，先索取材料清单。",
+        "en": "Ask the civil affairs window in the household-registration jurisdiction; check nearby cross-province intake, proxy or online filing, and request a checklist."
+      },
+      "limit": {
+        "zh": "异地受理不是当地发钱。不要把残疾证等同于自动获批；与其他待遇是否可同时领取另核。",
+        "en": "Intake away from home does not change who pays. Certification is not approval; ask about overlapping benefits."
+      },
+      "sources": [
+        "state-council-disability-two-benefits",
+        "mca-disability-two-benefits-cross-province",
+        "fujian-disability-two-benefits-2026"
+      ]
+    },
+    {
+      "id": "ltc-assessment",
+      "lane": "survivor",
+      "status": "rollout",
+      "region": {
+        "zh": "全国框架 · 参保地实施",
+        "en": "National framework · local insurer implements"
+      },
+      "title": {
+        "zh": "长期护理保险：先问参保地是否受理",
+        "en": "Long-term care insurance: check local intake first"
+      },
+      "recipient": {
+        "zh": "经评估符合条件的参保人；结算对象视地方服务而定",
+        "en": "Assessed insured person; settlement recipient depends on local service rules"
+      },
+      "form": {
+        "zh": "按规定提供照护服务或相应支付",
+        "en": "Covered care services or payments under local policy"
+      },
+      "criteria": {
+        "zh": "问参保类别、当地启动时间、持续失能要求和正式评估。",
+        "en": "Check enrollee category, local start date, duration of dependency and formal assessment."
+      },
+      "start": {
+        "zh": "向参保地医保经办查询本类人群是否开放，索取评估入口、定点机构、服务目录和费用分担说明。",
+        "en": "Ask the home insurer whether intake is open for this group; request the assessment route, provider list, covered services and cost sharing."
+      },
+      "limit": {
+        "zh": "扩围时间、征缴启动、待遇受理是三件事。已缴费也不等于照护者可获报酬。",
+        "en": "Rollout targets, premium collection and benefit intake are separate. Enrollment does not make a relative eligible for payment."
+      },
+      "sources": [
+        "nhsa-ltc-implementation-2026"
+      ]
+    },
+    {
+      "id": "device-access",
+      "lane": "survivor",
+      "status": "framework",
+      "region": {
+        "zh": "深圳与广西示例",
+        "en": "Shenzhen and Guangxi examples"
+      },
+      "title": {
+        "zh": "轮椅等辅具：适配、租赁与购买",
+        "en": "Wheelchairs and other devices: fitting, rental or purchase"
+      },
+      "recipient": {
+        "zh": "按本地项目认定的居民或残疾人",
+        "en": "Resident or person with a disability eligible under local rules"
+      },
+      "form": {
+        "zh": "可能是实物适配、租赁或项目内支持，不一定是现金",
+        "en": "May be fitting, rental or in-kind support rather than cash"
+      },
+      "criteria": {
+        "zh": "确认户籍、残疾人证、评估和目录；按器具核对。",
+        "en": "Check household registration, disability certification, assessment and the exact device in the catalog."
+      },
+      "start": {
+        "zh": "向区残联或公布的适配机构问申请、押金、调整和维修；购买前确认。",
+        "en": "Before ordering, ask the disability federation or listed fitter about preapproval, deposit, adjustments and repairs."
+      },
+      "limit": {
+        "zh": "政府目录不保证库存、免费或先买后报。",
+        "en": "A government catalog does not guarantee stock, free equipment or retroactive reimbursement."
+      },
+      "sources": [
+        "shenzhen-assistive-rule",
+        "guangxi-assistive-device-in-kind-rule"
+      ]
+    },
+    {
+      "id": "institutional-care",
+      "lane": "survivor",
+      "status": "framework",
+      "region": {
+        "zh": "全国框架 · 县级民政办理",
+        "en": "National framework · county Civil Affairs"
+      },
+      "title": {
+        "zh": "经济困难失能老人集中照护补助",
+        "en": "Institutional care assistance for low-income older people"
+      },
+      "recipient": {
+        "zh": "符合条件的入住老人；另有机构绩效支持",
+        "en": "Eligible older resident; separate performance support may go to the provider"
+      },
+      "form": {
+        "zh": "机构照护费用补助，非居家家属工资",
+        "en": "Institutional care cost support, not wages for a relative at home"
+      },
+      "criteria": {
+        "zh": "核对低保、年龄或正式失能评估、自愿入住等；长护险已支付基本护理费用者不纳入此项救助。",
+        "en": "Check minimum-income support, age or formal dependency assessment, and voluntary admission. People whose basic nursing costs are already paid by LTC insurance are excluded under the notice."
+      },
+      "start": {
+        "zh": "入住前向县民政问合规机构和费用；国家通知载明入住满30日后提交服务协议、缴费或缓缴证明等。",
+        "en": "Ask county Civil Affairs before admission about eligible providers and cost. The notice describes proof of service and payment or deferred payment after 30 days of residence."
+      },
+      "limit": {
+        "zh": "地方标准和其他已领补贴影响金额；机构获补不表示家庭可收到该笔钱。",
+        "en": "Local rules and other payments affect amounts. A facility subsidy is not a payment owed to the household."
+      },
+      "sources": [
+        "mca-low-income-institutional-care"
+      ]
+    },
+    {
+      "id": "sz-eldercare-credit",
+      "lane": "survivor",
+      "status": "time-limited",
+      "region": {
+        "zh": "广东深圳 · 2026",
+        "en": "Shenzhen, Guangdong · 2026"
+      },
+      "title": {
+        "zh": "深圳养老服务消费券（原政策限2026年）",
+        "en": "Shenzhen eldercare vouchers (original 2026 program)"
+      },
+      "recipient": {
+        "zh": "审核符合要求的在深居住老年人；非照护者工资",
+        "en": "Eligible older resident in Shenzhen; not wages for family caregivers"
+      },
+      "form": {
+        "zh": "限定服务抵扣券，不可提现或跨月",
+        "en": "Voucher against specified services; no cash-out or monthly carry-over"
+      },
+      "criteria": {
+        "zh": "原通告为60岁及以上、正式评估中度或以上失能等要求；核对排除项。",
+        "en": "The original notice describes age 60+, moderate or greater assessed dependency, and exclusions."
+      },
+      "start": {
+        "zh": "通过民政通申请，可向亲属或社区问代办；在消费前查当前名单。",
+        "en": "Apply through Minzhengtong; ask family or the community office about proxy filing. Check current providers before arranging a service."
+      },
+      "limit": {
+        "zh": "原通告为2026年12个自然月。2027年是否延续未核；不是医保、长护险或现金。",
+        "en": "Original notice covers 12 calendar months in 2026; no 2027 extension verified. Not healthcare reimbursement, LTC insurance or cash."
+      },
+      "sources": [
+        "shenzhen-eldercare-vouchers-2026-rule",
+        "shenzhen-eldercare-vouchers-2026-application"
+      ]
+    },
+    {
+      "id": "tianjin-family-payment",
+      "lane": "caregiver",
+      "status": "dated",
+      "region": {
+        "zh": "天津 · 2023年公开安排",
+        "en": "Tianjin · arrangement documented in 2023"
+      },
+      "title": {
+        "zh": "亲情照护：曾有直接支付给照护人的安排",
+        "en": "Family care: a documented example of payment to the caregiver"
+      },
+      "recipient": {
+        "zh": "当时经培训、获认可并一对一绑定的照护人",
+        "en": "Then-recognized caregiver, trained and linked one-to-one with an eligible person"
+      },
+      "form": {
+        "zh": "历史政策解读载每月750元；不是当前报价",
+        "en": "2023 guidance described ¥750/month; not a current rate"
+      },
+      "criteria": {
+        "zh": "旧例以重度失能参保人自选照护人、培训及服务记录为条件；有资格不等于自动到账。",
+        "en": "The earlier arrangement required a severely dependent insured person, an approved caregiver, training and service records."
+      },
+      "start": {
+        "zh": "问天津医保经办现行文件、现行受理、培训要求、实际付款账户；不要先付培训费。",
+        "en": "Ask the Tianjin insurer for the current rule, intake, training requirements and actual payee. Confirm before paying for training."
+      },
+      "limit": {
+        "zh": "2026年另有征求意见稿，不能证明旧安排延续或新办法已生效。",
+        "en": "A 2026 consultation was published; it does not establish that the old arrangement continues or that new rules took effect."
+      },
+      "sources": [
+        "tianjin-ltc-family-care-2023",
+        "tianjin-ltc-consultation-2026"
+      ]
+    },
+    {
+      "id": "jingjiang-family-payment",
+      "lane": "caregiver",
+      "status": "dated",
+      "region": {
+        "zh": "江苏靖江 · 2024年办事问答",
+        "en": "Jingjiang, Jiangsu · 2024 service FAQ"
+      },
+      "title": {
+        "zh": "也叫“亲情照护”，靖江旧问答却付给参保人",
+        "en": "Same family-care label, but Jingjiang’s FAQ names the insured person as payee"
+      },
+      "recipient": {
+        "zh": "参保人的社保卡银行账户，不是家属账户",
+        "en": "The insured person’s social-security card bank account, not the relative’s account"
+      },
+      "form": {
+        "zh": "参保人选择居家亲情照护的长护险待遇",
+        "en": "LTC home family-care benefit selected by the insured person"
+      },
+      "criteria": {
+        "zh": "问答以评估及公示符合重度失能、选择该服务方式为前提。",
+        "en": "The FAQ describes qualifying assessment and public review for severe dependency and selecting this care option."
+      },
+      "start": {
+        "zh": "通过公布的经办网点确认是否仍实行、办哪类手续、收款账户及支付周期。",
+        "en": "Ask an official service point whether the arrangement still applies, what paperwork is needed, who is paid and on what schedule."
+      },
+      "limit": {
+        "zh": "“亲情照护”不表示给家属发工资；也不能按靖江问答推断江苏其他城市。",
+        "en": "The label does not imply caregiver wages, and the Jingjiang FAQ does not establish policy elsewhere in Jiangsu."
+      },
+      "sources": [
+        "jingjiang-ltc-family-care-payee-2024",
+        "jingjiang-ltc-service-desks-2024"
+      ]
+    },
+    {
+      "id": "guangdong-parent-leave",
+      "lane": "caregiver",
+      "status": "local-rule",
+      "region": {
+        "zh": "广东 · 深圳人社入口",
+        "en": "Guangdong · Shenzhen labor authority guidance"
+      },
+      "title": {
+        "zh": "照护父母请假：符合条件的独生子女护理假",
+        "en": "Time off for care: parental care leave for eligible only children"
+      },
+      "recipient": {
+        "zh": "符合当地规则的受雇子女；由用人单位办理",
+        "en": "Eligible employed child; handled by the employer"
+      },
+      "form": {
+        "zh": "不是政府发钱；符合条件的照护休假及工资待遇",
+        "en": "Employment leave and wage treatment, not a government cash benefit"
+      },
+      "criteria": {
+        "zh": "父母年龄、户籍、独生子女条件及住院证明均需核对。公开说明：符合条件的父母年满60岁每年5日；患病住院年度累计最多15日，不是额外再加15日。",
+        "en": "Check parental age, household registration, only-child criteria and hospital documentation. Published guidance describes five days per year, up to 15 days total annually for eligible hospitalization, not 15 extra days."
+      },
+      "start": {
+        "zh": "问单位人事和属地人社：如何请休、需要哪些证明、适用工资标准。",
+        "en": "Ask HR and the local labor authority how to request leave, what documents are required and what pay applies."
+      },
+      "limit": {
+        "zh": "用工与例外条件因情形而异；公开省级说明列当地最低工资标准为下限，不保证按正常全薪。",
+        "en": "Employment and exception cases vary. Published provincial guidance identifies a local minimum-wage floor, not a promise of full normal pay."
+      },
+      "sources": [
+        "sz-hrss-older-parent-leave",
+        "gd-parental-care-leave-pay"
+      ]
+    },
+    {
+      "id": "sh-home-support",
+      "lane": "caregiver",
+      "status": "framework",
+      "region": {
+        "zh": "上海 · 家庭照护床位",
+        "en": "Shanghai · home eldercare bed"
+      },
+      "title": {
+        "zh": "喘息照料、家庭照护培训与居家支持",
+        "en": "Respite care, family caregiver training and home support"
+      },
+      "recipient": {
+        "zh": "符合条件的在家老人获服务；照护者可获培训或短时替换",
+        "en": "Eligible person at home receives services; caregivers may receive training or a short break"
+      },
+      "form": {
+        "zh": "机构提供服务，可能收费；文件所述运营奖励归机构",
+        "en": "Provider-delivered, potentially paid service; the documented operating award goes to the provider"
+      },
+      "criteria": {
+        "zh": "问入住家中、年龄、照护需求评估及服务地址是否符合。",
+        "en": "Ask about age, living at home, needs assessment and geographic service coverage."
+      },
+      "start": {
+        "zh": "向区民政问现行名单；联系合规机构询问预约、喘息时段、训练及费用。",
+        "en": "Ask district Civil Affairs for the current list; ask an approved provider about bookings, respite availability, training and charges."
+      },
+      "limit": {
+        "zh": "家庭照护床位不是临床家庭病床，服务或改造可能另收费，不保证免费或有空位。",
+        "en": "Not a clinical home medical bed; services or modifications may cost extra. No guarantee of free care or a slot."
+      },
+      "sources": [
+        "sh-family-care-bed-framework"
+      ]
+    },
+    {
+      "id": "wuhan-respite",
+      "lane": "caregiver",
+      "status": "dated",
+      "region": {
+        "zh": "湖北武汉洪山区 · 2025年试点记录",
+        "en": "Wuhan Hongshan, Hubei · pilot reported in 2025"
+      },
+      "title": {
+        "zh": "家庭喘息服务：地方项目线索",
+        "en": "Respite services: a documented district lead"
+      },
+      "recipient": {
+        "zh": "符合区级项目条件的家庭获短期替代照护",
+        "en": "Household meeting local project criteria receives short-term substitute care"
+      },
+      "form": {
+        "zh": "试点提供上门或短期托养服务，不是现金",
+        "en": "Pilot provided home or short-stay services, not cash"
+      },
+      "criteria": {
+        "zh": "仅证实过去有试点；适用对象和当前接收未核实，不是卒中家庭通用项目。",
+        "en": "The reported pilot is historical. Current intake, eligibility and stroke-specific access are not verified."
+      },
+      "start": {
+        "zh": "向社区或洪山区民政问试点是否续办、申请窗口、服务时段与等待名单。",
+        "en": "Ask the community office or Hongshan Civil Affairs whether the pilot continues, how to apply and whether there is a waitlist."
+      },
+      "limit": {
+        "zh": "试点额度、服务次数和在册人数不能当作现行权利。",
+        "en": "Do not treat historical service limits, visits or enrollment as current rights."
+      },
+      "sources": [
+        "wuhan-hongshan-respite-pilot-2025"
+      ]
+    }
+  ]
+}

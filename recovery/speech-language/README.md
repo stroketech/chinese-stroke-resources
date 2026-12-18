@@ -15,3 +15,7 @@ Ask about pictures, writing or communication devices. Speak directly to the pers
 - [香港大学深圳医院：言语治疗科 / HKU Shenzhen Hospital: speech therapy](https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/kfyxb/yyzlk/index.html)：交流与吞咽为不同评估 / Communication and swallowing services.
 - [国家卫健委：卒中康复规范 / NHC stroke rehabilitation guidance](https://www.nhc.gov.cn/cms-search/downFiles/674273fa2ec049cc97ff89102c472155.pdf#page=452)：个体化与分阶段康复 / Individualized transitions.
 - [NICE：卒中后康复 / NICE stroke rehabilitation](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations)：非中国医保或转诊规则 / Not local policy.
+
+## 深入阅读 / Go deeper
+
+[中文卒中后失语：历史、资源与产品设计 / Chinese-language aphasia: history, resources and design](chinese-aphasia.md)

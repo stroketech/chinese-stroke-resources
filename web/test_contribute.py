@@ -14,7 +14,7 @@ class ContributionTests(unittest.TestCase):
             self.assertIn(f'href="{other}"', s)
             self.assertIn("public-resource-template.md", s)
             self.assertNotIn("<form", s)
-            self.assertNotIn("<script", s)
+            self.assertNotRegex(s, r'<script\b(?! type="application/ld\+json">)')
             warning = contribute.WARNING_EN if lang == "en" else contribute.WARNING_ZH
             self.assertLess(s.index(warning), s.index("/issues/new"))
 

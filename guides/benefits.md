@@ -4,7 +4,9 @@
 
 > 疑似卒中立即拨打120。不要先办医保手续。 / For suspected stroke in mainland China, call 120 now. Do not delay for insurance paperwork.
 
-**先看 [23个地方办事入口 / 23 local pathways](benefits/local-pathways.md).** Includes Guangdong, Beijing, Shanghai, Fujian, Jilin, Jiangsu, Chongqing and a Chengdu–Chongqing arrangement. Each entry distinguishes where to apply, which materials to verify, dates and limits. 全国政策另列，不计作地方入口。These are selected examples, not a nationwide census or verification of queue, stock or an award.
+**先看 [26个地方办事入口 / 26 local pathways](benefits/local-pathways.md).** Includes Guangxi, Guangdong, Beijing, Shanghai, Fujian, Jilin, Jiangsu, Chongqing and a Chengdu–Chongqing arrangement. Each entry distinguishes where to apply, which materials to verify, dates and limits. 全国政策另列，不计作地方入口。These are selected examples, not a nationwide census or verification of queue, stock or an award.
+
+[按谁获益浏览：康复者与照护者 / Browse by beneficiary: survivor and caregiver](benefits/caregiver-survivor-routes.md) · [网页](https://china.stroke.tools/benefits/) · [English web guide](https://china.stroke.tools/en/benefits/).
 
 ## First three calls / 家庭先问三处
 

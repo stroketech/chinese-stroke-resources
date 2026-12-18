@@ -1,4 +1,5 @@
 """Generate a portable, source-only bilingual resource directory. No dependencies."""
+from site_brand import BRAND_STYLE, page_metadata, socials_and_products
 import datetime as dt
 import html
 import json
@@ -10,7 +11,11 @@ from urllib.parse import urlsplit, urlencode
 from xml.sax.saxutils import escape as xml_escape
 import contribute
 import lite
+import next_steps
+import benefits_page
 from geography import PROVINCES, province_ids, read_ledger, export
+import builders
+import organizations
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "web" / "dist"
@@ -105,29 +110,35 @@ def render(rows, lang, category=None, province=None, ledger=None):
         current_coverage = f'<section class="contribute"><h2>{tr(lang,"地方覆盖核查","Local coverage audit")}</h2><p>{tr(lang,"当前地区仍待完整核查。目录来源数量与台账中的本批具名记录数量不是同一指标。","Coverage remains incomplete. Catalog source counts and the ledger’s named records for this batch are different measures.")}</p><p><strong>{n}</strong> {tr(lang,"本批具名记录（不代表机构总数）","named records in this ledger batch (not a total facility count)")}</p><p><a href="{REPO}/blob/main/directory/coverage.md">{tr(lang,"查看原始覆盖台账","View original coverage ledger")}</a> · <a href="{esc(proposal)}">{tr(lang,"贡献本地来源","Contribute a local source")}</a></p></section>'
     category_links = "".join(f'<a class="guide" href="{loc(lang, f"categories/{key}/")}"><span>{esc(labels[i])}</span><span>{sum(row["category"] == key for row in all_rows)}</span></a>' for key,labels in CATS.items() if any(row["category"] == key for row in all_rows))
     categories = "".join(f'<option value="{k}">{esc(v[i])}</option>' for k,v in CATS.items() if not category or category == k)
-    guide_cards = "".join(f'<a class="guide" href="{REPO}/blob/main/{p}"><span>{esc((zh,eng)[i])}</span><span aria-hidden="true">↗</span></a>' for zh,eng,p in GUIDES)
+    builder_label = tr(lang, "开发者指南", "Builder guide")
+    builder_card = f'<a class="guide" href="{loc(lang, "builders/")}"><span>{builder_label}</span><span aria-hidden="true">→</span></a>'
+    guide_cards = f'<a class="guide" href="{loc(lang,next_steps.PATH)}"><span>{tr(lang,"出院后下一步","After discharge: next steps")}</span><span aria-hidden="true">→</span></a>' + builder_card + "".join(f'<a class="guide" href="{REPO}/blob/main/{p}"><span>{esc((zh,eng)[i])}</span><span aria-hidden="true">↗</span></a>' for zh,eng,p in GUIDES)
+    benefit_entry = ""
+    if category == "benefits" or (not category and not province):
+        benefit_entry = f'<section aria-label="{tr(lang,"卒中福利与照护支持","Stroke benefits and caregiver support")}"><a class="guide" href="{loc(lang,benefits_page.PATH)}"><span>{tr(lang,"查询卒中补贴、医保与照护者支持","Find stroke benefits, insurance and caregiver support")}</span><span aria-hidden="true">→</span></a></section>'
     cards = "".join(source_card(r,lang) for r in rows)
     nav = tr(lang,"资源","Resources")
     return f'''<!doctype html><html lang="{"en" if en else "zh-CN"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
     <link rel="canonical" href="{DOMAIN}{loc(lang,suffix)}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}{loc("zh",suffix)}"><link rel="alternate" hreflang="en" href="{DOMAIN}{loc("en",suffix)}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{loc("zh",suffix)}">{'<meta name="robots" content="noindex,follow">' if province or (category and len(rows)<3) else ""}
-    <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Chinese Stroke Resources"><meta property="og:url" content="{DOMAIN}{loc(lang,suffix)}"><meta property="og:locale" content="{"en_US" if en else "zh_CN"}"><meta name="twitter:card" content="summary">
+    {page_metadata(lang,title,desc,DOMAIN+loc(lang,suffix),collection=True)}{BRAND_STYLE}
     <meta name="theme-color" content="#0e3134"><link rel="icon" type="image/png" href="/assets/stroke-technology-icon.png"><link rel="apple-touch-icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/search.js" defer></script></head><body>
     <a class="skip" href="#main">{tr(lang,"跳到内容","Skip to content")}</a>
     <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
     <aside class="emergency" aria-label="{tr(lang,"急救提醒","Emergency notice")}"><div class="shell"><strong>{tr(lang,"疑似卒中：在中国大陆立即拨打 120。","Suspected stroke in mainland China: call 120 immediately.")}</strong> {tr(lang,"即使症状缓解，也要立即求助。","Even if symptoms improve.")} <a href="https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml">{tr(lang,"官方科普","Official guidance")}</a></div></aside>
     <main id="main" class="shell">
-    <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions"><a class="primary" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
+    <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions">{f'<a class="primary" href="{loc(lang,next_steps.PATH)}">{tr(lang,"出院后下一步","After discharge: next steps")}</a>' if not province and not category else ""}<a class="{"secondary" if not province and not category else "primary"}" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a><a class="secondary" href="{loc(lang,'organizations/')}">{tr(lang,"机构与公益","Organizations")}</a><a class="secondary builder-link" href="{loc(lang,'builders/')}">{builder_label}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
     {current_coverage}
+    {benefit_entry}
     <section id="provinces"><div class="section-heading"><h2>{tr(lang,"按省级地区浏览","Browse mainland regions")}</h2><p>{tr(lang,"31 个省级地区，数字为当前明确归属的目录来源数；零表示尚未收录，不表示没有服务。","31 mainland jurisdictions. Counts reflect explicitly assigned catalog sources; zero means not listed here, not absence of services.")}</p></div><details {"open" if not province and not category else ""}><summary>{tr(lang,"查看全部省级地区","Show all province-level regions")}</summary><div class="guide-grid province-grid">{province_links}</div></details></section>
     <section id="guides"><div class="section-heading"><h2>{tr(lang,"按主题浏览","Browse by topic")}</h2><p>{tr(lang,"指南在 GitHub 上阅读，保留草稿与审阅状态。","Read the original GitHub guides, including draft and review status.")}</p></div><div class="guide-grid">{guide_cards}</div></section>
     <section aria-label="{tr(lang,"资源分类","Resource categories")}"><div class="section-heading"><h2>{tr(lang,"资源分类","Resource categories")}</h2><p><a href="{loc(lang)}#resources">{tr(lang,"查看全部来源","View all sources")}</a></p></div><div class="guide-grid">{category_links}</div></section><section id="resources"><div class="section-heading"><h2>{tr(lang,"查找来源","Find sources")}</h2><p>{tr(lang,"目录仅供参考，不用于急救转诊、诊断或个体治疗。","Directory for reference only, not emergency routing, diagnosis or individual treatment.")}</p></div>
     <div class="filters" hidden><div><label for="query">{tr(lang,"搜索主题（不要输入个人信息）","Search topics (no personal details)")}</label><input id="query" type="search" autocomplete="off" maxlength="120" placeholder="{tr(lang,"例如：康复、深圳、失语","e.g. rehab, Shenzhen, aphasia")}"></div><div><label for="category">{tr(lang,"资源分类","Category")}</label><select id="category"><option value="">{tr(lang,"全部分类","All categories")}</option>{categories}</select></div><button id="reset" type="button">{tr(lang,"清除","Reset")}</button></div>
     <p id="count" role="status" aria-live="polite" data-of="{tr(lang,"条匹配来源","matching sources")}">{len(rows)} {tr(lang,"条目录来源","catalog sources")}</p>
-    <p id="empty" hidden>{tr(lang,"未找到匹配来源。请选择更广泛的主题或提交缺失资源。","No matching sources. Broaden your query or propose a missing resource.")} <a href="#contribute">{tr(lang,"参与共建","Contribute")}</a></p>
+    <p id="empty" hidden>{tr(lang,"未找到匹配来源。请选择更广泛的主题或提交缺失资源。","No matching sources. Broaden your query or propose a missing resource.")} <a href="#contribute">{tr(lang,"参与共建","Contribute")}</a> · <a href="{loc(lang,next_steps.PATH)}#no-local-results">{tr(lang,"没有本地结果怎么办","What to do without a local match")}</a></p>
     <noscript><p>{tr(lang,"无需 JavaScript 即可浏览所有来源。","All sources are available without JavaScript.")}</p></noscript>
     <div class="source-grid">{cards}</div>{f'<p>{tr(lang,"目前暂无明确归属的来源，请贡献可核实的地方公开资料。","No explicitly assigned sources yet. Help contribute verifiable public local references.")}</p>' if province and not rows else ""}<p><a href="/data/sources.json">{tr(lang,"下载来源 JSON（仅链接）","Download source JSON (link-only)")}</a></p></section>
     <section class="contribute" id="contribute"><h2>{tr(lang,"一起建设中文卒中资源库","Help build this resource library")}</h2><p>{tr(lang,"欢迎翻译、临床审阅、目录核实、无障碍与软件贡献。不要上传病历、照片、处方、联系方式或其他个人信息。","Contribute translation, clinical review, source verification, accessibility or software. Never upload patient records, photos, prescriptions, contact details or other personal information.")}</p><div class="hero-actions"><a class="primary" href="{loc(lang,'contribute/')}">{tr(lang,"开始贡献","Start contributing")}</a><a class="secondary" href="{REPO}/issues">{tr(lang,"查看开放任务","Open issues")}</a><a class="secondary" href="{REPO}/issues/new/choose">{tr(lang,"提交资源","Submit resource")}</a></div></section></main>
-    <footer class="shell"><a class="footer-brand" href="https://www.stroke.technology/"><img src="/assets/stroke-technology-icon.png" alt="" width="28" height="28"><span>Stroke <b>Technology</b></span></a><p>{tr(lang,"Stroke Technology 发起的公益项目。链接保留原始权利；核查日期不代表目前服务、资格或临床认可。","A public-good project from Stroke Technology. Linked assets retain their rights; check dates do not guarantee current service, eligibility or clinical endorsement.")}</p><a href="{loc(lang,'contribute/')}">{tr(lang,"贡献指南","Contribution guide")}</a> · <a href="{REPO}">GitHub</a></footer></body></html>'''
+    <footer class="shell"><a class="footer-brand" href="https://www.stroke.technology/"><img src="/assets/stroke-technology-icon.png" alt="" width="28" height="28"><span>Stroke <b>Technology</b></span></a><p>{tr(lang,"Stroke Technology 发起的公益项目。链接保留原始权利；核查日期不代表目前服务、资格或临床认可。","A public-good project from Stroke Technology. Linked assets retain their rights; check dates do not guarantee current service, eligibility or clinical endorsement.")}</p><a href="{loc(lang,'contribute/')}">{tr(lang,"贡献指南","Contribution guide")}</a> · <a href="{REPO}">GitHub</a>{socials_and_products(lang)}</footer></body></html>'''
 
 def build():
     rows = validate(json.loads((ROOT / "catalog/sources.json").read_text(encoding="utf-8")))
@@ -147,7 +158,7 @@ def build():
             path = OUT / loc(lang, f"provinces/{province}/").strip("/") / "index.html"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(render(rows, lang, province=province, ledger=ledger), encoding="utf-8")
-    for file in ("style.css", "search.js"):
+    for file in ("style.css", "search.js", "site-brand.css"):
         shutil.copyfile(ROOT / "web" / file, OUT / "assets" / file)
     shutil.copyfile(ROOT / "web" / "brand" / "stroke-technology-icon.png", OUT / "assets" / "stroke-technology-icon.png")
     (OUT / "data/sources.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -160,12 +171,24 @@ def build():
     lite.make_lite(OUT, rows, CATS)
     urls = [DOMAIN + loc(lang,suffix) for lang in ("zh","en") for suffix in ("","contribute/")]
     urls += [DOMAIN + loc(lang, f"categories/{category}/") for lang in ("zh","en") for category in CATS if sum(row["category"] == category for row in rows) >= 3]
+    benefits = json.loads((ROOT / "guides/benefits/local-pathways.json").read_text(encoding="utf-8"))
+    urls += next_steps.build(OUT, rows, benefits["rows"])
+    shutil.copyfile(ROOT / "web/next-steps.css", OUT / "assets/next-steps.css")
+    benefit_routes = json.loads((ROOT / "guides/benefits/caregiver-survivor-routes.json").read_text(encoding="utf-8"))
+    urls += benefits_page.build(OUT, benefit_routes, rows)
+    shutil.copyfile(ROOT / "web/benefits.css", OUT / "assets/benefits.css")
+    org_indexing = os.environ.get("VERCEL_ENV") == "production" and os.environ.get("CHINA_STROKE_ALLOW_INDEXING") == "1"
+    urls += organizations.build(OUT, rows, indexable=org_indexing)
+    for file in ("organizations.css", "organizations.js"):
+        shutil.copyfile(ROOT / "web" / file, OUT / "assets" / file)
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+ "".join(f"<url><loc>{xml_escape(u)}</loc></url>" for u in urls) +"</urlset>\n",encoding="utf-8")
     # Preview is not an instruction to deploy or change live crawler policy.
     production_indexing = os.environ.get("VERCEL_ENV") == "production" and os.environ.get("CHINA_STROKE_ALLOW_INDEXING") == "1"
     robots = (f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n" if production_indexing
               else "User-agent: *\nDisallow: /\n# Indexing is an explicit production setting.\n")
     (OUT / "robots.txt").write_text(robots, encoding="utf-8")
+    shutil.copyfile(ROOT / "web" / "builders.css", OUT / "assets" / "builders.css")
+    builders.build(OUT, ROOT / "builders/checklist.json")
     print(f"Generated {len(rows)} source cards in each locale at {OUT}")
 
 if __name__ == "__main__":

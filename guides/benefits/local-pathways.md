@@ -4,6 +4,8 @@
 
 [家庭使用指南 / Family guide](../benefits.md) · [Machine-readable route records](local-pathways.json). Records are for mainland China only. Shared national sources may document multiple distinct local procedures; routed sources are not counted as separate organizations.
 
+[家庭病床和下转专题 / Home medical beds and step-down care](#出院后到家家庭病床和下转--after-discharge-home-medical-beds-and-step-down-care)
+
 ## 广东 / Guangdong
 
 ### 基本医保：住院和门诊康复费用 / Basic insurance: inpatient and outpatient rehab charges
@@ -242,3 +244,105 @@
 - **限制 / What not to assume:** 互认评估不是所有服务或费用跨地结算。 / Recognition is not blanket benefit portability.
 - **官方依据 / Official sources:** [成渝长护险评估结论互认](https://ylbzj.cq.gov.cn/zwgk_535/zcjd/wzjd/202404/t20240429_13170101.html) · [四川省建立长期护理保险制度实施方案](https://www.nhsa.gov.cn/art/2026/4/3/art_197_20786.html)
 
+## 出院后到家：家庭病床和下转 / After discharge: home medical beds and step-down care
+
+**核实日期 / Checked: 2026-12-17.** 家庭病床由医疗机构评估和提供；不是买一张床、普通家政、住家照护津贴或急救替代。 / A home medical bed is an assessed service delivered by a medical provider, not equipment, ordinary home help, a caregiver wage or emergency care. [国家家庭病床试行指南 / National trial guidance](https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026052921070163217/index.shtml).
+
+**出院时先问四件事 / Four things to ask before discharge**
+
+1. **谁接收？ / Who receives the referral?** 记下本地接收机构、负责人和首次复诊或上门时间。 / Record the receiving service, who is responsible and the first visit date.
+2. **要带什么？ / What paperwork is needed?** 向正式接收机构确认所需材料，包括出院小结、用药清单、检查报告和转诊单；不要向本项目提交资料。 / Ask whether the receiving provider needs the discharge summary, medication list, test reports or referral. Do not send records to this project.
+3. **能提供什么？ / What will they actually provide?** 分开问上门医疗、护理、康复及所需专业，例如吞咽或沟通服务；问无法上门时的替代方案。 / Ask separately about home visits, nursing, therapy and specialties such as swallowing or communication, and what to do if no home service is available.
+4. **谁支付？ / Who pays?** 先问项目、费用、承保机构、医保审批和复评；不要将家庭病床、长护险和门诊报销混在一起。 / Check services, fees, insurer approval and reassessment. Home medical beds, long-term care insurance and outpatient reimbursement are separate.
+
+以下是可核实的地方入口和实施记录，**未核实实时名额或个人资格**。 / These are documented local entry points and implementation examples, not live capacity or individual eligibility.
+
+### 广东江门 / Jiangmen, Guangdong
+
+**依据类型 / Evidence:** 正式医保规程 / Published insurance rules.
+
+- **怎么问 / Where to start:** 脑血管意外及后遗症可纳入评估。由本人或家属向家庭病床定点医疗机构申请；首次准备近两年二级及以上医疗机构的诊断、病历和检查资料，医疗机构再报属地医保经办审批。 / Stroke and its after-effects are among the conditions considered. Apply through a designated home-bed provider. For a first application, ask about diagnosis, records and tests from a secondary-or-higher institution within the last two years; the provider sends the application for insurer review.
+- **限制 / Limits:** 同时核对居家照护人要求与现行费用。规程标明有效至2028年底，不代表个人获批。 / Confirm the home caregiver requirement and current charges. The stated end of the rules is December 2028, not an individual approval.
+- [当地部门资料 / Local authority source](https://www.jiangmen.gov.cn/jmybj/gkmlpt/content/3/3059/post_3059901.html)
+
+### 北京东城 / Dongcheng, Beijing
+
+**依据类型 / Evidence:** 区级申请说明 / District application guide.
+
+- **怎么问 / Where to start:** 联系社区家庭医生团队。官方说明列出身份证、医保卡、近期病历、出院小结和检查报告；医生评估后再约定服务内容及费用。 / Start with the community family-doctor team. The district lists ID, insurance card, recent records, discharge summary and test reports. The clinician assesses suitability before service scope and fees are agreed.
+- **限制 / Limits:** 2025年12月说明列出11家社区中心可申请；先问新受理和所在地址。 / The December 2025 guide lists 11 community centers for applications; confirm current acceptance and address coverage.
+- [当地部门资料 / Local authority source](https://www.bjdch.gov.cn/ywdt/dcyw/202512/t20251225_4362944.html)
+
+### 安徽芜湖弋江 / Yijiang, Wuhu, Anhui
+
+**依据类型 / Evidence:** 试点地点与有条件支付 / Pilot sites and conditional payment.
+
+- **怎么问 / Where to start:** 区级报道列出南瑞、马塘、中南等基层机构，并说明以符合条件的家庭医生签约参保人员为对象，原则上接受市域内规范下转。先请出院医院确认接收机构。 / The district report names Nanrui, Matang and Zhongnan among participating providers. It describes eligibility for insured people signed with a family doctor, normally with a formal local step-down referral. Ask the discharging hospital to confirm the receiving provider.
+- **限制 / Limits:** 市卫健委另将脑血管意外瘫痪康复期列为试点示例；仅部分服务可支付，复评与续期另核实。 / The city health commission separately names rehabilitation after stroke-related paralysis as a pilot example. Confirm covered items and renewal rules.
+- [当地部门资料 / Local authority source](https://www.wuhu.gov.cn/xwzx/xqkx/41275666.html) · [芜湖市卫健委试点说明 / Wuhu health commission pilot detail](https://wsjkw.wuhu.gov.cn/xwdt/bmyw/8916804.html)
+
+### 陕西宝鸡 / Baoji, Shaanxi
+
+**依据类型 / Evidence:** 有机构名称的试点记录 / Named-provider pilot report.
+
+- **怎么问 / Where to start:** 渭滨区姜谭社区卫生服务中心有脑梗后居家照护实例；金台区东风路社区卫生服务中心及金河镇卫生院有试点记录。先向本地基层机构问服务范围。 / The health commission documents a post-stroke case at Jiangtan Community Health Service Center, plus pilot examples at Dongfeng Road Community Health Service Center and Jinhe Township Health Center. Ask your local primary-care clinic about its service area.
+- **限制 / Limits:** 报道不能确认今天有名额、有特定康复专业或按同一标准报销。 / The report does not establish current capacity, therapy specialties or a common reimbursement rule.
+- [当地部门资料 / Local authority source](https://wjw.baoji.gov.cn/zzzb/mtjj/202601/t20260129_1244006.html)
+
+### 河南安阳汤阴 / Tangyin, Anyang, Henan
+
+**依据类型 / Evidence:** 试点资格现场认定 / Pilot-site qualification, not confirmed intake.
+
+- **怎么问 / Where to start:** 县医保局2026年7月答复点名宜沟镇、韩庄镇中心卫生院。向这两家机构或县医保局确认是否已开始受理、是否覆盖家庭地址及费用如何结算。 / A July 2026 county insurer response names Yigou and Hanzhuang central township health centers. Confirm whether the sites now accept applications, cover the address and can settle charges.
+- **限制 / Limits:** 官方答复证明资格现场认定，不证明已开通、可收卒中患者或可直接结算。 / The notice establishes qualification checks, not operating status, stroke eligibility or live direct settlement.
+- [当地部门资料 / Local authority source](https://www.tangyin.gov.cn/2026/07-07/3651334.html)
+
+### 福建福州闽侯 / Minhou, Fuzhou, Fujian
+
+**依据类型 / Evidence:** 历史县级实施记录 / Historical county implementation.
+
+- **怎么问 / Where to start:** 县政府2024年答复记载当时乡镇卫生院及社区卫生服务中心均可提供家庭病床。先询问负责现住址的家庭医生团队。 / The county response reported household medical-bed service across township health centers and community centers in 2024. Ask the family-doctor team responsible for the current address.
+- **限制 / Limits:** 这是历史覆盖记录，不是当前候补名单、卒中专科能力或保险待遇。 / This is historical coverage, not today's intake, stroke specialty capacity or insurance entitlement.
+- [当地部门资料 / Local authority source](https://www.minhou.gov.cn/xjwz/zwgk/zdlyxxgk/tabl/zxta/202409/t20240927_4900055.htm)
+
+### 广东广州 / Guangzhou, Guangdong
+
+**依据类型 / Evidence:** 连续康复转诊支付试点（非家庭病床） / Continuous-care step-down pilot, not a home bed.
+
+- **怎么问 / Where to start:** 病情稳定后，如医护团队建议转入二级、基层或其他适合的参加机构继续康复，问医院出院团队和医保办能否走连续性医疗服务试点。 / If the care team recommends moving to another setting for rehabilitation after stabilization, ask the discharge team and insurance desk whether both providers can use the continuous-care pilot.
+- **限制 / Limits:** 2026年10月答复称试点覆盖52家定点机构，2025年申报逾3,000例卒中相关病例；是试点申报量，不是独立人数、出院居家人数或效果。 / The October 2026 response reports 52 designated pilot institutions and over 3,000 stroke-related submissions in 2025. This is pilot reporting, not unique people, home discharges or an outcome measure.
+- [当地部门资料 / Local authority source](https://wjw.gz.gov.cn/xxgk/jytablgz/szxtabljggk/content/post_11032131.html)
+
+**给贡献者 / For contributors:** Add a public operator or authority link with the district, provider, date, eligibility language and application entrance. Mark policy-only, historical and pending pilots separately from a documented application route. Keep service availability, funding eligibility and clinical scope separate. Never include personal records, names from case reports, or private contact information.
+
+## 补充办事入口：广西与深圳 / Additional Guangxi and Shenzhen routes
+
+### 跨省康复费用：备案和项目核对 / Cross-province rehab charges: filing and checking services
+
+**广西 / Guangxi · 公开办事说明，以参保地当前规则为准 / published process; confirm current home-insurer rules**
+
+- **资格 / Who may qualify:** 核对参保地、就医地、就医类别及定点联网状态。 / Check home insurance region, destination, visit category and connected provider.
+- **材料 / What to prepare:** 先问所需备案或转诊材料、康复项目代码和费用清单。 / Ask about filing/referral documents and get an itemized estimate with codes.
+- **入口 / Where to start:** 国家医保服务平台或医保经办窗口；再与接收机构医保办核对。 / National Healthcare Security Service Platform or insurance service counter; then the receiving facility insurance desk.
+- **限制 / What not to assume:** 备案不等于每项获批；普通门诊和门诊慢特病不能混用。 / Filing is not item approval; routine and special outpatient benefits differ.
+- **官方依据 / Official sources:** [广西跨省异地就医备案：医院问答](https://www.gxmzyy.cn/hzfw/ybyd/392349.html) · [国家医保局：跨省直接结算政策解读](https://www.nhsa.gov.cn/art/2022/7/26/art_105_8630.html)
+
+### 基本辅具：向县级残联问适配 / Basic assistive devices: ask county federation about fitting
+
+**广西 / Guangxi · 历史政策档案；核对本年度方案和受理情况 / policy archive; verify this year’s plan and intake**
+
+- **资格 / Who may qualify:** 成人核对户籍、残疾人证及适配评估，不能仅凭卒中诊断判断。 / For adults, verify household registration, disability certificate and fitting assessment; stroke diagnosis alone is not eligibility.
+- **材料 / What to prepare:** 问县级残联要当前清单、申请表及代办要求。 / Request the official checklist, form and proxy requirements.
+- **入口 / Where to start:** 向主管县级残联确认是否开放及可选定点机构。 / Confirm intake and designated providers with the responsible county federation.
+- **限制 / What not to assume:** 实物适配不等于现金、免费库存或先购后补；不要先下单。 / In-kind fitting is not cash, guaranteed stock or reimbursement after purchase. Check before buying.
+- **官方依据 / Official sources:** [广西残疾人基本型辅助器具适配实物补贴办法](https://www.cdpf.org.cn/ztzl/zxzt1/2023/cjyfkpzszyk2023/fgzc2023/dfcm2023/fxdly1/kffwcj2/fzqjsp1/85ec2ec9bc77427d84cb7fd5ebad3f15.htm)
+
+### 2026年养老服务电子消费券（限期） / 2026 eldercare service voucher (time-limited)
+
+**深圳 / Shenzhen · 原通告：2026年1月至12月；2027年续期未核实 / Original notice: Jan–Dec 2026; 2027 renewal unverified**
+
+- **资格 / Who may qualify:** 年满60岁、在深居住并经评估为中度及以上失能；请核对排除条件。 / Residents aged 60+ with assessed moderate or greater care dependency; verify exclusions.
+- **材料 / What to prepare:** 民政通实名申请及能力评估；不便操作可问亲属或社区协助代办。 / Apply and obtain assessment through Minzhengtong; ask about family or community proxy help.
+- **入口 / Where to start:** 民政通提交、区民政部门审核；使用前核对参与机构。 / File in Minzhengtong, subject to district review; verify the provider before purchase.
+- **限制 / What not to assume:** 合规居家服务抵扣50%，机构或日托40%，月上限800元；不可提现、不可跨月，不是长护险。 / 50% on qualifying home services or 40% on institutional/day care, capped at ¥800 monthly; no cash-out or rollover; not long-term care insurance.
+- **官方依据 / Official sources:** [深圳市民政局：2026年养老服务消费补贴](https://mzj.sz.gov.cn/gkmlpt/content/12/12614/post_12614356.html) · [深圳市民政局：养老服务消费补贴申请流程](https://mzj.sz.gov.cn/szsmzjwzgkml/szsmzjwzgkml/ywzsk/shgz/content/post_13065772.html)
