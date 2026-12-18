@@ -1,0 +1,28 @@
+# 陕西卒中资源：榆林、延安、汉中 / Shaanxi stroke evidence: Yulin, Yan'an, Hanzhong
+
+核查日期 / Checked 2026-12-18. 本批核查陕西三个设区市；[省年鉴](https://dfz.shaanxi.gov.cn/zslm/fzzlk/sxnj/202508/P020250822375845378471.pdf#page=55) 的十个设区市用于确定范围，并非卒中名录。This audit covers three of the ten prefecture-level cities listed in the provincial yearbook; it does not establish province-wide coverage. A hospital report, training notice, or research affiliation is not proof of current designation, appointments, or live capacity. Mainland emergency: call 120 for suspected stroke; this ledger is not a dispatch tool.
+
+## 榆林 / Yulin (陕西 / Shaanxi)
+
+- **卒中与康复 / Stroke and rehabilitation:** [西安交通大学第一附属医院榆林医院脑科医院](https://www.ylsdeyy.com/Phone/SpecializedHospitalDetail.aspx?id=FFC5C7F3-379E-4CE4-9DBC-2097F32D04D1&mid=3BE047AF-DD3F-4AA0-854D-3DBA4D92111D) 自述高级和综合卒中中心称号；待核发证名单和日期。另一个机构[榆林市第一医院](https://www.ylsdyyy.com/wmedicalyl.php/news-show-id-3244-cid-8.html) 于2026-01-12发布卒中早期康复质改案例。 / The Xi'an Jiaotong University First Affiliated Hospital Yulin Hospital describes advanced and comprehensive stroke-center designations; issuer and effective dates remain unverified. The distinct First Hospital of Yulin documented a stroke early-rehabilitation quality-improvement project; it is not proof of outpatient intake or available therapy disciplines.
+- **培养 / Training:** [榆林市第一医院2026年住培第二志愿公告](https://www.ylsdyyy.com/wpublic.php/news-show-cid-8-id-3447.html)；该轮技能测试为7月24日，非当前开放。继续核对下一年住培和康复治疗专业培训。 / The First Hospital published a 2026 second-round residency notice with a July 24 skills test. Historical; check next cycle and separately verify rehabilitation-therapy training.
+- **研究 / Research:** [Yao Xue、Yumei Chai，2025](https://e-century.us/files/ajtr/17/3/ajtr0161401.pdf#page=1)，榆林市第一医院神经内科，单中心回顾性研究。 / First Hospital neurology single-center retrospective research, not a clinical recommendation or a citywide measure.
+- **数据及下一步 / Data and next check:** 未核实全市发病率、患病率或死亡率。查榆林疾控卒中监测表、发证方的具名名单，以及分院区语言、吞咽和作业治疗路径。 / No citywide incidence, prevalence or mortality verified. Check city CDC surveillance, issuer-level roster and campus-specific speech, swallowing and OT pathways.
+
+## 延安 / Yan'an
+
+- **卒中与康复 / Stroke and rehabilitation:** [陕西省卫健委公开的延安大学附属医院2025年单位预算](https://sxwjw.shaanxi.gov.cn/zfxxgk/fdzdgknr/ysjs/202503/P020250311646071498333.pdf#page=3) 列有国家级卒中中心及国家级住培基地；不等同于发证名单。[陕西省康复医学会](https://sxskfyxh.com/wapNewsView.asp?ID=517) 记录院方康复医学科2025-08-16至17日举行卒中偏瘫手功能继续教育。 / A 2025 hospital budget hosted by the provincial health commission reports a national stroke center and residency base; that is not a designation roster. The provincial rehabilitation society documents an August 2025 hand-rehabilitation course for professionals, not public enrollment or outpatient availability.
+- **培养 / Training:** [延安大学延安医学院神经病学2024版培养方案](https://yxy.yau.edu.cn/info/1038/31141.htm) 记录附属医院神经内科的教学和卒中联盟工作；非招生公告或执业许可。 / Yan'an University’s 2024 neurology curriculum documents clinical training and stroke network roles; it is not an admissions notice or professional license.
+- **研究 / Research:** [Lei Yang 等，2026](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1965187/full)，延安大学附属医院单中心重症缺血性卒中队列，外部验证尚需开展。 / Single-center severe ischemic stroke cohort. Findings are not population rates; external validation is needed.
+- **数据及下一步 / Data and next check:** 未核实全市卒中发病率、患病率或死亡率。查延安疾控分年度卒中监测、发证名单及康复亚专业转介条件；不要把咸阳的同名关联医院混入。 / Check city surveillance, issuer designation and specialty referral terms. Do not conflate the Yan'an site with the separately located Xianyang hospital.
+
+## 汉中 / Hanzhong
+
+- **卒中与康复 / Stroke and rehabilitation:** [汉中市中心医院2023年度报告](https://www.sxbb.gov.cn/site-sxdjgl/yearlyReport_view/254061) 记载高级卒中中心上报141例溶栓病例；这是该院业务量，非全市卒中发病数或当前认证。[康复医学科作者2024年综述](https://www.hanspub.org/journal/paperinformation?paperID=102674) 证实机构研究归属，不证实具体疗法或门诊名额。 / The hospital's 2023 report records 141 thrombolysis cases reported by its advanced center; not city incidence or current issuer certification. A 2024 review by rehabilitation department authors establishes affiliation, not specific treatments or intake.
+- **培养与研究 / Training and research:** 同一年度报告记录2023年招收51名住培人员，非当前名额；[2025年柴昌、王衡等论文](https://zhnxgbzz.cma-cmc.com.cn/CN/abstract/abstract42250.shtml) 记录汉中市中心医院神经内科原始研究。 / The annual report documents 51 residency entrants in 2023, not current slots. The 2025 paper identifies Chang Chai, Heng Wang and colleagues with the hospital's neurology department. No local degree or stroke-specific training enrollment verified.
+- **县域网络及数据 / County network and data:** [汉中市政府2026年工作报道](https://www.hanzhong.gov.cn/hzszf/xwzx/bmdt/202612/85631d608b76480589dea590e8eeb82c.shtml) 报告县级综合医院五类急救中心覆盖，以及全市家庭病床试点累计517张、6,848人次。没有具名卒中名单；家庭病床数字并非卒中专属，亦非当前空床。 / The 2026 city report documents aggregate county-level emergency-center coverage and a general home-bed pilot (517 beds established, 6,848 service encounters cumulatively). It does not identify each stroke center, report unique stroke patients or establish current availability or eligibility.
+- **下一步 / Next check:** 未核实可比较的市级卒中率。查汉中市卫健委具名县域名单、疾控居民分母、家庭病床承办机构及康复分科转介。 / Obtain a named municipal roster, resident denominators and public provider/referral criteria for home-bed and specialty rehab services.
+
+## 待核查 / Remaining coverage
+
+西安、宝鸡、咸阳、铜川、渭南、安康、商洛列入后续核查，不代表这些地区没有资源。 / The next prefecture passes are Xi'an, Baoji, Xianyang, Tongchuan, Weinan, Ankang and Shangluo. Keep Yangling and cross-boundary campuses as separate source scopes when notices do so. This batch changes the evidence ledger only: no additions to machine-readable provider, source or incidence counts until provenance and exact geography can be reconciled.
