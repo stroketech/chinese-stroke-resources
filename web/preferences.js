@@ -52,46 +52,74 @@
     const sorted = order(initial, profile);
     if (sorted.some(({el}, i) => grid.children[i] !== el)) {
       // Reorder the real nodes, not their CSS order: keyboard and screen reader order agree.
+      const focus = grid.contains(document.activeElement) ? document.activeElement : null;
       const fragment = document.createDocumentFragment();
       for (const {el} of sorted) fragment.append(el);
       grid.append(fragment);
+      if (focus && document.activeElement !== focus) focus.focus({preventScroll: true});
     }
   }
-  const local = read("localStorage"), tab = read("sessionStorage");
-  const saved = safeProfile(tab ?? local, options);
-  role.value = saved.role;
-  province.value = saved.province;
-  remember.checked = Boolean(!tab && local && (saved.role || saved.province));
-  function show(message = "") {
-    const active = Boolean(role.value || province.value);
-    if (indicator) indicator.hidden = !active;
-    arrange(safeProfile({role:role.value, province:province.value}, options));
-    status.textContent = [message, active ? status.dataset.ranked : ""].filter(Boolean).join(" ");
+  const initialTab = safeProfile(read("sessionStorage"), options);
+  const active = profile => Boolean(profile.role || profile.province);
+  let mode = active(initialTab) ? "tab" : "browser";
+  let applied = mode === "tab" ? initialTab : safeProfile(read("localStorage"), options);
+  function fillForm() {
+    role.value = applied.role;
+    province.value = applied.province;
+    remember.checked = mode === "browser" && active(applied);
   }
+  function show(message = "") {
+    if (indicator) indicator.hidden = !active(applied);
+    arrange(applied);
+    status.textContent = [message, active(applied) ? status.dataset.ranked : ""].filter(Boolean).join(" ");
+  }
+  function refreshRemembered() {
+    if (mode !== "browser") return;
+    const next = safeProfile(read("localStorage"), options);
+    if (next.role === applied.role && next.province === applied.province) return;
+    applied = next;
+    if (!panel.open) fillForm();
+    show();
+  }
+  window.addEventListener("storage", event => {
+    if (event.key !== KEY && event.key !== null) return;
+    try {if (event.storageArea === window.localStorage) refreshRemembered();}
+    catch { /* Storage restrictions must not affect browsing. */ }
+  });
+  window.addEventListener("pageshow", event => {
+    if (event.persisted) refreshRemembered();
+  });
+  panel.addEventListener("toggle", () => {if (!panel.open) fillForm();});
   panel.hidden = false;
+  fillForm();
   show();
   function closePanel() {
     panel.open = false;
+    fillForm();
     panel.querySelector("summary").focus();
   }
   function reset() {
     const tabCleared = write("sessionStorage", null);
     const deviceCleared = write("localStorage", null);
-    role.value = province.value = "";
-    remember.checked = false;
-    show(tabCleared && deviceCleared ? panel.dataset.cleared : panel.dataset.memory);
+    applied = {role:"",province:""};
+    mode = tabCleared && deviceCleared ? "browser" : "memory";
+    show(mode === "browser" ? panel.dataset.cleared : panel.dataset.partialClear);
     closePanel();
   }
   form.addEventListener("submit", event => {
     event.preventDefault();
     const prefs = safeProfile({role: role.value, province: province.value}, options);
-    if (!prefs.role && !prefs.province) return reset();
+    if (!active(prefs)) return reset();
     const keep = remember.checked;
-    let persisted = write("localStorage", keep ? prefs : null);
-    const session = write("sessionStorage", keep && persisted ? null : prefs);
-    const mode = keep && persisted && session ? panel.dataset.device
-      : session && (keep || persisted) ? panel.dataset.tab : panel.dataset.memory;
-    show(panel.dataset.saved + ". " + mode + ".");
+    const deviceOk = write("localStorage", keep ? prefs : null);
+    const tabOk = write("sessionStorage", keep && deviceOk ? null : prefs);
+    applied = prefs;
+    mode = keep && deviceOk ? "browser" : tabOk ? "tab" : "memory";
+    const stored = mode === "browser" ? panel.dataset.device
+      : mode === "tab" ? panel.dataset.tab : panel.dataset.memory;
+    const warning = mode === "browser" && !tabOk ? panel.dataset.partialTab
+      : !deviceOk ? panel.dataset.partialDevice : "";
+    show([panel.dataset.saved + ".", stored + ".", warning].filter(Boolean).join(" "));
     closePanel();
   });
   clear.addEventListener("click", reset);

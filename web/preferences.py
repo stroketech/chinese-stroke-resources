@@ -24,6 +24,9 @@ def controls(lang, province=None):
       data-saved="{t("已应用偏好", "Preferences applied")}" data-cleared="{t("已清除偏好", "Preferences cleared")}"
       data-device="{t("已保存在此浏览器", "Saved in this browser")}"
       data-tab="{t("仅在当前标签页使用", "Applies in this tab only")}"
+      data-partial-tab="{t("未能清除此标签页之前的临时偏好；重新加载后可能恢复旧设置。", "An earlier tab-only choice could not be removed and may return on reload.")}"
+      data-partial-device="{t("无法更新浏览器保存的偏好；之前保存的选择可能仍然存在。", "Browser-saved choices could not be updated; older saved choices may remain.")}"
+      data-partial-clear="{t("已清除本页偏好，但浏览器未能清除所有保存的选择。", "Cleared on this page, but the browser could not remove all saved choices.")}"
       data-memory="{t("浏览器未允许保存，仅在本页使用", "Storage unavailable; applies on this page only")}">
     <summary>{t("浏览偏好", "Browse preferences")} <span id="pref-active" hidden>{t("已启用", "On")}</span></summary>
     <form class="pref-panel" aria-describedby="pref-privacy">
