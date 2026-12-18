@@ -1,0 +1,32 @@
+# 陕西卒中证据：西安、咸阳、渭南、安康 / Shaanxi stroke evidence: Xi’an, Xianyang, Weinan and Ankang
+
+**核查日期 / Checked:** 2026-12-18 (UTC). **疑似卒中，中国大陆立即拨打 120 / For suspected stroke in mainland China, call 120.** 本页是有日期的证据台账，不是实时转运、接诊、床位或认证名录。 / This dated evidence ledger is not a live dispatch, intake, bed or certification roster.
+
+[陕西省统计年鉴行政区划表 / Provincial statistical yearbook’s administrative divisions](https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/P020250516620900205578.pdf#page=29) defines the ten-city audit frame. 杨凌、西咸新区不另算作地级市。 / Yangling and Xixian New Area are not counted as additional prefecture-level cities. No verified current citywide stroke-only incidence, prevalence or mortality rate was found for any of the four cities in this pass. 缺项表示本轮未核实，不代表不存在。 / A gap means not verified this pass, not absent.
+
+## 西安 / Xi’an · CN-SN-610100
+
+- **急性服务 / Acute-care evidence:** [国家项目平台：西安市第三医院 / National program facility profile](https://csp.ncmi.cn/WebManage/StrokeRecognition/ZFSBUUDetailWeb?uuCode=02377_2_20) describes the hospital and its stroke focus; this profile is not a current certification record or a complete city roster. [西安医学院第三附属医院急诊 / Xi’an Medical University Third Affiliated Hospital emergency department](https://www.xy3fy.com/Department/19.html) separately lists a stroke consultation room; department listing only.
+- **康复与教育 / Rehab and education:** [西安交大一附院康复医学科 / Xi’an Jiaotong University First Affiliated Hospital rehabilitation department](https://www.dyyy.xjtu.edu.cn/gzbsy/ksdh/nkxt/kfyxk.htm) identifies 大兴善寺院区 (Daxingshansi campus) with a neurorehab ward and speech, swallowing and cognition services; the page also describes a clinical rehabilitation graduate training pathway. 校址、招生、转诊及接诊须分别核实。 / The description is not a live intake or admissions notice.
+- **研究 / Research:** [西安交大陈新林研究项目 / Xinlin Chen’s university project list](https://faculty.xjtu.edu.cn/chenxl/zh_CN/zdylm/996989/list/index.htm) records a 2022–2025 basic-science project on neurogenesis after cerebral ischemic injury; project listing, not clinical efficacy evidence.
+- **数据 / Data:** [2022年原始论文 / 2022 original study](https://www.sciengine.com/doi/pdf/123AB542E7D54616BFBFCCA21C3A468A#page=1) reports 78 early stroke-related deaths among 2,340 adult acute ischemic stroke inpatients enrolled at four Xi’an hospitals in 2015 (3.3%; 90-day follow-up). 这是历史住院队列结果，不是全市人群死亡率。 / Historical hospital cohort, not citywide population mortality; the paper’s text is inconsistent on hospital tier, so the tier is omitted.
+- **待核实 / Next:** 查最新具名急救地图附件、康复转诊和市疾控卒中监测。 / Seek the current named map annex, current rehab referral routes, and a city CDC population series.
+
+## 咸阳 / Xianyang · CN-SN-610400
+
+- **急性服务 / Acute-care evidence:** [延安大学历史授牌公告 / Yan’an University’s dated award notice](https://www.yau.edu.cn/info/1118/26518.htm) records an advanced stroke-center designation for 延安大学咸阳医院 (Yan’an University Xianyang Hospital). [医院卒中中心页面 / Hospital’s stroke center page](https://www.20jyy.com/show.asp?id=521) documents the multidisciplinary service structure. Both are evidence about one hospital, not present-day certification or a municipal roster.
+- **康复与教育 / Rehab and education:** [医院院区介绍 / Hospital campus profile](https://www.20jyy.com/list.asp?pid=2) lists PT, OT, swallowing and speech services. The university’s award notice identifies a teaching and residency relationship, not an open intake or a therapist credential. [2019年言语公益义诊 / 2019 speech-language outreach](https://www.20jyy.com/show.asp?id=3810) is historical, not a recurring peer group or a current clinic schedule.
+- **研究与数据 / Research and data:** 同一大学公告提及脑血管病研究所；尚未以原始论文核实本地具名研究者，也未核实全市卒中率。 / The university notice identifies a cerebrovascular research institute. No named investigator linked to an original study or citywide stroke rate was verified this pass.
+- **待核实 / Next:** 查市卫健委急救地图具名附表、近期住培和医院研究所原始论文。 / Check the city health commission’s map annex, recent residency notices, and the institute’s original studies.
+
+## 渭南 / Weinan · CN-SN-610500
+
+- **医院与康复 / Hospital and rehab evidence:** [延安大学：渭南市中心医院联合培养基地 / Yan’an University’s Weinan Central Hospital training-site notice](https://yau.edu.cn/info/1118/377637.htm) confirms the June 2026 academic affiliation, not stroke-center status. [渭北中心医院2018年招聘公告 / Archived Weibei Central Hospital recruitment notice](https://yxy.yau.edu.cn/info/1003/1224.htm) lists a general rehab center in Dali County at that time. 两家医院不是同一机构；县域历史线索不等于目前可获得的卒中康复。 / These are distinct institutions, and the county lead is not proof of current stroke rehab.
+- **教育与研究 / Education and research:** [西安翻译学院：渭南市第二医院教学合作 / Xi’an Fanyi University’s Weinan Second Hospital teaching agreement](https://www.xafy.edu.cn/info/1090/225861.htm) is a dated nursing/rehabilitation academic partnership, not a posted enrollment or licensure pathway. Named stroke investigator with original paper not verified. 尚未核实有卒中原始论文支撑的具名研究者。
+- **数据与待核实 / Data and next:** 未核实当前具名卒中中心名录、医院卒中康复服务或全市卒中率。 / No current named stroke-center roster, hospital stroke-rehab modalities or citywide rate verified. Check the provincial certification issuer, hospital department pages and Weinan CDC.
+
+## 安康 / Ankang · CN-SN-610900
+
+- **急性服务 / Acute-care evidence:** [安康市中心医院2025年单位预算说明 / Ankang Central Hospital’s 2025 budget disclosure](https://wjw.ankang.gov.cn/UploadFiles/akjyhfj26/file/20250327/20250327095147_9412.pdf#page=3) records an advanced stroke center at hospital-system level. 不可推断各院区分别授牌或实时具备同样能力。 / Do not assign that designation or presumed capability to every campus.
+- **康复与教育 / Rehab and education:** [安康市高新医院康复医学科 / Ankang High-Tech Hospital rehab department](https://aksgxyy.com/departmentInfo/24) separately describes its own physical, occupational, speech, cognitive and swallowing rehabilitation services; appointment and stroke-specific referral not verified. [安康学院医学院实习记录 / Ankang University Medical School placement notice](https://yxy.aku.edu.cn/info/1108/5027.htm) documents supervised orientation for its rehabilitation-therapy students at Ankang Central Hospital, not a public training intake or certification.
+- **数据与待核实 / Data and next:** [市政府康养规划 / Municipal healthy-aging plan](https://www.ankang.gov.cn/UploadFiles/file/20251231/20251231150434_6419.pdf#page=5) sets 2027 rehabilitation development goals, not delivered sites or service counts. 当前具名卒中中心清单、具名研究者与原始论文、市级卒中率仍待核实。 / Seek the latest named certification roster, a local researcher linked to an original study, and a city CDC stroke-specific denominator.
