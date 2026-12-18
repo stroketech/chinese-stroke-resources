@@ -67,6 +67,35 @@ For each city, distinguish acute hospitals and stroke designation from actual re
 
 ## 广西 / Guangxi
 
+### 广西四市补充核查 / Guangxi four-city follow-up
+
+**核查日期 / Checked: 2026-12-18.** 四个地级市；补录四家机构的历史或项目证据。不是完整名录、能力排名或急救导航。 / Four prefecture-level cities and four named facilities with dated or program evidence. This is not a complete roster, a ranking or an emergency routing tool. Compare the [post-discharge audit](guangxi-post-discharge-gaps.md).
+
+#### 钦州 / Qinzhou
+- **医院 / Hospitals:** [国家临床研究中心2022年资料](https://www.ncrcnd.org.cn/2022nian11yue/2022/1209/1475.html) records Qinzhou First People’s Hospital’s historical advanced-center status, not current certification. The [Qinzhou Second program profile](https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=01409) lists a screening/prevention base; date not verified. Its [existing historical city-network report](https://www.hbbfyfy.com/index.php?s=/Mobile/Show/index/cid/27/id/2704.html) does not establish current referral.
+- **康复与职业 / Rehab and training:** 出院康复接诊、语言支持和县域转诊待核；第一医院为广西医科大学第十临床医学院的历史教学线索，不等于招生。 / Post-acute access, language support and county referral unverified. The 2022 source identifies a Guangxi Medical University teaching affiliation, not a recruitment notice.
+- **研究与统计 / Research and statistics:** 同一资料记录项目合作，非结果论文；未核实全市卒中指标。 / The 2022 item documents a collaboration, not its outcomes. No comparable citywide stroke measure verified.
+- **下一步 / Next check:** 核实钦州市发证名单，并查灵山和浦北的有日期机构及转诊资料。 / Seek the issuer roster and dated Lingshan and Pubei facility/referral documentation.
+
+#### 防城港 / Fangchenggang
+- **医院 / Hospitals:** [全国卒中急救地图](https://ditu.chinasdc.cn/) lists Fangchenggang as a city selector; the Qinzhou 2022 source describes cross-city scope. 两者都没有在本次核查中给出具名本地名单。 / Neither establishes local named membership in this audit.
+- **康复与职业 / Rehab and training:** 未核实卒中专病康复接诊、县域转诊和职业培训。未将引流聚合页面当作机构证据。 / Stroke-specific rehab access, county referral and training remain unverified. Aggregator listings were excluded.
+- **研究与统计 / Research and statistics:** 未核实本地卒中原始研究及全市分母明确的指标。 / No original local study or denominator-defined citywide measure verified in this pass.
+- **下一步 / Next check:** 查市卫健委或发证机构公布的设施名单，并分别查上思、东兴及各区康复科资料。 / Seek a dated issuer roster, then official rehab documents for Shangsi, Dongxing and city districts.
+
+#### 河池 / Hechi
+- **医院 / Hospitals:** [河池市人民医院2026年公告](https://www.hchos.cn/info/1081/95561.htm) and [市第三人民医院2025年公告](https://www.hc3yy.com/news/newsylzx/1347.html) describe Guangxi tertiary stroke-center awards in different rounds. 两家各计一次；发证全名单、当前能力与院区分工待核。 / Count each facility once; issuer roster, live capacity and campus scope are unverified.
+- **康复 / Rehab:** [市人民医院康复医学科](https://www.hchos.cn/ksdh1/qtlcks/kfyxk/ksjs.htm) and [市第三人民医院成人神经康复](https://hc3yy.com/department/kfuyxkksjj/252.html) document clinical services. 有科室不等于能预约、能转诊或医保支付。 / Listings do not promise appointments, referral acceptance or reimbursement.
+- **职业与研究 / Training and research:** [市人民医院住培](https://www.hchos.cn/info/2321/91811.htm) documents a training base, not an opening or licensure. The [national research center’s hospital project](https://console.ncrcnd.org.cn/2023nian12yue/2024/0227/1681.html) is research-network activity, not outcomes; a named team with a matching original study remains to be verified. No comparable citywide stroke measure verified. / 项目不等于研究结果，具名原始研究和全市指标待核。
+- **下一步 / Next check:** 核对自治区发证名单，并查宜州、南丹、都安正式服务和县域转诊说明。 / Reconcile the Guangxi issuer roster, then verify county/district pathways for Yizhou, Nandan and Du’an.
+
+#### 来宾 / Laibin
+- **医院 / Hospitals:** [国家临床研究中心2022年资料](https://ncrcnd.org.cn/2022nian8yue/2022/0913/1436.html) describes Laibin People’s Hospital’s neurology department and research network project. 只计具名项目证据，不计卒中中心授牌。 / Count named program evidence only, not a center designation.
+- **康复与职业 / Rehab and training:** [医院康复科人员名录](https://www.lbsrmyy.com/h-col-277.html) confirms the department, not a stroke clinic, speech/swallowing access, open training or appointments. / 卒中服务范围、职业培训及转诊仍待核。
+- **研究与统计 / Research and statistics:** 项目参与不等于结果；未核实具名论文、全市发病率、患病率或死亡率。 / Project involvement is not results; no named original study or comparable city incidence, prevalence or mortality verified.
+- **下一步 / Next check:** 查市卫健委公开转运或中心名单，以及武宣、象州、忻城等县的院方康复说明和本地训练。 / Seek an issuer or EMS roster and first-party rehab/training sources for counties including Wuxuan, Xiangzhou and Xincheng.
+
+
 ### 南宁 / Nanning
 - **卒中与康复 / Stroke and rehab:** 广西医科大学第一附属医院 [神经内科与卒中质控 / neurology and stroke quality control](https://www.gxmuyfy.cn/departNk/departsjnk.html) and [康复科与临床教学 / rehabilitation and clinical teaching](https://www.gxmuyfy.cn/departQtlcks/kfyxkksjs/7354.html); [马山县人民医院 / Mashan County People’s Hospital](https://www.gxmuyfy.cn/news/newsksdt/30549.html) is within Nanning and is a dated on-site assessment, not a second city or a live designation.
 - **职业与研究 / Career and research:** University hospital reports undergraduate/postgraduate clinical teaching. [秦超 / Chao Qin](https://xnjz.gxmuyfy.cn/author/%E7%A7%A6%E8%B6%85/) lists ischemic neuroprotection and endovascular work.
