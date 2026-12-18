@@ -31,7 +31,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 贵州 / Guizhou | 2 | Dated secondary and tertiary assessments; current roster needed |
 | 云南 / Yunnan | 0 | 待查 / Not yet verified in this batch |
 | 西藏 / Tibet | 0 | 待查 / Not yet verified in this batch |
-| 陕西 / Shaanxi | 0 | 待查 / Not yet verified in this batch |
+| 陕西 / Shaanxi | 0 | [西安、咸阳、渭南、安康：首轮城市证据 / Xi’an, Xianyang, Weinan and Ankang: first-pass city evidence](shaanxi-city-evidence-xian-xianyang-weinan-ankang.md); 仅文档，无新增已核实名录条目 / Documentation only; no new verified roster records |
 | 甘肃 / Gansu | 0 | 待查 / Not yet verified in this batch |
 | 青海 / Qinghai | 0 | 待查 / Not yet verified in this batch |
 | 宁夏 / Ningxia | 0 | 待查 / Not yet verified in this batch |
