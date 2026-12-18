@@ -39,3 +39,11 @@ The directory uses the official [Stroke Technology brain mark](https://www.strok
 
 ## Deployment handoff
 See [Vercel setup and launch checks](DEPLOY.md). The generated site is ready for the project owner to deploy from main. Indexing requires an explicit production setting; previews remain crawl-blocked.
+
+## 浏览偏好 / Browser-only browse preferences
+
+The bilingual navbar on the source and organization lists offers an optional browsing role and one of 31 explicit mainland regions. Selecting both moves exact region matches first, then orders by catalog topic within that region. Broader and nationwide entries remain visible. Search and explicit filters still decide what is shown; clearing preferences restores the default order without clearing search. This is browsing order, not a clinic ranking, triage, a referral, or eligibility advice.
+
+No sign-in, IP lookup, browser geolocation, cookies, telemetry, or request is needed. On a province page, the user can choose that page’s region instead of selecting it manually. Preferences stay in the current tab by default (including reload); the optional Remember toggle uses browser local storage. Clear preferences removes both. Do not remember settings on a shared device. Clicking an explicit regional page link is ordinary navigation, not transmission of the saved profile. Browsing without JavaScript is unchanged.
+
+`node --test web/test_preferences.js` exercises ordering, fallback and stored-value validation. The browser journey in `web/qa/preferences.cjs` checks application, persistence, filters, storage-disabled and no-JavaScript browsing.

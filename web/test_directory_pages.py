@@ -47,7 +47,9 @@ class DirectoryPages(unittest.TestCase):
 
     def test_schema_does_not_turn_title_into_a_script_end(self):
         doc = shell("en", "</script><not-data>", "", listing=True)
-        self.assertEqual(doc.count("</script>"), 3)
+        self.assertEqual(doc.count("</script>"), 4)
+        self.assertNotIn("<not-data>", doc)
+        self.assertIn('src="/assets/preferences.js"', doc)
         self.assertEqual(self.schema(doc)["name"], "</script><not-data>")
 
 

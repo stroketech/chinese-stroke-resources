@@ -2,10 +2,11 @@
 from site_brand import BRAND_STYLE, socials_and_products
 import csv
 import json
+import preferences
 import re
 from html import escape as e
 from urllib.parse import urlsplit
-from geography import PROVINCES
+from geography import NATIONAL, PROVINCES
 
 DOMAIN = "https://china.stroke.tools"
 KINDS = {
@@ -202,7 +203,7 @@ def shell(lang, title, body, suffix="", indexable=False, listing=False, source=N
     en = lang == "en"
     t = lambda zh, eng: eng if en else zh
     home = "/en/" if en else "/"
-    scripts = '<script src="/assets/search.js" defer></script><script src="/assets/organizations.js" defer></script>' if listing else ""
+    scripts = '<script src="/assets/search.js" defer></script><script src="/assets/organizations.js" defer></script>' + preferences.ASSET if listing else ""
     robots = "" if indexable else '<meta name="robots" content="noindex,follow">'
     desc = t("卒中机构、项目和服务的公开来源与适用范围。", "Public sources and scope of stroke-related organizations, programs and services.")
     if source:
@@ -228,7 +229,7 @@ def shell(lang, title, body, suffix="", indexable=False, listing=False, source=N
 <body><a class="skip" href="#main">{t('跳到内容','Skip to content')}</a>
 <header><div class="shell bar"><a class="brand" href="{home}"><span class="brand-mark"><img width="36" height="36" src="/assets/stroke-technology-icon.png" alt=""></span>Stroke Technology</a>
 <nav aria-label="{t('导航','Navigation')}"><a href="{home}">{t('资源库','Resource library')}</a><a href="{route(lang)}">{t('机构与公益','Directory')}</a>
-<a lang="{t('en','zh-CN')}" href="{route(t('en','zh'),suffix)}">{t('English','中文')}</a></nav></div></header>
+<a lang="{t('en','zh-CN')}" href="{route(t('en','zh'),suffix)}">{t('English','中文')}</a>{preferences.controls(lang) if listing else ''}</nav></div></header>
 <aside class="emergency"><div class="shell"><strong>{t('疑似卒中：中国大陆立即拨打 120。','Suspected stroke in mainland China: call 120 immediately.')}</strong> {t('即使症状缓解，也要立即求助。','Even if symptoms improve.')}</div></aside>
 <main class="shell org-page" id="main">{body}</main><footer class="shell">{t('项目收录不代表转介、临床认可或资格。','Listing does not imply referral, clinical endorsement or eligibility.')}{socials_and_products(lang)}</footer></body></html>"""
 
@@ -295,7 +296,9 @@ def listing(records, lang):
         dest = route(lang,row["id"]+"/")
         site = urlsplit(row["url"]).hostname or ""
         labels = "".join(f'<span class="tag">{e(facet_label(tag, i))}</span>' for tag in d["services"][:3])
-        cards.append(f"""<article class="source org-record" {" ".join(attrs)} data-search="{e(search,quote=True)}">
+        cards.append(f"""<article class="source org-record" {" ".join(attrs)} data-search="{e(search,quote=True)}"
+data-pref-category="{e(row['category'])}" data-pref-provinces="{e(' '.join(d['provinces']))}"
+data-pref-national="{int(row["jurisdiction"] in NATIONAL)}">
 <p class="org-meta">{TYPES[d["record_type"]][i]} · {KINDS[d["kind"]][i]} · {e(area)}</p>
 <h2><a href="{dest}">{e(label)}</a></h2><p class="org-status">{STATUSES[d['status']][i]}</p>
 <p>{e(row["scope_note"])}</p><div class="org-tags">{labels}</div>
@@ -337,7 +340,7 @@ def listing(records, lang):
 {select("disability",t("功能障碍","Impairment"),known("disabilities"))}</div></details>
 <div class="org-chips" id="org-chips" data-remove="{t('移除筛选：','Remove filter:')}" hidden></div>
 </div>
-<p data-results="{e(results_pattern)}" id="org-count" role="status" aria-atomic="true">{len(records)} {t('条目录记录','directory records')}</p>
+{preferences.status(lang)}<p data-results="{e(results_pattern)}" id="org-count" role="status" aria-atomic="true">{len(records)} {t('条目录记录','directory records')}</p>
 <div id="org-empty" class="org-note" hidden><p><strong>{t("没有匹配的目录记录","No matching directory records")}</strong></p><p>{t("可尝试其他关键词、省份或服务类别。没有记录不表示没有服务。","Try another keyword, province or service. Unlisted does not mean unavailable.")}</p><button type="button" id="org-empty-reset">{t("清除筛选","Clear filters")}</button></div>
 <div class="source-grid">{"".join(cards)}</div>
 <details class="org-coverage"><summary>{t('31 个省级地区收录情况','Directory coverage in 31 areas')}</summary>
