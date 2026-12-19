@@ -13,9 +13,10 @@ import contribute
 import lite
 import next_steps
 import benefits_page
-from geography import PROVINCES, province_ids, read_ledger, export
+from geography import NATIONAL, PROVINCES, province_ids, read_ledger, export
 import builders
 import organizations
+import preferences
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "web" / "dist"
@@ -77,7 +78,7 @@ def source_card(row, lang):
     alternate = row["title_zh" if i else "title_en"]
     issue = contribute.correction(row, DOMAIN + loc(lang) + "#" + row["id"])
     region_terms = " ".join(" ".join(PROVINCES[key]) for key in province_ids(row))
-    return f'''<article class="source" id="{esc(row["id"])}" data-category="{esc(row["category"])}" data-query="{esc(" ".join(str(row[k]) for k in ("id","title_zh","title_en","jurisdiction","evidence_type","scope_note")) + " " + region_terms)}">
+    return f'''<article class="source" id="{esc(row["id"])}" data-category="{esc(row["category"])}" data-pref-category="{esc(row["category"])}" data-pref-provinces="{esc(" ".join(province_ids(row)))}" data-pref-national="{int(row["jurisdiction"] in NATIONAL)}" data-query="{esc(" ".join(str(row[k]) for k in ("id","title_zh","title_en","jurisdiction","evidence_type","scope_note")) + " " + region_terms)}">
     <div class="source-top"><span class="tag">{esc(CATS[row["category"]][i])}</span><span>{esc(row["jurisdiction"])}</span></div>
     <h3>{esc(title)}</h3><p class="alt-title">{esc(alternate)}</p>
     <p class="scope">{esc(row["scope_note"])}</p>
@@ -121,9 +122,9 @@ def render(rows, lang, category=None, province=None, ledger=None):
     return f'''<!doctype html><html lang="{"en" if en else "zh-CN"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
     <link rel="canonical" href="{DOMAIN}{loc(lang,suffix)}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}{loc("zh",suffix)}"><link rel="alternate" hreflang="en" href="{DOMAIN}{loc("en",suffix)}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{loc("zh",suffix)}">{'<meta name="robots" content="noindex,follow">' if province or (category and len(rows)<3) else ""}
     {page_metadata(lang,title,desc,DOMAIN+loc(lang,suffix),collection=True)}{BRAND_STYLE}
-    <meta name="theme-color" content="#0e3134"><link rel="icon" type="image/png" href="/assets/stroke-technology-icon.png"><link rel="apple-touch-icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/search.js" defer></script></head><body>
+    <meta name="theme-color" content="#0e3134"><link rel="icon" type="image/png" href="/assets/stroke-technology-icon.png"><link rel="apple-touch-icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/search.js" defer></script>{preferences.ASSET}</head><body>
     <a class="skip" href="#main">{tr(lang,"跳到内容","Skip to content")}</a>
-    <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
+    <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a>{preferences.controls(lang, province)}</nav></div></header>
     <aside class="emergency" aria-label="{tr(lang,"急救提醒","Emergency notice")}"><div class="shell"><strong>{tr(lang,"疑似卒中：在中国大陆立即拨打 120。","Suspected stroke in mainland China: call 120 immediately.")}</strong> {tr(lang,"即使症状缓解，也要立即求助。","Even if symptoms improve.")} <a href="https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml">{tr(lang,"官方科普","Official guidance")}</a></div></aside>
     <main id="main" class="shell">
     <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions">{f'<a class="primary" href="{loc(lang,next_steps.PATH)}">{tr(lang,"出院后下一步","After discharge: next steps")}</a>' if not province and not category else ""}<a class="{"secondary" if not province and not category else "primary"}" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a><a class="secondary" href="{loc(lang,'organizations/')}">{tr(lang,"机构与公益","Organizations")}</a><a class="secondary builder-link" href="{loc(lang,'builders/')}">{builder_label}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
@@ -133,7 +134,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     <section id="guides"><div class="section-heading"><h2>{tr(lang,"按主题浏览","Browse by topic")}</h2><p>{tr(lang,"指南在 GitHub 上阅读，保留草稿与审阅状态。","Read the original GitHub guides, including draft and review status.")}</p></div><div class="guide-grid">{guide_cards}</div></section>
     <section aria-label="{tr(lang,"资源分类","Resource categories")}"><div class="section-heading"><h2>{tr(lang,"资源分类","Resource categories")}</h2><p><a href="{loc(lang)}#resources">{tr(lang,"查看全部来源","View all sources")}</a></p></div><div class="guide-grid">{category_links}</div></section><section id="resources"><div class="section-heading"><h2>{tr(lang,"查找来源","Find sources")}</h2><p>{tr(lang,"目录仅供参考，不用于急救转诊、诊断或个体治疗。","Directory for reference only, not emergency routing, diagnosis or individual treatment.")}</p></div>
     <div class="filters" hidden><div><label for="query">{tr(lang,"搜索主题（不要输入个人信息）","Search topics (no personal details)")}</label><input id="query" type="search" autocomplete="off" maxlength="120" placeholder="{tr(lang,"例如：康复、深圳、失语","e.g. rehab, Shenzhen, aphasia")}"></div><div><label for="category">{tr(lang,"资源分类","Category")}</label><select id="category"><option value="">{tr(lang,"全部分类","All categories")}</option>{categories}</select></div><button id="reset" type="button">{tr(lang,"清除","Reset")}</button></div>
-    <p id="count" role="status" aria-live="polite" data-of="{tr(lang,"条匹配来源","matching sources")}">{len(rows)} {tr(lang,"条目录来源","catalog sources")}</p>
+    {preferences.status(lang)}<p id="count" role="status" aria-live="polite" data-of="{tr(lang,"条匹配来源","matching sources")}">{len(rows)} {tr(lang,"条目录来源","catalog sources")}</p>
     <p id="empty" hidden>{tr(lang,"未找到匹配来源。请选择更广泛的主题或提交缺失资源。","No matching sources. Broaden your query or propose a missing resource.")} <a href="#contribute">{tr(lang,"参与共建","Contribute")}</a> · <a href="{loc(lang,next_steps.PATH)}#no-local-results">{tr(lang,"没有本地结果怎么办","What to do without a local match")}</a></p>
     <noscript><p>{tr(lang,"无需 JavaScript 即可浏览所有来源。","All sources are available without JavaScript.")}</p></noscript>
     <div class="source-grid">{cards}</div>{f'<p>{tr(lang,"目前暂无明确归属的来源，请贡献可核实的地方公开资料。","No explicitly assigned sources yet. Help contribute verifiable public local references.")}</p>' if province and not rows else ""}<p><a href="/data/sources.json">{tr(lang,"下载来源 JSON（仅链接）","Download source JSON (link-only)")}</a></p></section>
@@ -158,7 +159,7 @@ def build():
             path = OUT / loc(lang, f"provinces/{province}/").strip("/") / "index.html"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(render(rows, lang, province=province, ledger=ledger), encoding="utf-8")
-    for file in ("style.css", "search.js", "site-brand.css"):
+    for file in ("style.css", "search.js", "preferences.js", "site-brand.css"):
         shutil.copyfile(ROOT / "web" / file, OUT / "assets" / file)
     shutil.copyfile(ROOT / "web" / "brand" / "stroke-technology-icon.png", OUT / "assets" / "stroke-technology-icon.png")
     (OUT / "data/sources.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
