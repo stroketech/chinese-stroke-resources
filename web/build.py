@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlencode
 from xml.sax.saxutils import escape as xml_escape
 import contribute
+import burden
 import lite
 import next_steps
 import benefits_page
@@ -123,7 +124,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     {page_metadata(lang,title,desc,DOMAIN+loc(lang,suffix),collection=True)}{BRAND_STYLE}
     <meta name="theme-color" content="#0e3134"><link rel="icon" type="image/png" href="/assets/stroke-technology-icon.png"><link rel="apple-touch-icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/search.js" defer></script></head><body>
     <a class="skip" href="#main">{tr(lang,"跳到内容","Skip to content")}</a>
-    <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
+    <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'data/')}">{tr(lang,"数据","Data")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
     <aside class="emergency" aria-label="{tr(lang,"急救提醒","Emergency notice")}"><div class="shell"><strong>{tr(lang,"疑似卒中：在中国大陆立即拨打 120。","Suspected stroke in mainland China: call 120 immediately.")}</strong> {tr(lang,"即使症状缓解，也要立即求助。","Even if symptoms improve.")} <a href="https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml">{tr(lang,"官方科普","Official guidance")}</a></div></aside>
     <main id="main" class="shell">
     <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions">{f'<a class="primary" href="{loc(lang,next_steps.PATH)}">{tr(lang,"出院后下一步","After discharge: next steps")}</a>' if not province and not category else ""}<a class="{"secondary" if not province and not category else "primary"}" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a><a class="secondary" href="{loc(lang,'organizations/')}">{tr(lang,"机构与公益","Organizations")}</a><a class="secondary builder-link" href="{loc(lang,'builders/')}">{builder_label}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
@@ -169,7 +170,8 @@ def build():
         page.write_text(contribute.render(lang), encoding="utf-8")
     (OUT / "data/public-resource-template.md").write_text(contribute.TEMPLATE, encoding="utf-8")
     lite.make_lite(OUT, rows, CATS)
-    urls = [DOMAIN + loc(lang,suffix) for lang in ("zh","en") for suffix in ("","contribute/")]
+    burden.build(OUT)
+    urls = [DOMAIN + loc(lang,suffix) for lang in ("zh","en") for suffix in ("","contribute/","data/")]
     urls += [DOMAIN + loc(lang, f"categories/{category}/") for lang in ("zh","en") for category in CATS if sum(row["category"] == category for row in rows) >= 3]
     benefits = json.loads((ROOT / "guides/benefits/local-pathways.json").read_text(encoding="utf-8"))
     urls += next_steps.build(OUT, rows, benefits["rows"])
