@@ -16,6 +16,8 @@ We are building plain-language resources in **Simplified Chinese and English**, 
 
 ## 新专题 / New topic directories
 
+- [中国七大区卒中负担与社区行动 / Seven-region stroke burden and local initiatives](research/regional-atlas/README.md)
+
 - [卒中照护岗位、资格和培训 / Stroke-care careers, credentials and training](careers/README.md)
 - [科普活动与参与方式 / Awareness campaigns and participation](awareness/README.md)
 - [地域缺口与点子板 / Local coverage gaps and ideas board](ideas/README.md)
