@@ -34,7 +34,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 陕西 / Shaanxi | 0 | [西安、咸阳、渭南、安康：首轮城市证据 / Xi’an, Xianyang, Weinan and Ankang: first-pass city evidence](shaanxi-city-evidence-xian-xianyang-weinan-ankang.md); 仅文档，无新增已核实名录条目 / Documentation only; no new verified roster records |
 | 甘肃 / Gansu | 0 | [兰州、天水、嘉峪关 / Lanzhou, Tianshui and Jiayuguan](gansu-city-evidence-lanzhou-tianshui-jiayuguan.md): 3/14 first-pass jurisdiction audits; documentation only |
 | 青海 / Qinghai | 0 | 待查 / Not yet verified in this batch |
-| 宁夏 / Ningxia | 0 | 待查 / Not yet verified in this batch |
+| 宁夏 / Ningxia | 0 | [石嘴山、吴忠 / Shizuishan and Wuzhong](ningxia-city-evidence-shizuishan-wuzhong.md): 2/5 first-pass city audits, documentation only |
 | 新疆 / Xinjiang | 0 | Audit separately from the Production and Construction Corps source |
 
 ## 构建规则 / Intake rules
