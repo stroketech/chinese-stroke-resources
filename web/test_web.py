@@ -36,6 +36,32 @@ class WebTests(unittest.TestCase):
             self.assertIn('hreflang="zh-CN"',markup)
             self.assertIn('hreflang="en"',markup)
             self.assertIn("120",markup)
+    def test_scan_first_directory(self):
+        for lang in ("zh", "en"):
+            for route in ({}, {"category": "rehab"}, {"province": "guangdong"},
+                          {"province": "guangdong", "rows": []}):
+                options = dict(route)
+                rows = options.pop("rows", self.rows)
+                document = build.render(rows, lang, **options)
+                markers = ('id="query"', 'class="directory-browse"', 'id="provinces"',
+                           'id="guides"', 'id="count"', 'id="empty"', 'class="source-grid"')
+                positions = [document.index(marker) for marker in markers]
+                self.assertEqual(positions, sorted(positions))
+                self.assertEqual(document.count('<details class="browse-disclosure"'), 3)
+                self.assertNotIn('<details class="browse-disclosure" open', document)
+                self.assertIn('href="#provinces"', document)
+                self.assertIn('href="#guides"', document)
+                self.assertIn('<noscript>', document)
+            for row in self.rows:
+                card = build.source_card(row, lang)
+                visible, details = card.split('<details class="source-details">')
+                self.assertIn('aria-hidden="true"', visible)
+                self.assertIn(build.esc(row["url"]), visible)
+                self.assertIn(build.esc(row["scope_note"]), visible)
+                self.assertNotIn('<time ', visible)
+                self.assertIn(f'<time datetime="{row["checked"]}">', details)
+                self.assertIn(f'href="#{row["id"]}"', details)
+
     def test_category_pages(self):
         sitemap = (build.OUT/"sitemap.xml").read_text()
         for lang in ("zh","en"):
