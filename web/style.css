@@ -76,3 +76,11 @@ body{background:var(--bg)}
 .browse-disclosure>summary{margin:0}
 .browse-disclosure .guide-grid{padding-bottom:9px}
 @media print{.source-details{display:none}#resources .source-grid{display:block}}
+
+.directory-browse{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.directory-browse>.browse-disclosure{flex:1 1 170px;min-width:0;padding-bottom:0;scroll-margin-top:12px}
+.directory-browse>.browse-disclosure[open]{flex-basis:100%}
+.directory-browse>.browse-disclosure>summary{overflow-wrap:anywhere}
+.directory-browse>.browse-disclosure>p{color:var(--muted);margin:0 0 8px;font-size:.92rem}
+@media(max-width:510px){.directory-browse>.browse-disclosure{flex-basis:100%}}
+@media print{.directory-browse{display:none}}

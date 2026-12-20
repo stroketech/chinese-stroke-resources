@@ -38,10 +38,20 @@ class WebTests(unittest.TestCase):
             self.assertIn("120",markup)
     def test_scan_first_directory(self):
         for lang in ("zh", "en"):
-            document = build.render(self.rows, lang)
-            self.assertLess(document.index('id="resources"'), document.index('id="provinces"'))
-            self.assertLess(document.index('id="resources"'), document.index('id="guides"'))
-            self.assertEqual(document.count('<details class="browse-disclosure">'), 3)
+            for route in ({}, {"category": "rehab"}, {"province": "guangdong"},
+                          {"province": "guangdong", "rows": []}):
+                options = dict(route)
+                rows = options.pop("rows", self.rows)
+                document = build.render(rows, lang, **options)
+                markers = ('id="query"', 'class="directory-browse"', 'id="provinces"',
+                           'id="guides"', 'id="count"', 'id="empty"', 'class="source-grid"')
+                positions = [document.index(marker) for marker in markers]
+                self.assertEqual(positions, sorted(positions))
+                self.assertEqual(document.count('<details class="browse-disclosure"'), 3)
+                self.assertNotIn('<details class="browse-disclosure" open', document)
+                self.assertIn('href="#provinces"', document)
+                self.assertIn('href="#guides"', document)
+                self.assertIn('<noscript>', document)
             for row in self.rows:
                 card = build.source_card(row, lang)
                 visible, details = card.split('<details class="source-details">')
