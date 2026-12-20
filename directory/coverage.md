@@ -41,6 +41,8 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 
 - [常州、苏州、南通 / Changzhou, Suzhou and Nantong](jiangsu-city-evidence-changzhou-suzhou-nantong.md): three first-pass city audits, no new structured roster entries.
 
+- [连云港、淮安、盐城 / Lianyungang, Huai’an and Yancheng](jiangsu-city-evidence-lianyungang-huaian-yancheng.md): three first-pass city audits, including Huai’an’s dated six-name roster. Documentation only; no new structured roster entries.
+
 ## 构建规则 / Intake rules
 
 1. Search in Chinese by province, city and county: `卒中急救地图 医院名单`, `卒中中心 现场指导`, `高级卒中中心 授牌`, `卒中中心 名单 附件`, `脑血管病 国家临床医学研究中心`.
