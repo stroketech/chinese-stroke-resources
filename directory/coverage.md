@@ -33,7 +33,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 西藏 / Tibet | 0 | 待查 / Not yet verified in this batch |
 | 陕西 / Shaanxi | 0 | [西安、咸阳、渭南、安康：首轮城市证据 / Xi’an, Xianyang, Weinan and Ankang: first-pass city evidence](shaanxi-city-evidence-xian-xianyang-weinan-ankang.md); 仅文档，无新增已核实名录条目 / Documentation only; no new verified roster records |
 | 甘肃 / Gansu | 0 | [兰州、天水、嘉峪关 / Lanzhou, Tianshui and Jiayuguan](gansu-city-evidence-lanzhou-tianshui-jiayuguan.md); [白银、定西、武威 / Baiyin, Dingxi and Wuwei](gansu-city-evidence-baiyin-dingxi-wuwei.md): 6/14 first-pass jurisdiction audits as of 2026-12-19; documentation only |
-| 青海 / Qinghai | 0 | 待查 / Not yet verified in this batch |
+| 青海 / Qinghai | 0 | 首轮已审阅 8/8 市州，非完整机构名录 / First-pass evidence audit for 8/8 prefectures, not a full facility roster: [西宁、海东、海北 / Xining, Haidong, Haibei](qinghai-city-evidence-xining-haidong-haibei.md); [海南、黄南、果洛 / Hainan, Huangnan, Golog](qinghai-city-evidence-hainan-huangnan-golog.md); [玉树、海西 / Yushu, Haixi](qinghai-city-evidence-yushu-haixi.md). |
 | 宁夏 / Ningxia | 0 | 待查 / Not yet verified in this batch |
 | 新疆 / Xinjiang | 0 | Audit separately from the Production and Construction Corps source |
 
