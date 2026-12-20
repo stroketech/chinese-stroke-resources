@@ -36,6 +36,22 @@ class WebTests(unittest.TestCase):
             self.assertIn('hreflang="zh-CN"',markup)
             self.assertIn('hreflang="en"',markup)
             self.assertIn("120",markup)
+    def test_scan_first_directory(self):
+        for lang in ("zh", "en"):
+            document = build.render(self.rows, lang)
+            self.assertLess(document.index('id="resources"'), document.index('id="provinces"'))
+            self.assertLess(document.index('id="resources"'), document.index('id="guides"'))
+            self.assertEqual(document.count('<details class="browse-disclosure">'), 3)
+            for row in self.rows:
+                card = build.source_card(row, lang)
+                visible, details = card.split('<details class="source-details">')
+                self.assertIn('aria-hidden="true"', visible)
+                self.assertIn(build.esc(row["url"]), visible)
+                self.assertIn(build.esc(row["scope_note"]), visible)
+                self.assertNotIn('<time ', visible)
+                self.assertIn(f'<time datetime="{row["checked"]}">', details)
+                self.assertIn(f'href="#{row["id"]}"', details)
+
     def test_category_pages(self):
         sitemap = (build.OUT/"sitemap.xml").read_text()
         for lang in ("zh","en"):

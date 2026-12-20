@@ -56,3 +56,23 @@ body{background:var(--bg)}
 .contribute-template{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit}
 @media(max-width:740px){.contribute-roles-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:430px){.contribute-roles-grid{grid-template-columns:1fr}}
+
+/* Directory cards: keep source and scope visible; disclose secondary metadata. */
+#resources .source-grid{align-items:start;gap:14px}
+.source .source-top{gap:7px 9px;margin-bottom:9px}
+.source-icon{width:24px;height:24px;flex:none;padding:3px;border-radius:6px;background:var(--accent);color:var(--teal)}
+.source-kind{font-weight:700;color:var(--teal)}
+.source-region{border-inline-start:1px solid var(--line);padding-inline-start:8px}
+.source h3{margin-bottom:7px}
+.source .scope{margin:0 0 3px;color:var(--muted);line-height:1.5}
+.source>.source-actions{border-top:0;padding-top:0}
+.source-link{gap:6px}
+.source-details{border-top:1px solid var(--line);margin-top:4px}
+.source-details>summary{margin:0;padding:9px 1px;font-size:.85rem}
+.source-details .alt-title{margin:4px 0 8px}
+.source-details dl{margin-bottom:5px}
+.source-details .source-utility{border:0;padding-top:0}
+.browse-disclosure{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:0 12px 3px}
+.browse-disclosure>summary{margin:0}
+.browse-disclosure .guide-grid{padding-bottom:9px}
+@media print{.source-details{display:none}#resources .source-grid{display:block}}

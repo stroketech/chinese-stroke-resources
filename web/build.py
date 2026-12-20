@@ -71,6 +71,20 @@ def loc(lang, suffix=""):
 def tr(lang, zh, en):
     return en if lang == "en" else zh
 
+SOURCE_ICONS = {
+    "awareness": "M12 3v18M3 12h18", "prevention": "M12 22s7-3 7-11V5l-7-2-7 2v6c0 8 7 11 7 11ZM9 12l2 2 4-4",
+    "rehab": "M3 13h4l3-7 4 13 3-6h4", "hospital": "M5 21V5h14v16M3 21h18M9 10h6m-3-3v6",
+    "benefits": "M5 7h14v13H5zM9 7V4h6v3m-6 6h6", "training": "M2 10l10-5 10 5-10 5-10-5Zm4 2v6l6 2 6-2v-6",
+    "research": "M5 20V10m7 10V4m7 16v-7", "tech": "M8 8h8v8H8zM12 2v6m0 8v6M2 12h6m8 0h6",
+    "apps": "M7 3h10v18H7zM10 17h4", "project": "M4 12h16M12 4v16M4 4h16v16H4z",
+    "privacy": "M6 10h12v11H6zM8 10V7a4 4 0 0 1 8 0v3",
+}
+
+
+def source_icon(category):
+    return f'<svg class="source-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="{SOURCE_ICONS[category]}"/></svg>'
+
+
 def source_card(row, lang):
     i = 1 if lang == "en" else 0
     title = row["title_en" if i else "title_zh"]
@@ -78,11 +92,15 @@ def source_card(row, lang):
     issue = contribute.correction(row, DOMAIN + loc(lang) + "#" + row["id"])
     region_terms = " ".join(" ".join(PROVINCES[key]) for key in province_ids(row))
     return f'''<article class="source" id="{esc(row["id"])}" data-category="{esc(row["category"])}" data-query="{esc(" ".join(str(row[k]) for k in ("id","title_zh","title_en","jurisdiction","evidence_type","scope_note")) + " " + region_terms)}">
-    <div class="source-top"><span class="tag">{esc(CATS[row["category"]][i])}</span><span>{esc(row["jurisdiction"])}</span></div>
-    <h3>{esc(title)}</h3><p class="alt-title">{esc(alternate)}</p>
+    <div class="source-top">{source_icon(row["category"])}<span class="source-kind">{esc(CATS[row["category"]][i])}</span><span class="source-region">{esc(row["jurisdiction"])}</span></div>
+    <h3>{esc(title)}</h3>
     <p class="scope">{esc(row["scope_note"])}</p>
+    <div class="source-actions"><a class="source-link" href="{esc(row["url"])}">{tr(lang,"查看原始来源","Original source")} <span aria-hidden="true">↗</span></a></div>
+    <details class="source-details"><summary>{tr(lang,"证据与目录详情","Evidence & listing details")}</summary>
+    <p class="alt-title" lang="{"zh-CN" if i else "en"}">{esc(alternate)}</p>
     <dl><div><dt>{tr(lang,"证据类型","Evidence")}</dt><dd>{esc(row["evidence_type"])}</dd></div><div><dt>{tr(lang,"目录核查日期","Catalog check date")}</dt><dd><time datetime="{esc(row["checked"])}">{esc(row["checked"])}</time></dd></div></dl>
-    <div class="source-actions"><a href="{esc(row["url"])}">{tr(lang,"查看原始来源","Original source")} ↗</a><a href="{esc(issue)}">{tr(lang,"建议纠正","Suggest correction")}</a><a href="#{esc(row["id"])}">{tr(lang,"链接","Permalink")}</a></div>
+    <div class="source-actions source-utility"><a href="{esc(issue)}">{tr(lang,"建议纠正","Suggest correction")}</a><a href="#{esc(row["id"])}">{tr(lang,"链接","Permalink")}</a></div>
+    </details>
     </article>'''
 
 def render(rows, lang, category=None, province=None, ledger=None):
@@ -129,14 +147,15 @@ def render(rows, lang, category=None, province=None, ledger=None):
     <section class="hero"><div><p class="eyebrow"><span class="region-dot" aria-hidden="true"></span>{tr(lang,"中国 · 公开公益资源","China · Open public-good resources")}</p><h1>{esc(PROVINCES[province][i]) + tr(lang,"卒中资源"," stroke resources") if province else esc(CATS[category][i]) if category else tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</h1><p>{esc(desc)}</p><div class="hero-actions">{f'<a class="primary" href="{loc(lang,next_steps.PATH)}">{tr(lang,"出院后下一步","After discharge: next steps")}</a>' if not province and not category else ""}<a class="{"secondary" if not province and not category else "primary"}" href="#resources">{tr(lang,"浏览资源","Browse resources")}</a><a class="secondary" href="{REPO}">GitHub ↗</a><a class="secondary" href="{loc(lang,'lite/')}">{tr(lang,"省流模式","Low-data mode")}</a><a class="secondary" href="{loc(lang,'organizations/')}">{tr(lang,"机构与公益","Organizations")}</a><a class="secondary builder-link" href="{loc(lang,'builders/')}">{builder_label}</a></div></div><div class="hero-data"><strong>{len(rows)}</strong><span>{tr(lang,"目录来源","Catalog sources")}</span><small>{tr(lang,"收录不代表临床认可","Listing is not clinical endorsement")}</small></div></section>
     {current_coverage}
     {benefit_entry}
-    <section id="provinces"><div class="section-heading"><h2>{tr(lang,"按省级地区浏览","Browse mainland regions")}</h2><p>{tr(lang,"31 个省级地区，数字为当前明确归属的目录来源数；零表示尚未收录，不表示没有服务。","31 mainland jurisdictions. Counts reflect explicitly assigned catalog sources; zero means not listed here, not absence of services.")}</p></div><details {"open" if not province and not category else ""}><summary>{tr(lang,"查看全部省级地区","Show all province-level regions")}</summary><div class="guide-grid province-grid">{province_links}</div></details></section>
-    <section id="guides"><div class="section-heading"><h2>{tr(lang,"按主题浏览","Browse by topic")}</h2><p>{tr(lang,"指南在 GitHub 上阅读，保留草稿与审阅状态。","Read the original GitHub guides, including draft and review status.")}</p></div><div class="guide-grid">{guide_cards}</div></section>
-    <section aria-label="{tr(lang,"资源分类","Resource categories")}"><div class="section-heading"><h2>{tr(lang,"资源分类","Resource categories")}</h2><p><a href="{loc(lang)}#resources">{tr(lang,"查看全部来源","View all sources")}</a></p></div><div class="guide-grid">{category_links}</div></section><section id="resources"><div class="section-heading"><h2>{tr(lang,"查找来源","Find sources")}</h2><p>{tr(lang,"目录仅供参考，不用于急救转诊、诊断或个体治疗。","Directory for reference only, not emergency routing, diagnosis or individual treatment.")}</p></div>
+    <section id="resources"><div class="section-heading"><h2>{tr(lang,"查找来源","Find sources")}</h2><p>{tr(lang,"目录仅供参考，不用于急救转诊、诊断或个体治疗。","Directory for reference only, not emergency routing, diagnosis or individual treatment.")}</p></div>
     <div class="filters" hidden><div><label for="query">{tr(lang,"搜索主题（不要输入个人信息）","Search topics (no personal details)")}</label><input id="query" type="search" autocomplete="off" maxlength="120" placeholder="{tr(lang,"例如：康复、深圳、失语","e.g. rehab, Shenzhen, aphasia")}"></div><div><label for="category">{tr(lang,"资源分类","Category")}</label><select id="category"><option value="">{tr(lang,"全部分类","All categories")}</option>{categories}</select></div><button id="reset" type="button">{tr(lang,"清除","Reset")}</button></div>
     <p id="count" role="status" aria-live="polite" data-of="{tr(lang,"条匹配来源","matching sources")}">{len(rows)} {tr(lang,"条目录来源","catalog sources")}</p>
     <p id="empty" hidden>{tr(lang,"未找到匹配来源。请选择更广泛的主题或提交缺失资源。","No matching sources. Broaden your query or propose a missing resource.")} <a href="#contribute">{tr(lang,"参与共建","Contribute")}</a> · <a href="{loc(lang,next_steps.PATH)}#no-local-results">{tr(lang,"没有本地结果怎么办","What to do without a local match")}</a></p>
     <noscript><p>{tr(lang,"无需 JavaScript 即可浏览所有来源。","All sources are available without JavaScript.")}</p></noscript>
     <div class="source-grid">{cards}</div>{f'<p>{tr(lang,"目前暂无明确归属的来源，请贡献可核实的地方公开资料。","No explicitly assigned sources yet. Help contribute verifiable public local references.")}</p>' if province and not rows else ""}<p><a href="/data/sources.json">{tr(lang,"下载来源 JSON（仅链接）","Download source JSON (link-only)")}</a></p></section>
+    <section id="provinces"><div class="section-heading"><h2>{tr(lang,"按省级地区浏览","Browse mainland regions")}</h2><p>{tr(lang,"31 个省级地区，数字为当前明确归属的目录来源数；零表示尚未收录，不表示没有服务。","31 mainland jurisdictions. Counts reflect explicitly assigned catalog sources; zero means not listed here, not absence of services.")}</p></div><details class="browse-disclosure"><summary>{tr(lang,"查看全部省级地区","Show all province-level regions")}</summary><div class="guide-grid province-grid">{province_links}</div></details></section>
+    <section id="guides"><div class="section-heading"><h2>{tr(lang,"按主题浏览","Browse by topic")}</h2><p>{tr(lang,"指南在 GitHub 上阅读，保留草稿与审阅状态。","Read the original GitHub guides, including draft and review status.")}</p></div><details class="browse-disclosure"><summary>{tr(lang,"查看主题指南","Show topic guides")}</summary><div class="guide-grid">{guide_cards}</div></details></section>
+    <section aria-label="{tr(lang,"资源分类","Resource categories")}"><div class="section-heading"><h2>{tr(lang,"资源分类","Resource categories")}</h2><p><a href="{loc(lang)}#resources">{tr(lang,"查看全部来源","View all sources")}</a></p></div><details class="browse-disclosure"><summary>{tr(lang,"查看全部分类","Show all categories")}</summary><div class="guide-grid">{category_links}</div></details></section>
     <section class="contribute" id="contribute"><h2>{tr(lang,"一起建设中文卒中资源库","Help build this resource library")}</h2><p>{tr(lang,"欢迎翻译、临床审阅、目录核实、无障碍与软件贡献。不要上传病历、照片、处方、联系方式或其他个人信息。","Contribute translation, clinical review, source verification, accessibility or software. Never upload patient records, photos, prescriptions, contact details or other personal information.")}</p><div class="hero-actions"><a class="primary" href="{loc(lang,'contribute/')}">{tr(lang,"开始贡献","Start contributing")}</a><a class="secondary" href="{REPO}/issues">{tr(lang,"查看开放任务","Open issues")}</a><a class="secondary" href="{REPO}/issues/new/choose">{tr(lang,"提交资源","Submit resource")}</a></div></section></main>
     <footer class="shell"><a class="footer-brand" href="https://www.stroke.technology/"><img src="/assets/stroke-technology-icon.png" alt="" width="28" height="28"><span>Stroke <b>Technology</b></span></a><p>{tr(lang,"Stroke Technology 发起的公益项目。链接保留原始权利；核查日期不代表目前服务、资格或临床认可。","A public-good project from Stroke Technology. Linked assets retain their rights; check dates do not guarantee current service, eligibility or clinical endorsement.")}</p><a href="{loc(lang,'contribute/')}">{tr(lang,"贡献指南","Contribution guide")}</a> · <a href="{REPO}">GitHub</a>{socials_and_products(lang)}</footer></body></html>'''
 
