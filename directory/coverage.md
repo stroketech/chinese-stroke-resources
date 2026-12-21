@@ -48,3 +48,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 3. Preserve official Chinese names and campus aliases. Deduplicate with stable local identifiers where public; do not merge two campuses without evidence. Track missing names separately from missing capabilities.
 4. Reconcile by dated scope rather than trying to force totals to agree. Do not scrape restricted maps or imply a directory supplies live dispatch. Report unknown provinces and inaccessible attachments rather than filling them by guesswork.
 5. Track research center, researcher, company/product and campaign as separate entity types. Store regulatory registration, clinical outcomes and media rights independently.
+
+### 浙江其他分批证据 / Additional Zhejiang city evidence
+
+- [温州、嘉兴、湖州 / Wenzhou, Jiaxing and Huzhou](zhejiang-city-evidence-wenzhou-jiaxing-huzhou.md): three first-pass city audits; 19 historic Wenzhou labels separated into 13 center units and six development units. No new structured roster rows.
