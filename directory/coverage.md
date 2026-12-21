@@ -48,3 +48,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 3. Preserve official Chinese names and campus aliases. Deduplicate with stable local identifiers where public; do not merge two campuses without evidence. Track missing names separately from missing capabilities.
 4. Reconcile by dated scope rather than trying to force totals to agree. Do not scrape restricted maps or imply a directory supplies live dispatch. Report unknown provinces and inaccessible attachments rather than filling them by guesswork.
 5. Track research center, researcher, company/product and campaign as separate entity types. Store regulatory registration, clinical outcomes and media rights independently.
+
+### 浙东沿海证据 / Coastal Zhejiang city evidence
+
+- [舟山、浙江台州 / Zhoushan and Taizhou, Zhejiang](zhejiang-city-evidence-zhoushan-taizhou.md): 2026-12-22 first-pass audit; 2024 provincial acceptance at Putuo is distinct from Yuhuan’s 2026 field visit. No structured roster import.
