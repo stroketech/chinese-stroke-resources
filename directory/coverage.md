@@ -39,6 +39,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 
 ### 江苏分批证据 / Jiangsu city evidence
 
+- [扬州、镇江、泰州、宿迁 / Yangzhou, Zhenjiang, Taizhou and Suqian](jiangsu-city-evidence-yangzhou-zhenjiang-taizhou-suqian.md): four dated first-pass audits (2026-12-21); no new structured roster entries.
 - [常州、苏州、南通 / Changzhou, Suzhou and Nantong](jiangsu-city-evidence-changzhou-suzhou-nantong.md): three first-pass city audits, no new structured roster entries.
 
 ### 浙中及浙西分批证据 / Central and western Zhejiang city evidence
