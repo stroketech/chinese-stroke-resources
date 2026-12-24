@@ -1,0 +1,533 @@
+{
+  "scope": "mainland China; 31 provincial-level jurisdictions grouped as in Tu et al. Table 1 footnote b",
+  "value_format": [
+    "estimate",
+    "ci95_lower",
+    "ci95_upper"
+  ],
+  "sources": {
+    "region": {
+      "author": "Wen-Jun Tu et al.",
+      "title": "Estimated Burden of Stroke in China in 2020",
+      "published": 2023,
+      "period": "2020",
+      "population": "adults aged 40 years or older",
+      "standard": "age and sex, 2010 China census population",
+      "locator": "Table 1, geographical regions and notes a–b",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982699/#eoi230075t1",
+      "doi": "10.1001/jamanetworkopen.2023.1455",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "province": {
+      "author": "Xiaojuan Ru et al.",
+      "title": "Geographical Difference, Rural-urban Transition and Trend in Stroke Prevalence in China",
+      "published": 2019,
+      "period": "2013-08-31 (prevalence day)",
+      "population": "all ages",
+      "standard": "age, WHO world standard population",
+      "locator": "Table 2, age-standardized all-stroke prevalence column only",
+      "url": "https://doi.org/10.1038/s41598-019-53848-1",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "units": {
+    "prevalence_percent": "percent",
+    "incidence_per_100k_py": "per 100,000 person-years",
+    "mortality_per_100k_py": "per 100,000 person-years",
+    "provincial_prevalence_per_100k": "per 100,000 population"
+  },
+  "regions": [
+    {
+      "id": "north",
+      "zh": "华北",
+      "en": "North",
+      "tile": [
+        1,
+        0
+      ],
+      "prevalence_percent": [
+        3.2,
+        3,
+        3.3
+      ],
+      "incidence_per_100k_py": [
+        589.4,
+        542.5,
+        636.3
+      ],
+      "mortality_per_100k_py": [
+        485.1,
+        442.6,
+        527.7
+      ],
+      "provinces": [
+        {
+          "code": "11",
+          "en": "Beijing",
+          "zh": "北京",
+          "provincial_prevalence_per_100k": [
+            509.9,
+            491.8,
+            527.9
+          ]
+        },
+        {
+          "code": "12",
+          "en": "Tianjin",
+          "zh": "天津",
+          "provincial_prevalence_per_100k": [
+            1367.1,
+            1337.6,
+            1396.5
+          ]
+        },
+        {
+          "code": "13",
+          "en": "Hebei",
+          "zh": "河北",
+          "provincial_prevalence_per_100k": [
+            1180.5,
+            1153.1,
+            1207.9
+          ]
+        },
+        {
+          "code": "14",
+          "en": "Shanxi",
+          "zh": "山西",
+          "provincial_prevalence_per_100k": [
+            922,
+            897.8,
+            946.3
+          ]
+        },
+        {
+          "code": "15",
+          "en": "Inner Mongolia",
+          "zh": "内蒙古",
+          "provincial_prevalence_per_100k": [
+            1380.6,
+            1351,
+            1410.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "northeast",
+      "zh": "东北",
+      "en": "Northeast",
+      "tile": [
+        2,
+        0
+      ],
+      "prevalence_percent": [
+        3.9,
+        3.7,
+        4
+      ],
+      "incidence_per_100k_py": [
+        672.7,
+        606.4,
+        739
+      ],
+      "mortality_per_100k_py": [
+        340.1,
+        292.9,
+        387.3
+      ],
+      "provinces": [
+        {
+          "code": "21",
+          "en": "Liaoning",
+          "zh": "辽宁",
+          "provincial_prevalence_per_100k": [
+            718.3,
+            696.9,
+            739.8
+          ]
+        },
+        {
+          "code": "22",
+          "en": "Jilin",
+          "zh": "吉林",
+          "provincial_prevalence_per_100k": [
+            1141.2,
+            1114.3,
+            1168.2
+          ]
+        },
+        {
+          "code": "23",
+          "en": "Heilongjiang",
+          "zh": "黑龙江",
+          "provincial_prevalence_per_100k": [
+            1768.9,
+            1735.4,
+            1802.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "zh": "华东",
+      "en": "East",
+      "tile": [
+        2,
+        1
+      ],
+      "prevalence_percent": [
+        2.4,
+        2.3,
+        2.4
+      ],
+      "incidence_per_100k_py": [
+        399.5,
+        372.4,
+        426.5
+      ],
+      "mortality_per_100k_py": [
+        272.3,
+        249.9,
+        294.6
+      ],
+      "provinces": [
+        {
+          "code": "31",
+          "en": "Shanghai",
+          "zh": "上海",
+          "provincial_prevalence_per_100k": [
+            650.5,
+            630.1,
+            670.9
+          ]
+        },
+        {
+          "code": "32",
+          "en": "Jiangsu",
+          "zh": "江苏",
+          "provincial_prevalence_per_100k": [
+            705.4,
+            684.2,
+            726.7
+          ]
+        },
+        {
+          "code": "33",
+          "en": "Zhejiang",
+          "zh": "浙江",
+          "provincial_prevalence_per_100k": [
+            536,
+            517.5,
+            554.6
+          ]
+        },
+        {
+          "code": "34",
+          "en": "Anhui",
+          "zh": "安徽",
+          "provincial_prevalence_per_100k": [
+            965.5,
+            940.7,
+            990.3
+          ]
+        },
+        {
+          "code": "35",
+          "en": "Fujian",
+          "zh": "福建",
+          "provincial_prevalence_per_100k": [
+            412.6,
+            396.3,
+            428.9
+          ]
+        },
+        {
+          "code": "36",
+          "en": "Jiangxi",
+          "zh": "江西",
+          "provincial_prevalence_per_100k": [
+            798.2,
+            775.6,
+            820.8
+          ]
+        },
+        {
+          "code": "37",
+          "en": "Shandong",
+          "zh": "山东",
+          "provincial_prevalence_per_100k": [
+            860.8,
+            837.4,
+            884.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "central",
+      "zh": "华中",
+      "en": "Central",
+      "tile": [
+        1,
+        1
+      ],
+      "prevalence_percent": [
+        2.8,
+        2.7,
+        2.9
+      ],
+      "incidence_per_100k_py": [
+        517.6,
+        478.7,
+        556.6
+      ],
+      "mortality_per_100k_py": [
+        278.2,
+        249.6,
+        306.8
+      ],
+      "provinces": [
+        {
+          "code": "41",
+          "en": "Henan",
+          "zh": "河南",
+          "provincial_prevalence_per_100k": [
+            1660.5,
+            1628.1,
+            1693
+          ]
+        },
+        {
+          "code": "42",
+          "en": "Hubei",
+          "zh": "湖北",
+          "provincial_prevalence_per_100k": [
+            804.7,
+            782.1,
+            827.4
+          ]
+        },
+        {
+          "code": "43",
+          "en": "Hunan",
+          "zh": "湖南",
+          "provincial_prevalence_per_100k": [
+            643.1,
+            622.8,
+            663.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "zh": "华南",
+      "en": "South",
+      "tile": [
+        1,
+        2
+      ],
+      "prevalence_percent": [
+        1.8,
+        1.7,
+        2
+      ],
+      "incidence_per_100k_py": [
+        522.9,
+        461.7,
+        584.1
+      ],
+      "mortality_per_100k_py": [
+        368.8,
+        317.4,
+        420.2
+      ],
+      "provinces": [
+        {
+          "code": "44",
+          "en": "Guangdong",
+          "zh": "广东",
+          "provincial_prevalence_per_100k": [
+            512.2,
+            494.1,
+            530.4
+          ]
+        },
+        {
+          "code": "45",
+          "en": "Guangxi",
+          "zh": "广西",
+          "provincial_prevalence_per_100k": [
+            533.9,
+            515.4,
+            552.4
+          ]
+        },
+        {
+          "code": "46",
+          "en": "Hainan",
+          "zh": "海南",
+          "provincial_prevalence_per_100k": [
+            614.8,
+            595,
+            634.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "southwest",
+      "zh": "西南",
+      "en": "Southwest",
+      "tile": [
+        0,
+        2
+      ],
+      "prevalence_percent": [
+        2,
+        1.9,
+        2.1
+      ],
+      "incidence_per_100k_py": [
+        587.1,
+        536.1,
+        638.1
+      ],
+      "mortality_per_100k_py": [
+        508.8,
+        461.3,
+        556.3
+      ],
+      "provinces": [
+        {
+          "code": "50",
+          "en": "Chongqing",
+          "zh": "重庆",
+          "provincial_prevalence_per_100k": [
+            570.7,
+            551.6,
+            589.8
+          ]
+        },
+        {
+          "code": "51",
+          "en": "Sichuan",
+          "zh": "四川",
+          "provincial_prevalence_per_100k": [
+            218,
+            206.2,
+            229.9
+          ]
+        },
+        {
+          "code": "52",
+          "en": "Guizhou",
+          "zh": "贵州",
+          "provincial_prevalence_per_100k": [
+            653.3,
+            632.8,
+            673.4
+          ]
+        },
+        {
+          "code": "53",
+          "en": "Yunnan",
+          "zh": "云南",
+          "provincial_prevalence_per_100k": [
+            616,
+            596.2,
+            635.9
+          ]
+        },
+        {
+          "code": "54",
+          "en": "Tibet",
+          "zh": "西藏",
+          "provincial_prevalence_per_100k": [
+            508.2,
+            490.1,
+            526.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "northwest",
+      "zh": "西北",
+      "en": "Northwest",
+      "tile": [
+        0,
+        1
+      ],
+      "prevalence_percent": [
+        2.6,
+        2.5,
+        2.7
+      ],
+      "incidence_per_100k_py": [
+        376.1,
+        322.6,
+        429.6
+      ],
+      "mortality_per_100k_py": [
+        216.9,
+        176.3,
+        257.5
+      ],
+      "provinces": [
+        {
+          "code": "61",
+          "en": "Shaanxi",
+          "zh": "陕西",
+          "provincial_prevalence_per_100k": [
+            1375.2,
+            1345.7,
+            1404.8
+          ]
+        },
+        {
+          "code": "62",
+          "en": "Gansu",
+          "zh": "甘肃",
+          "provincial_prevalence_per_100k": [
+            795,
+            772.5,
+            817.6
+          ]
+        },
+        {
+          "code": "63",
+          "en": "Qinghai",
+          "zh": "青海",
+          "provincial_prevalence_per_100k": [
+            724,
+            702.5,
+            745.5
+          ]
+        },
+        {
+          "code": "64",
+          "en": "Ningxia",
+          "zh": "宁夏",
+          "provincial_prevalence_per_100k": [
+            931.1,
+            906.7,
+            955.4
+          ]
+        },
+        {
+          "code": "65",
+          "en": "Xinjiang",
+          "zh": "新疆",
+          "provincial_prevalence_per_100k": [
+            772.9,
+            750.7,
+            795.2
+          ]
+        }
+      ]
+    }
+  ]
+}
