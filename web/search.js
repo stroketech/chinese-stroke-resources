@@ -8,6 +8,8 @@
     ['康复','康復','rehab','rehabilitation','kangfu','kang fu'],
     ['医院','醫院','hospital','yiyuan','yi yuan'],
     ['护理','護理','nursing','huli'], ['照护','照護','caregiving','zhaohu'],
+    ['长护险','長護險','长期护理保险','長期護理保險','long-term care insurance','long term care insurance','changhuxian'],
+    ['户籍','戶籍','hukou','household registration'],
     ['辅具','輔具','assistive device','fuju'], ['医保','醫保','health insurance','yibao'],
     ['脑机接口','腦機介面','腦機接口','brain computer interface','bci'],
     ['深圳','shenzhen','shen zhen'], ['北京','beijing','bei jing'],
