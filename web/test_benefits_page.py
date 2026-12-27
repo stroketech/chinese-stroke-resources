@@ -19,6 +19,8 @@ class Audit(HTMLParser):
             self.ids.append(a['id'])
         if tag=='a':
             self.anchors.append(a['href'])
+        if tag=='script' and a=={'defer':None,'src':'/assets/benefit-clock.js'}:
+            return
         if tag=='form' or (tag=='script' and (a.get('type')!='application/ld+json' or 'src' in a)):
             self.interactive.append(tag)
 

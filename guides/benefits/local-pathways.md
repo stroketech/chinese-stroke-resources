@@ -1,6 +1,6 @@
 # 中国大陆地方医保与支持入口 / Local insurance and support pathways
 
-**核实日期 / Checked: 2026-12-17.** Official routes are examples and may change. Ask the paying and receiving agency before incurring a cost. Dates below are publication or effective dates as labeled, not individual eligibility dates. Do not delay emergency care to arrange payment; in mainland China, [call 120 for suspected stroke](../emergency.md).
+**日期复核 / Date review: 2026-12-27.** Official routes are examples and may change. Ask the paying and receiving agency before incurring a cost. Dates below are publication or effective dates as labeled, not individual eligibility dates. Do not delay emergency care to arrange payment; in mainland China, [call 120 for suspected stroke](../emergency.md).
 
 [家庭使用指南 / Family guide](../benefits.md) · [Machine-readable route records](local-pathways.json). Records are for mainland China only. Shared national sources may document multiple distinct local procedures; routed sources are not counted as separate organizations.
 
@@ -134,7 +134,7 @@
 
 ### 老年照护统一需求评估与长护险 / Unified care-needs assessment and long-term care
 
-**上海 / Shanghai · 2026-05-15 评估细则生效 / assessment rules effective**
+**上海 / Shanghai · 细则期限2026-05-15至2028-05-14。个人评估到期与复评时间另查告知书。 / Assessment rules run from 2026-05-15 through 2028-05-14. Check the individual decision for expiry and reassessment dates.**
 
 - **资格 / Who may qualify:** 参保、年龄与评估不是同一个门槛；核对最新规则。 / Verify enrollment, age and assessed need separately.
 - **材料 / What to prepare:** 按受理点清单备身份证、医保卡和所需材料。 / ID, insurance card and supporting materials as instructed.
@@ -191,8 +191,8 @@
 - **资格 / Who may qualify:** 参保人或代理人；省内异地已备案有特定受理方式。 / Enrollee or agent; special acceptance route if filed for in-province care.
 - **材料 / What to prepare:** 申请表、自评、身份证明、病历按指南。 / Form, self-assessment, ID and records.
 - **入口 / Where to start:** 吉林医保网上经办大厅、参保地经办或定点护理机构。 / Jilin official online service, insurer counter or designated provider.
-- **限制 / What not to assume:** 省内受理规则不推断跨省。 / In-province routing does not establish cross-province portability.
-- **官方依据 / Official sources:** [国家医保局四地长护险办理实例](https://www.nhsa.gov.cn/art/2026/9/16/art_14_22152.html)
+- **限制 / What not to assume:** 省内受理规则不推断跨省。2026-12-31仅为2027年度集中缴费截止日，不是评估或待遇截止日。 / In-province routing does not establish cross-province portability. The 2026-12-31 cutoff concerns 2027 centralized premium collection only. Assessment and coverage dates are separate.
+- **官方依据 / Official sources:** [国家医保局四地长护险办理实例](https://www.nhsa.gov.cn/art/2026/9/16/art_14_22152.html) · [吉林省：2027年度居民医保与长护险集中缴费](https://xxgk.jl.gov.cn/zsjg/fgw/xxgkmlqy/202609/t20260922_9720602.html)
 
 ### 区县长护险失能等级评估 / District long-term care assessment
 
@@ -216,7 +216,7 @@
 
 ### 县域城乡居民长护险失能等级评估 / County resident long-term care assessment
 
-**江苏涟水 / Lianshui, Jiangsu · 2026-12-01 通知列受理启动 / notice gives intake start**
+**江苏涟水 / Lianshui, Jiangsu · 文件期限2026-10-01至2028-12-31。居民评估受理列为2026-12-01，全流程运行列为2027-01-01，实际办理及个人待遇另核。 / Notice term 2026-10-01 through 2028-12-31. Scheduled resident assessment intake from 2026-12-01 and full operation from 2027-01-01. Verify implementation and individual coverage.**
 
 - **资格 / Who may qualify:** 按当地参保要求、持续失能及重度等级评估。 / Local enrollment, duration and severe-disability assessment rules apply.
 - **材料 / What to prepare:** 经办窗口核对身份、评估表、规范诊疗或康复证明。 / Ask office about ID, application and medical/rehab records.
@@ -246,7 +246,7 @@
 
 ## 出院后到家：家庭病床和下转 / After discharge: home medical beds and step-down care
 
-**核实日期 / Checked: 2026-12-17.** 家庭病床由医疗机构评估和提供；不是买一张床、普通家政、住家照护津贴或急救替代。 / A home medical bed is an assessed service delivered by a medical provider, not equipment, ordinary home help, a caregiver wage or emergency care. [国家家庭病床试行指南 / National trial guidance](https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026052921070163217/index.shtml).
+**日期复核 / Date review: 2026-12-17.** 家庭病床由医疗机构评估和提供；不是买一张床、普通家政、住家照护津贴或急救替代。 / A home medical bed is an assessed service delivered by a medical provider, not equipment, ordinary home help, a caregiver wage or emergency care. [国家家庭病床试行指南 / National trial guidance](https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026052921070163217/index.shtml).
 
 **出院时先问四件事 / Four things to ask before discharge**
 
@@ -342,7 +342,7 @@
 **深圳 / Shenzhen · 原通告：2026年1月至12月；2027年续期未核实 / Original notice: Jan–Dec 2026; 2027 renewal unverified**
 
 - **资格 / Who may qualify:** 年满60岁、在深居住并经评估为中度及以上失能；请核对排除条件。 / Residents aged 60+ with assessed moderate or greater care dependency; verify exclusions.
-- **材料 / What to prepare:** 民政通实名申请及能力评估；不便操作可问亲属或社区协助代办。 / Apply and obtain assessment through Minzhengtong; ask about family or community proxy help.
-- **入口 / Where to start:** 民政通提交、区民政部门审核；使用前核对参与机构。 / File in Minzhengtong, subject to district review; verify the provider before purchase.
+- **材料 / What to prepare:** 原流程要求实名申请与能力评估。 / The original process required identity verification and assessment.
+- **入口 / Where to start:** 原流程使用民政通。先向区民政部门核实现行政策和受理情况。 / The original process used Minzhengtong. Confirm any current intake with district Civil Affairs first.
 - **限制 / What not to assume:** 合规居家服务抵扣50%，机构或日托40%，月上限800元；不可提现、不可跨月，不是长护险。 / 50% on qualifying home services or 40% on institutional/day care, capped at ¥800 monthly; no cash-out or rollover; not long-term care insurance.
 - **官方依据 / Official sources:** [深圳市民政局：2026年养老服务消费补贴](https://mzj.sz.gov.cn/gkmlpt/content/12/12614/post_12614356.html) · [深圳市民政局：养老服务消费补贴申请流程](https://mzj.sz.gov.cn/szsmzjwzgkml/szsmzjwzgkml/ywzsk/shgz/content/post_13065772.html)

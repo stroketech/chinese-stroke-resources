@@ -1,5 +1,6 @@
-"""Build an optional no-script, no-image navigator for slow connections."""
+"""Build an optional image-free, script-optional navigator for slow connections."""
 from site_brand import page_metadata, socials_and_products
+import benefit_dates
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
@@ -36,7 +37,7 @@ def make_lite(out: Path, rows: list[dict], cats: dict):
                 suffix += f"page/{page_num}/"
             canonical = DOMAIN+root+(f"categories/{category}/" if category else "")
             return f'''<!doctype html><html lang="{tr("zh-CN","en")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} · {route_label}</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="{canonical}"><meta name="description" content="{escape(description,quote=True)}">{page_metadata(lang,title,description,canonical,collection=True)}{STYLE}</head>
+<title>{escape(title)} · {route_label}</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="{canonical}"><meta name="description" content="{escape(description,quote=True)}">{page_metadata(lang,title,description,canonical,collection=True)}{STYLE}{benefit_dates.SCRIPT if "data-cutoff=" in body else ""}</head>
 <body><header><a class="jump" href="#main">{tr("跳到内容","Skip to content")}</a><nav aria-label="{tr("导航","Navigation")}"><ul><li><a href="{root}">{tr("返回完整资源库","Full directory")}</a></li><li><a href="{other+suffix}" lang="{tr("en","zh-CN")}">{tr("English","中文")}</a></li><li><a href="{root}contribute/">{tr("参与共建","Contribute")}</a></li></ul></nav></header>
 <main id="main"><p class="urgent"><strong>{tr("疑似卒中：中国大陆立即拨打 120。即使症状缓解，也要立即求助。","Suspected stroke in mainland China: call 120 immediately, even if symptoms improve.")}</strong></p>
 <h1>{escape(title)}</h1>{body}</main><footer><p>Stroke Technology · {tr("公益资料；不提供急救转诊或个体诊疗。","Public information; not emergency routing or individual care.")}</p>{socials_and_products(lang,lite=True)}</footer></body></html>'''
@@ -60,6 +61,10 @@ def make_lite(out: Path, rows: list[dict], cats: dict):
                     continue
                 href=escape(r["url"],quote=True)
                 meta=escape(r["jurisdiction"]+" · "+r["checked"])
+                if k == "benefits" or r["id"] in benefit_dates.END:
+                    meta += " · " + benefit_dates.live_notice(r["id"], lang)
+                    if r["id"] in benefit_dates.END:
+                        meta += " · " + escape(r["scope_note"])
                 full=escape(f"{root}categories/{k}/#{quote(r['id'],safe='')}",quote=True)
                 lis.append(f'<li><a href="{href}">{escape(r[label])} ↗</a><small>{meta} · <a href="{full}">{tr("来源说明","Source notes")}</a></small></li>')
             chunks = [lis[i:i+PAGE_SIZE] for i in range(0,len(lis),PAGE_SIZE)]

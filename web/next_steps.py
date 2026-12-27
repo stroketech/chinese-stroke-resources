@@ -1,4 +1,5 @@
 """Static bilingual navigation for incomplete post-discharge journeys."""
+import benefit_dates
 from html import escape
 from site_brand import BRAND_STYLE, page_metadata
 
@@ -64,7 +65,7 @@ def render(lang, sources, benefits):
     cards = ""
     for id in LOCAL:
         b = benefits[id]
-        warning = t("限期 · 原通告仅覆盖2026年；未核实续期。","Time limited: original notice covers 2026 only; renewal unverified.") if id.startswith("sz-") else t("须向当地经办方核实","Verify with the responsible local office")
+        warning = benefit_dates.route_notice(b, lang)
         cards += f'''<details class="ns-card" id="{id}"><summary>{escape(b[label])}</summary><p><strong>{warning}</strong></p>
         <dl>{''.join(f"<dt>{t(zh,eng)}</dt><dd>{escape(b[key].split(' / ',1)[-1 if en else 0])}</dd>" for key,zh,eng in (
             ('when','适用时期','Dates'),('criteria','先确认','Check first'),('documents','准备材料','What to prepare'),('channel','去哪办理','Where to start'),('limit','注意事项','Limits')))}</dl>
@@ -73,7 +74,7 @@ def render(lang, sources, benefits):
 <title>{title} · {t("中文卒中资源库","Chinese Stroke Resources")}</title><meta name="description" content="{desc}">
 <link rel="canonical" href="{DOMAIN+root+PATH}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}/{PATH}"><link rel="alternate" hreflang="en" href="{DOMAIN}/en/{PATH}">
 <link rel="icon" href="/assets/stroke-technology-icon.png">{page_metadata(lang,title,desc,DOMAIN+root+PATH)}{BRAND_STYLE}
-<link rel="stylesheet" href="/assets/style.css"><link rel="alternate" hreflang="x-default" href="{DOMAIN}/{PATH}"><link rel="stylesheet" href="/assets/next-steps.css"></head>
+<link rel="stylesheet" href="/assets/style.css"><link rel="alternate" hreflang="x-default" href="{DOMAIN}/{PATH}"><link rel="stylesheet" href="/assets/next-steps.css">{benefit_dates.SCRIPT}</head>
 <body><a class="skip" href="#main">{t("跳到正文","Skip to content")}</a><header class="ns-nav shell"><a href="{root}">‹ {t("资源首页","Resource home")}</a><a href="{root}lite/">{t("省流模式","Low-data directory")}</a><a href="{alternate+PATH}" lang="{t("en","zh-CN")}">{t("English","中文")}</a></header>
 <main id="main" class="shell ns-main"><aside class="ns-alert"><strong>{t("在中国大陆疑似卒中？立即拨打 ","Suspected stroke in mainland China? Call ")}<a href="tel:120">120</a>{t("。",".")}</strong> {t("即使症状缓解也不要等待；不要先找康复或办医保。","Even if symptoms improve, do not wait or look up rehab or insurance first.")}</aside>
 <h1>{title}</h1><p>{desc}</p><p>{t("不需要登录、定位或填写个人信息。","No sign-in, location access or personal information required.")}</p>

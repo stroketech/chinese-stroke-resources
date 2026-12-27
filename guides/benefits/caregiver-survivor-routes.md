@@ -1,6 +1,6 @@
 # 中国卒中照护福利与补贴 / Stroke benefits and caregiver support in China
 
-**核查 / Checked: 2026-12-17 · 中国大陆 / Mainland China.**
+**日期复核 / Date review: 2026-12-27 · 中国大陆 / Mainland China.**
 
 这是公开政策导航，不判定个体资格。疑似卒中：在中国大陆立即拨打120。 / Public policy navigation, not eligibility advice. For suspected stroke in mainland China, call 120 immediately.
 
@@ -76,6 +76,28 @@
 - **不要误解 / Limits:** 地方标准和其他已领补贴影响金额；机构获补不表示家庭可收到该笔钱。 / Local rules and other payments affect amounts. A facility subsidy is not a payment owed to the household.
 - **官方来源 / Official sources:** [民政部、财政部：经济困难失能老人集中照护](https://app.www.gov.cn/govdata/gov/202503/13/525438/article.html)
 
+### 盘锦市民政局：2026年养老消费券停发和停用 / Panjin Civil Affairs: 2026 eldercare voucher expiry
+
+辽宁·盘锦 / Liaoning · Panjin · 原政策限期 · 核对有效期 / Time-limited · verify validity
+
+- **谁获益或收款 / Who benefits or gets paid:** 持有本期消费券的老人 / Older people holding vouchers from this program
+- **支持形式 / Type of support:** 养老服务电子券 / Electronic eldercare vouchers
+- **先核对资格 / Check first:** 公告仅说明原项目结束，不认定新资格。 / This closure notice establishes no new entitlement.
+- **去哪问、怎么开始 / Where to start:** 向盘锦市民政局核实新公告，切勿付费延期。 / Check with Panjin Civil Affairs for a new notice. Avoid paid extensions.
+- **不要误解 / Limits:** 北京时间2027-01-01 00:00起停发，未用券失效。续期未核实，警惕收费延期。 / Issuance stops and unused vouchers expire at 2027-01-01 00:00 China time. Renewal unverified. Beware of paid extensions.
+- **官方来源 / Official sources:** [盘锦市民政局：2026年养老消费券停发和停用](https://mzj.panjin.gov.cn/2026_12/21_14/content-587789.html)
+
+### 吉林省：2027年度居民医保与长护险集中缴费 / Jilin Province: 2027 resident health and long-term care premium collection
+
+吉林省 / Jilin Province · 集中缴费 · 非待遇期限 / Premium collection only · check coverage separately
+
+- **谁获益或收款 / Who benefits or gets paid:** 参加居民医保的居民 / Residents enrolling in the resident scheme
+- **支持形式 / Type of support:** 参保缴费，不是补贴发放 / Premium payment, no benefit disbursement
+- **先核对资格 / Check first:** 按通知核对未成年人长护险免缴情形及困难群体资助。 / Check the notice for the minor exemption from the care premium and assistance for qualifying households.
+- **去哪问、怎么开始 / Where to start:** 向参保地医保和税务部门核对办理时间、补缴及待遇。 / Ask local insurance and tax offices about hours, late payment and coverage.
+- **不要误解 / Limits:** 2026-09-22至2026-12-31为集中缴费期。待遇起止、资格和逾期办理须另核。 / Centralized premium collection runs from 2026-09-22 through 2026-12-31. Verify late payment, coverage dates and eligibility separately.
+- **官方来源 / Official sources:** [吉林省：2027年度居民医保与长护险集中缴费](https://xxgk.jl.gov.cn/zsjg/fgw/xxgkmlqy/202609/t20260922_9720602.html)
+
 ### 深圳养老服务消费券（原政策限2026年） / Shenzhen eldercare vouchers (original 2026 program)
 
 广东深圳 · 2026 / Shenzhen, Guangdong · 2026 · 原政策限期 · 核对有效期 / Time-limited · verify validity
@@ -83,7 +105,7 @@
 - **谁获益或收款 / Who benefits or gets paid:** 审核符合要求的在深居住老年人；非照护者工资 / Eligible older resident in Shenzhen; not wages for family caregivers
 - **支持形式 / Type of support:** 限定服务抵扣券，不可提现或跨月 / Voucher against specified services; no cash-out or monthly carry-over
 - **先核对资格 / Check first:** 原通告为60岁及以上、正式评估中度或以上失能等要求；核对排除项。 / The original notice describes age 60+, moderate or greater assessed dependency, and exclusions.
-- **去哪问、怎么开始 / Where to start:** 通过民政通申请，可向亲属或社区问代办；在消费前查当前名单。 / Apply through Minzhengtong; ask family or the community office about proxy filing. Check current providers before arranging a service.
+- **去哪问、怎么开始 / Where to start:** 原流程使用民政通。先向区民政部门核实现行政策和受理情况。 / The 2026 process used Minzhengtong. Ask district Civil Affairs whether a current program accepts applications.
 - **不要误解 / Limits:** 原通告为2026年12个自然月。2027年是否延续未核；不是医保、长护险或现金。 / Original notice covers 12 calendar months in 2026; no 2027 extension verified. Not healthcare reimbursement, LTC insurance or cash.
 - **官方来源 / Official sources:** [深圳市民政局：2026年养老服务消费补贴](https://mzj.sz.gov.cn/gkmlpt/content/12/12614/post_12614356.html) · [深圳市民政局：养老服务消费补贴申请流程](https://mzj.sz.gov.cn/szsmzjwzgkml/szsmzjwzgkml/ywzsk/shgz/content/post_13065772.html)
 

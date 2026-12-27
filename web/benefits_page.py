@@ -1,4 +1,5 @@
 """Bilingual, no-form benefit navigation built from public policy records."""
+import benefit_dates
 from html import escape
 from pathlib import Path
 from datetime import date
@@ -11,7 +12,8 @@ DOMAIN = "https://china.stroke.tools"
 REPO = "https://github.com/stroketech/chinese-stroke-resources"
 FIELDS = {"region":("地区","Jurisdiction"),"title":("事项","Route"),"recipient":("谁获益或收款","Who benefits or gets paid"),"form":("支持形式","Type of support"),
           "criteria":("先核对资格","Check first"),"start":("去哪问、怎么开始","Where to start"),"limit":("不要误解","Limits")}
-STATUS = {"framework":("公布框架 · 核对地方执行","Published framework · check local rules"),
+STATUS = {"collection":("集中缴费 · 非待遇期限","Premium collection only · check coverage separately"),
+          "framework":("公布框架 · 核对地方执行","Published framework · check local rules"),
           "local-rule":("地方规则 · 核对现行版本","Local rule · confirm current terms"),
           "dated":("历史说明或试点 · 当前待核","Dated example or pilot · current intake unverified"),
           "rollout":("分批推进 · 不是受理通知","Phased rollout · not an intake notice"),
@@ -35,10 +37,14 @@ def validate(payload,sources):
         for sid in r["sources"]:
             if sid not in sources or sources[sid]["category"]!="benefits":
                 raise ValueError(f"Unknown benefit source {key}/{sid}")
+        if r["status"] in ("time-limited", "collection"):
+            expected = "collection" if r["status"] == "collection" else "voucher"
+            if benefit_dates.END.get(r["sources"][0], (None, None))[1] != expected:
+                raise ValueError(f"Missing or mismatched primary deadline for {key}")
         ids.add(key)
     return routes
 
-def render(lang, payload, sources):
+def render(lang, payload, sources, now=None):
     routes=validate(payload,sources)
     i = int(lang=="en")
     t=lambda zh,en:(zh,en)[i]
@@ -56,18 +62,22 @@ def render(lang, payload, sources):
         cards=[]
         for r in relevant:
             pairs="".join(f"<dt>{label[i]}</dt><dd>{escape(r[key][lang])}</dd>" for key,label in FIELDS.items() if key not in ("region","title"))
-            cards.append(f'<article class="bn-card" id="{r["id"]}"><p class="bn-status">{STATUS[r["status"]][i]}</p><h3>{escape(r["title"][lang])}</h3><p>{escape(r["region"][lang])}</p><dl>{pairs}</dl><h4>{t("官方来源","Official sources")}</h4><ul class="bn-sources">{"".join(source(sid) for sid in r["sources"])}</ul></article>')
+            status = STATUS[r["status"]][i]
+            if r["status"] in ("time-limited", "collection", "dated"):
+                label = benefit_dates.route_notice(r, lang, now)
+                status = label if r["status"] == "dated" else f"{status} · {label}"
+            cards.append(f'<article class="bn-card" id="{r["id"]}"><p class="bn-status">{status}</p><h3>{escape(r["title"][lang])}</h3><p>{escape(r["region"][lang])}</p><dl>{pairs}</dl><h4>{t("官方来源","Official sources")}</h4><ul class="bn-sources">{"".join(source(sid) for sid in r["sources"])}</ul></article>')
         return f'<section id="{lane}"><h2>{LANES[lane][i]}</h2><ul class="bn-index">{index}</ul><div class="bn-grid">{"".join(cards)}</div></section>'
     return f'''<!doctype html><html lang="{t("zh-CN","en")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} · {t("中文卒中资源库","Chinese Stroke Resources")}</title><meta name="description" content="{desc}">
 <link rel="canonical" href="{DOMAIN+root+PATH}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}/{PATH}"><link rel="alternate" hreflang="en" href="{DOMAIN}/en/{PATH}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}/{PATH}">
 <link rel="icon" href="/assets/stroke-technology-icon.png">{page_metadata(lang,title,desc,DOMAIN+root+PATH)}{BRAND_STYLE}
-<link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/benefits.css"></head><body>
+<link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/benefits.css">{benefit_dates.SCRIPT}</head><body>
 <a class="skip" href="#main">{t("跳到正文","Skip to content")}</a><header class="shell bn-nav"><a href="{root}">‹ {t("资源首页","Resource home")}</a><a href="{root}next-steps/">{t("出院后下一步","After discharge")}</a><a href="{other+PATH}" lang="{t("en","zh-CN")}">{t("English","中文")}</a></header>
 <main id="main" class="shell bn-main">
 <p class="bn-emergency"><strong>{t("在中国大陆疑似卒中？立即拨打 ","Suspected stroke in mainland China? Call ")}<a href="tel:120">120</a>{t("。",".")}</strong> {t("即使症状缓解，不要等医保手续。","Even if symptoms improve, do not wait for insurance paperwork.")}</p>
 <p class="eyebrow">{t("中国大陆 · 公开办事资料","Mainland China · public benefits navigation")}</p>
-<h1>{title}</h1><p>{desc}</p><p class="bn-note">{t("卒中诊断不等于获补。先核对实际参保地、户籍地、照护地址和评估。此页不判定资格、不收集个人资料。","A stroke diagnosis does not automatically qualify anyone. Check insurance region, household registration, care address and evaluation. This page does not decide eligibility or collect personal information.")}</p>
+<h1>{title}</h1><p>{desc}</p><p class="bn-note">{t("日期按北京时间计算，来源核查日不代表受理日。卒中诊断不等于获补。先核对实际参保地、户籍地、照护地址和评估。此页不判定资格、不收集个人资料。","Dates use China time. Source check dates do not confirm intake. A stroke diagnosis does not automatically qualify anyone. Check insurance region, household registration, care address and evaluation. This page does not decide eligibility or collect personal information.")}</p>
 <nav aria-label="{t("选择要了解的支持","Find the type of support you need")}"><ul class="bn-jump"><li><a href="#survivor">{LANES["survivor"][i]}</a></li><li><a href="#caregiver">{LANES["caregiver"][i]}</a></li><li><a href="#confirm">{t("打电话前准备","Before you call")}</a></li></ul></nav>
 {section("survivor")}{section("caregiver")}
 <section id="confirm"><h2>{t("向经办机构问四件事","Four questions for the local office")}</h2><ol>
@@ -81,7 +91,7 @@ def render(lang, payload, sources):
 def markdown(payload,sources):
     routes=validate(payload,sources)
     results=["# 中国卒中照护福利与补贴 / Stroke benefits and caregiver support in China","",
-             f"**核查 / Checked: {payload['checked']} · 中国大陆 / Mainland China.**",
+             f"**日期复核 / Date review: {payload['checked']} · 中国大陆 / Mainland China.**",
              "", "这是公开政策导航，不判定个体资格。疑似卒中：在中国大陆立即拨打120。 / Public policy navigation, not eligibility advice. For suspected stroke in mainland China, call 120 immediately.",
              "", "不要把补贴、服务采购、家庭照护报酬、机构拨款和雇主支付的护理假工资混为一谈。 / Distinguish subsidies, service purchases, caregiver compensation, provider funding and employer-paid leave.",
              "", "[中文网站](https://china.stroke.tools/benefits/) · [English website](https://china.stroke.tools/en/benefits/) · [数据 / Records](caregiver-survivor-routes.json) · [更多地区 / More local pathways](local-pathways.md)",""]
