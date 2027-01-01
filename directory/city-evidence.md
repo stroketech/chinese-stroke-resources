@@ -4,6 +4,10 @@
 
 For each city, distinguish acute hospitals and stroke designation from actual rehabilitation services, career routes from licensure, named evidence from reputation, and statistics from service counts. A hospital self-description or dated award is not a live certification check, opening, bed count or guarantee of specialty access. “未核实 / Unverified” means the evidence was not found in this pass, not that a service or study does not exist. A university degree or posted residency is not professional registration. See [career and credential guide](../careers/README.md).
 
+## 宁夏 / Ningxia
+
+- [银川、固原、中卫 / Yinchuan, Guyuan and Zhongwei](ningxia-city-evidence-yinchuan-guyuan-zhongwei.md): first-pass evidence and campus identity checks; not a live roster.
+
 ## 广东 / Guangdong
 
 ### 深圳 / Shenzhen
