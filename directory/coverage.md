@@ -14,7 +14,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 吉林 / Jilin | 0 | 待查 / Not yet verified in this batch |
 | 黑龙江 / Heilongjiang | 0 | 待查 / Not yet verified in this batch |
 | 上海 / Shanghai | 0 | Existing guide; verify municipal roster |
-| 江苏 / Jiangsu | 0 | Existing guide; confirm provincial roster |
+| 江苏 / Jiangsu | 0 | [南京、无锡、徐州 / Nanjing, Wuxi and Xuzhou](jiangsu-city-evidence-nanjing-wuxi-xuzhou.md): 3/13 first-pass city audits, 2026-12-20; historical map, no current named roster reconciled |
 | 浙江 / Zhejiang | 0 | Prioritize provincial roster |
 | 安徽 / Anhui | 1 | Dated evidence added; reconcile current roster |
 | 福建 / Fujian | 1 | Dated quality assessment only; provincial roster needed |
