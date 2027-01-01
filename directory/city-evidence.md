@@ -65,6 +65,10 @@ For each city, distinguish acute hospitals and stroke designation from actual re
 - **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
 - **待核实 / Next verification:** 查找正式发布的卒中质控统计及当前康复转诊方式 / Seek published quality indicators and current rehab referral pathways.
 
+## 福建 / Fujian
+
+[南平、三明、宁德补充核查 / Nanping, Sanming and Ningde evidence supplement](fujian-city-evidence-2026-12-18.md) · Checked 2026-12-18; dated records, not live admissions.
+
 ## 广西 / Guangxi
 
 ### 南宁 / Nanning
