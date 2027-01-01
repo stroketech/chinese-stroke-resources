@@ -20,6 +20,8 @@ Candidate milestones were reconciled with original public sources. This page use
 
 [中国卒中临床试验时间线 / China stroke clinical trial timeline](trials.md) adds ten primary trial reports from 2020–2026. It separates the study populations, treatment settings, and primary endpoints so headlines do not become clinical advice. / 按发表年份列出 10 项原始试验，分别记录研究对象、场景和主要结局，不作为个人诊疗方案。
 
+[中国卒中照护与康复研究 / China stroke care and rehabilitation evidence](care-and-rehab.md) covers nine original reports on care quality, rural rehabilitation, speech and swallowing, and BCI, plus a Chinese-language registry crosswalk. / 收录九篇照护质量、农村康复、语言与吞咽、脑机接口研究，并区分中国卒中中心联盟与中国卒中专科联盟。
+
 ## 可用于科普的新证据 / Evidence for public education
 
 In a retrospective, pre/post analysis in one Shanghai district, the reported median time to hospital went from **18.72 hours to 6.00 hours**; arrival within three hours was **5.8% vs 33.4%**, and ambulance use **3.2% vs 30.6%**. The study design does not establish the same change nationwide or isolate the campaign from all other influences.  
