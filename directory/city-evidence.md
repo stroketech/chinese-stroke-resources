@@ -125,3 +125,5 @@ For each city, distinguish acute hospitals and stroke designation from actual re
 - Verify each clinical claim using the appropriate issuer, hospital or department; check original papers or university pages before assigning a research specialty. Keep clinical qualification, continuous education, degree programs and historical recruitment separate.
 - Record statistical metric and subtype, age, year, case definition, geographic and population denominator, and crude versus standardized method. Keep published case counts, district data, hospital and program numbers out of citywide rate charts.
 - 不添加私人信息或病历。不把未核实视为零。 / Do not add private information or patient records; missing evidence is not zero.
+
+**甘肃自治州 / Gansu autonomous prefectures:** [临夏州、甘南州 / Linxia and Gannan](gansu-city-evidence-linxia-gannan.md)。
