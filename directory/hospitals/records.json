@@ -1,5 +1,57 @@
 [
   {
+    "province": "广西",
+    "locality": "河池",
+    "name_zh": "河池市人民医院",
+    "name_en": "Hechi People’s Hospital",
+    "source_url": "https://www.hchos.cn/info/1081/95561.htm",
+    "source_year": 2026,
+    "evidence_class": "hospital-reported-provincial-tertiary-center-dated",
+    "evidence_date": "2026-08-04",
+    "verified_on": "2026-12-18",
+    "current_capacity": null,
+    "note": "医院2026年8月4日公布获授自治区三级卒中中心，完整发证名单待核。 / Hospital reported the Guangxi tertiary designation on August 4, 2026; issuer roster and current access not verified."
+  },
+  {
+    "province": "广西",
+    "locality": "河池",
+    "name_zh": "河池市第三人民医院",
+    "name_en": "Hechi Third People’s Hospital",
+    "source_url": "https://www.hc3yy.com/news/newsylzx/1347.html",
+    "source_year": 2025,
+    "evidence_class": "hospital-reported-provincial-tertiary-center-dated",
+    "evidence_date": "2025-11-20",
+    "verified_on": "2026-12-18",
+    "current_capacity": null,
+    "note": "2025年11月20日公布的第二批证据；不是实时能力。 / Reported second-batch award on November 20, 2025, not current capacity."
+  },
+  {
+    "province": "广西",
+    "locality": "钦州",
+    "name_zh": "钦州市第一人民医院",
+    "name_en": "Qinzhou First People’s Hospital",
+    "source_url": "https://www.ncrcnd.org.cn/2022nian11yue/2022/1209/1475.html",
+    "source_year": 2022,
+    "evidence_class": "research-center-reported-historical-advanced-stroke-center",
+    "evidence_date": null,
+    "verified_on": "2026-12-18",
+    "current_capacity": null,
+    "note": "2022年报道记录历史高级中心、医学院归属和区域急救网络范围；不据此为防城港填入具名成员。 / Records historical center status, medical school affiliation and network scope, not a named Fangchenggang roster."
+  },
+  {
+    "province": "广西",
+    "locality": "来宾",
+    "name_zh": "来宾市人民医院",
+    "name_en": "Laibin People’s Hospital",
+    "source_url": "https://ncrcnd.org.cn/2022nian8yue/2022/0913/1436.html",
+    "source_year": 2022,
+    "evidence_class": "research-center-network-project-dated-not-designation",
+    "evidence_date": null,
+    "verified_on": "2026-12-18",
+    "current_capacity": null,
+    "note": "2022年档案记录项目参与及神经内科；不证明卒中中心级别、疗效或目前康复转诊。 / Dated project and neurology evidence, not stroke-center grade, outcomes or current rehab referral."
+  },
+  {
     "province": "河北",
     "locality": "石家庄",
     "name_zh": "石家庄市人民医院",

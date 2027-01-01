@@ -24,7 +24,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 湖北 / Hubei | 0 | Wuhan historical program; find current list |
 | 湖南 / Hunan | 0 | Existing guide; current roster needed |
 | 广东 / Guangdong | 1 | Dated evidence added; reconcile current roster |
-| 广西 / Guangxi | 0 | 待查 / Not yet verified in this batch |
+| 广西 / Guangxi | 4 | [2026-12-18：四市专题核查 / Four-city evidence pass](city-evidence.md#广西四市补充核查--guangxi-four-city-follow-up); no complete issuer roster |
 | 海南 / Hainan | 0 | 待查 / Not yet verified in this batch |
 | 重庆 / Chongqing | 0 | 80-center total; find public name-level attachment |
 | 四川 / Sichuan | 0 | Existing guide; find province / prefecture rosters |
