@@ -30,7 +30,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 四川 / Sichuan | 0 | Existing guide; find province / prefecture rosters |
 | 贵州 / Guizhou | 2 | Dated secondary and tertiary assessments; current roster needed |
 | 云南 / Yunnan | 0 | 待查 / Not yet verified in this batch |
-| 西藏 / Tibet | 0 | 待查 / Not yet verified in this batch |
+| 西藏 / Tibet | 0 | [拉萨、日喀则、山南：首轮城市证据 / Lhasa, Shigatse and Shannan: first-pass city evidence](tibet-city-evidence-lhasa-shigatse-shannan.md): 3/7 prefecture-level jurisdictions audited as of 2026-12-20; documentation only, not live care coverage |
 | 陕西 / Shaanxi | 0 | [西安、咸阳、渭南、安康：首轮城市证据 / Xi’an, Xianyang, Weinan and Ankang: first-pass city evidence](shaanxi-city-evidence-xian-xianyang-weinan-ankang.md); 仅文档，无新增已核实名录条目 / Documentation only; no new verified roster records |
 | 甘肃 / Gansu | 0 | [兰州、天水、嘉峪关 / Lanzhou, Tianshui and Jiayuguan](gansu-city-evidence-lanzhou-tianshui-jiayuguan.md); [白银、定西、武威 / Baiyin, Dingxi and Wuwei](gansu-city-evidence-baiyin-dingxi-wuwei.md): 6/14 first-pass jurisdiction audits as of 2026-12-19; documentation only |
 | 青海 / Qinghai | 0 | 待查 / Not yet verified in this batch |
