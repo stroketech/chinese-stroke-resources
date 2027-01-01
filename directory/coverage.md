@@ -15,7 +15,7 @@ This is the 31-jurisdiction mainland research queue, not a statement of complete
 | 黑龙江 / Heilongjiang | 0 | 待查 / Not yet verified in this batch |
 | 上海 / Shanghai | 0 | Existing guide; verify municipal roster |
 | 江苏 / Jiangsu | 0 | Existing guide; confirm provincial roster |
-| 浙江 / Zhejiang | 0 | Prioritize provincial roster |
+| 浙江 / Zhejiang | 0 | [杭州、宁波、丽水 / Hangzhou, Ningbo and Lishui](zhejiang-city-evidence-hangzhou-ningbo-lishui.md): 3/11 first-pass city audits as of 2026-12-21; current provincial roster pending, no new structured rows |
 | 安徽 / Anhui | 1 | Dated evidence added; reconcile current roster |
 | 福建 / Fujian | 1 | Dated quality assessment only; provincial roster needed |
 | 江西 / Jiangxi | 0 | 待查 / Not yet verified in this batch |
