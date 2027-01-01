@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 752" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
+  <title id="title">China stroke rates across seven study regions, 2020</title>
+  <desc id="desc">Schematic incidence and mortality maps, not boundaries, for adults age 40 and up. Northeast incidence is highest, 672.7. Southwest mortality is highest, 508.8. Rates per 100,000 person-years. Full values and 95 percent confidence intervals in the companion table.</desc>
+  <rect width="800" height="752" rx="20" fill="#f7fafc"/>
+  <text x="34" y="44" font-size="27" font-weight="700" fill="#16354c">China stroke burden · 2020 / 中国卒中负担</text>
+  <text x="34" y="72" font-size="15" fill="#335568">Age 40+ · standardised rates per 100,000 person-years · not geographic boundaries</text>
+  <rect x="24" y="96" width="752" height="294" rx="15" fill="#fff" stroke="#d5e6ee"/>
+  <text x="44" y="126" font-size="22" font-weight="700" fill="#16354c">Incidence / 发病率</text>
+  <g><title>North: 589.4 (542.5–636.3); incidence_per_100k_py</title><rect x="283" y="142" width="220" height="65" rx="10" fill="#8bcad8"/>
+    <text x="294" y="164" fill="#112f43" font-size="15">North / 华北</text><text x="294" y="191" fill="#112f43" font-size="21" font-weight="700">589.4</text></g>
+  <g><title>Northeast: 672.7 (606.4–739.0); incidence_per_100k_py</title><rect x="522" y="142" width="220" height="65" rx="10" fill="#316f88" stroke="#0c3246" stroke-width="3"/>
+    <text x="533" y="164" fill="#fff" font-size="15">Northeast / 东北</text><text x="533" y="191" fill="#fff" font-size="21" font-weight="700">672.7 · highest</text></g>
+  <g><title>East: 399.5 (372.4–426.5); incidence_per_100k_py</title><rect x="522" y="218" width="220" height="65" rx="10" fill="#ebf4fa"/>
+    <text x="533" y="240" fill="#112f43" font-size="15">East / 华东</text><text x="533" y="267" fill="#112f43" font-size="21" font-weight="700">399.5</text></g>
+  <g><title>Central: 517.6 (478.7–556.6); incidence_per_100k_py</title><rect x="283" y="218" width="220" height="65" rx="10" fill="#8bcad8"/>
+    <text x="294" y="240" fill="#112f43" font-size="15">Central / 华中</text><text x="294" y="267" fill="#112f43" font-size="21" font-weight="700">517.6</text></g>
+  <g><title>South: 522.9 (461.7–584.1); incidence_per_100k_py</title><rect x="283" y="294" width="220" height="65" rx="10" fill="#8bcad8"/>
+    <text x="294" y="316" fill="#112f43" font-size="15">South / 华南</text><text x="294" y="343" fill="#112f43" font-size="21" font-weight="700">522.9</text></g>
+  <g><title>Southwest: 587.1 (536.1–638.1); incidence_per_100k_py</title><rect x="44" y="294" width="220" height="65" rx="10" fill="#8bcad8"/>
+    <text x="55" y="316" fill="#112f43" font-size="15">Southwest / 西南</text><text x="55" y="343" fill="#112f43" font-size="21" font-weight="700">587.1</text></g>
+  <g><title>Northwest: 376.1 (322.6–429.6); incidence_per_100k_py</title><rect x="44" y="218" width="220" height="65" rx="10" fill="#ebf4fa"/>
+    <text x="55" y="240" fill="#112f43" font-size="15">Northwest / 西北</text><text x="55" y="267" fill="#112f43" font-size="21" font-weight="700">376.1</text></g>
+  <rect x="24" y="406" width="752" height="294" rx="15" fill="#fff" stroke="#d5e6ee"/>
+  <text x="44" y="436" font-size="22" font-weight="700" fill="#16354c">Mortality / 死亡率</text>
+  <g><title>North: 485.1 (442.6–527.7); mortality_per_100k_py</title><rect x="283" y="452" width="220" height="65" rx="10" fill="#155575"/>
+    <text x="294" y="474" fill="#fff" font-size="15">North / 华北</text><text x="294" y="501" fill="#fff" font-size="21" font-weight="700">485.1</text></g>
+  <g><title>Northeast: 340.1 (292.9–387.3); mortality_per_100k_py</title><rect x="522" y="452" width="220" height="65" rx="10" fill="#8bcad8"/>
+    <text x="533" y="474" fill="#112f43" font-size="15">Northeast / 东北</text><text x="533" y="501" fill="#112f43" font-size="21" font-weight="700">340.1</text></g>
+  <g><title>East: 272.3 (249.9–294.6); mortality_per_100k_py</title><rect x="522" y="528" width="220" height="65" rx="10" fill="#c7e5f0"/>
+    <text x="533" y="550" fill="#112f43" font-size="15">East / 华东</text><text x="533" y="577" fill="#112f43" font-size="21" font-weight="700">272.3</text></g>
+  <g><title>Central: 278.2 (249.6–306.8); mortality_per_100k_py</title><rect x="283" y="528" width="220" height="65" rx="10" fill="#c7e5f0"/>
+    <text x="294" y="550" fill="#112f43" font-size="15">Central / 华中</text><text x="294" y="577" fill="#112f43" font-size="21" font-weight="700">278.2</text></g>
+  <g><title>South: 368.8 (317.4–420.2); mortality_per_100k_py</title><rect x="283" y="604" width="220" height="65" rx="10" fill="#8bcad8"/>
+    <text x="294" y="626" fill="#112f43" font-size="15">South / 华南</text><text x="294" y="653" fill="#112f43" font-size="21" font-weight="700">368.8</text></g>
+  <g><title>Southwest: 508.8 (461.3–556.3); mortality_per_100k_py</title><rect x="44" y="604" width="220" height="65" rx="10" fill="#155575" stroke="#0c3246" stroke-width="3"/>
+    <text x="55" y="626" fill="#fff" font-size="15">Southwest / 西南</text><text x="55" y="653" fill="#fff" font-size="21" font-weight="700">508.8 · highest</text></g>
+  <g><title>Northwest: 216.9 (176.3–257.5); mortality_per_100k_py</title><rect x="44" y="528" width="220" height="65" rx="10" fill="#ebf4fa"/>
+    <text x="55" y="550" fill="#112f43" font-size="15">Northwest / 西北</text><text x="55" y="577" fill="#112f43" font-size="21" font-weight="700">216.9</text></g>
+  <text x="34" y="731" font-size="14" fill="#335568">Source: Tu et al. (2023), Table 1 · doi:10.1001/jamanetworkopen.2023.1455</text>
+</svg>
