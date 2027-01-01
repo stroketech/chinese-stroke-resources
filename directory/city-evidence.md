@@ -119,6 +119,11 @@ For each city, distinguish acute hospitals and stroke designation from actual re
 - **数据范围 / Statistical scope:** 未核实全市卒中专属指标 / No citywide stroke-specific measure verified.
 - **待核实 / Next verification:** 核实最新定点医院名单、康复转诊和本地研究 / Seek current designated hospital roster, rehab referral and named local studies.
 
+## 甘肃 / Gansu
+
+- [兰州、天水、嘉峪关 / Lanzhou, Tianshui and Jiayuguan](gansu-city-evidence-lanzhou-tianshui-jiayuguan.md)
+- [金昌、张掖、酒泉 / Jinchang, Zhangye and Jiuquan](gansu-city-evidence-jinchang-zhangye-jiuquan.md)
+
 ## 下一批与核查方式 / Next batches and audit protocol
 - 优先补广东其余地市（下一批：潮州、汕头、揭阳、汕尾），和广西其余地市（下一批：钦州、防城港、河池、来宾）；覆盖继续延伸到其他省份与直辖市。 / Continue remaining Guangdong and Guangxi cities first, then other provinces and municipalities. Track autonomous prefectures and other non-city units in a parallel pass; label county examples under their proper parent or as directly administered.
 - Use a dated Ministry of Civil Affairs roster for the audit denominator and record boundary changes. [Official administrative-code rules](https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/202512/t20251204_528920.html) describe the annual release. One row per stable geography, with checked date and missing fields; do not count a district, hospital or publication as a city.
