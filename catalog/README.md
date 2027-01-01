@@ -1,6 +1,6 @@
 # 可信来源索引 / Source catalog
 
-137 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+2026-12-17 历史快照 / Historical snapshot: [137 curated links](https://github.com/stroketech/chinese-stroke-resources/blob/02e12da3410e67839372e3d87d62f9895f67645d/catalog/sources.json); this is not the current count. 最新目录及各条核查时间 / For the current source inventory and per-record check dates, use [sources.json](sources.json). Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
 
 [120 技术与地方试点 / NHC 120 technology and local pilots](https://www.nhc.gov.cn/wjw/jiany/202610/2570a4e9258642d9ba822aacafa481e3.shtml) · 非全国覆盖承诺 / Not nationwide availability.
 
