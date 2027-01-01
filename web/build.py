@@ -12,6 +12,7 @@ from xml.sax.saxutils import escape as xml_escape
 import contribute
 import lite
 import next_steps
+import benefit_dates
 import benefits_page
 from geography import PROVINCES, province_ids, read_ledger, export
 import builders
@@ -94,6 +95,7 @@ def source_card(row, lang):
     return f'''<article class="source" id="{esc(row["id"])}" data-category="{esc(row["category"])}" data-query="{esc(" ".join(str(row[k]) for k in ("id","title_zh","title_en","jurisdiction","evidence_type","scope_note")) + " " + region_terms)}">
     <div class="source-top">{source_icon(row["category"])}<span class="source-kind">{esc(CATS[row["category"]][i])}</span><span class="source-region">{esc(row["jurisdiction"])}</span></div>
     <h3>{esc(title)}</h3>
+    {benefit_dates.live_notice(row["id"],lang) if row["category"]=="benefits" or row["id"] in benefit_dates.END else ""}
     <p class="scope">{esc(row["scope_note"])}</p>
     <div class="source-actions"><a class="source-link" href="{esc(row["url"])}">{tr(lang,"查看原始来源","Original source")} <span aria-hidden="true">↗</span></a></div>
     <details class="source-details"><summary>{tr(lang,"证据与目录详情","Evidence & listing details")}</summary>
@@ -139,7 +141,7 @@ def render(rows, lang, category=None, province=None, ledger=None):
     return f'''<!doctype html><html lang="{"en" if en else "zh-CN"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
     <link rel="canonical" href="{DOMAIN}{loc(lang,suffix)}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}{loc("zh",suffix)}"><link rel="alternate" hreflang="en" href="{DOMAIN}{loc("en",suffix)}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{loc("zh",suffix)}">{'<meta name="robots" content="noindex,follow">' if province or (category and len(rows)<3) else ""}
     {page_metadata(lang,title,desc,DOMAIN+loc(lang,suffix),collection=True)}{BRAND_STYLE}
-    <meta name="theme-color" content="#0e3134"><link rel="icon" type="image/png" href="/assets/stroke-technology-icon.png"><link rel="apple-touch-icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/search.js" defer></script></head><body>
+    <meta name="theme-color" content="#0e3134"><link rel="icon" type="image/png" href="/assets/stroke-technology-icon.png"><link rel="apple-touch-icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/search.js" defer></script>{benefit_dates.SCRIPT if "data-cutoff=" in cards else ""}</head><body>
     <a class="skip" href="#main">{tr(lang,"跳到内容","Skip to content")}</a>
     <header><div class="shell bar"><a class="brand" href="{loc(lang)}"><span class="brand-mark"><img src="/assets/stroke-technology-icon.png" alt="" width="36" height="36"></span><span class="brand-name"><span>Stroke <b>Technology</b></span><small>{tr(lang,"中文卒中资源库","Chinese Stroke Resources")}</small></span></a><nav aria-label="{tr(lang,"导航","Navigation")}"><a href="#guides">{tr(lang,"指南","Guides")}</a><a href="#resources">{nav}</a><a href="#provinces">{tr(lang,"省市","Regions")}</a><a href="{loc(lang,'contribute/')}">{tr(lang,"参与","Contribute")}</a><a lang="{"zh-CN" if en else "en"}" href="{loc("zh" if en else "en",suffix)}">{"中文" if en else "English"}</a></nav></div></header>
     <aside class="emergency" aria-label="{tr(lang,"急救提醒","Emergency notice")}"><div class="shell"><strong>{tr(lang,"疑似卒中：在中国大陆立即拨打 120。","Suspected stroke in mainland China: call 120 immediately.")}</strong> {tr(lang,"即使症状缓解，也要立即求助。","Even if symptoms improve.")} <a href="https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml">{tr(lang,"官方科普","Official guidance")}</a></div></aside>
@@ -179,7 +181,7 @@ def build():
             path = OUT / loc(lang, f"provinces/{province}/").strip("/") / "index.html"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(render(rows, lang, province=province, ledger=ledger), encoding="utf-8")
-    for file in ("style.css", "search.js", "site-brand.css"):
+    for file in ("style.css", "benefit-clock.js", "search.js", "site-brand.css"):
         shutil.copyfile(ROOT / "web" / file, OUT / "assets" / file)
     shutil.copyfile(ROOT / "web" / "brand" / "stroke-technology-icon.png", OUT / "assets" / "stroke-technology-icon.png")
     (OUT / "data/sources.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

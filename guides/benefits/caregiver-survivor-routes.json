@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "mainland-china",
-  "checked": "2026-12-17",
+  "checked": "2026-12-27",
   "routes": [
     {
       "id": "rehab-costs",
@@ -224,6 +224,78 @@
       ]
     },
     {
+      "id": "panjin-eldercare-expiry-2026",
+      "lane": "survivor",
+      "status": "time-limited",
+      "region": {
+        "zh": "辽宁·盘锦",
+        "en": "Liaoning · Panjin"
+      },
+      "title": {
+        "zh": "盘锦市民政局：2026年养老消费券停发和停用",
+        "en": "Panjin Civil Affairs: 2026 eldercare voucher expiry"
+      },
+      "recipient": {
+        "zh": "持有本期消费券的老人",
+        "en": "Older people holding vouchers from this program"
+      },
+      "form": {
+        "zh": "养老服务电子券",
+        "en": "Electronic eldercare vouchers"
+      },
+      "criteria": {
+        "zh": "公告仅说明原项目结束，不认定新资格。",
+        "en": "This closure notice establishes no new entitlement."
+      },
+      "start": {
+        "zh": "向盘锦市民政局核实新公告，切勿付费延期。",
+        "en": "Check with Panjin Civil Affairs for a new notice. Avoid paid extensions."
+      },
+      "limit": {
+        "zh": "北京时间2027-01-01 00:00起停发，未用券失效。续期未核实，警惕收费延期。",
+        "en": "Issuance stops and unused vouchers expire at 2027-01-01 00:00 China time. Renewal unverified. Beware of paid extensions."
+      },
+      "sources": [
+        "panjin-eldercare-expiry-2026"
+      ]
+    },
+    {
+      "id": "jilin-premium-collection-2027",
+      "lane": "survivor",
+      "status": "collection",
+      "region": {
+        "zh": "吉林省",
+        "en": "Jilin Province"
+      },
+      "title": {
+        "zh": "吉林省：2027年度居民医保与长护险集中缴费",
+        "en": "Jilin Province: 2027 resident health and long-term care premium collection"
+      },
+      "recipient": {
+        "zh": "参加居民医保的居民",
+        "en": "Residents enrolling in the resident scheme"
+      },
+      "form": {
+        "zh": "参保缴费，不是补贴发放",
+        "en": "Premium payment, no benefit disbursement"
+      },
+      "criteria": {
+        "zh": "按通知核对未成年人长护险免缴情形及困难群体资助。",
+        "en": "Check the notice for the minor exemption from the care premium and assistance for qualifying households."
+      },
+      "start": {
+        "zh": "向参保地医保和税务部门核对办理时间、补缴及待遇。",
+        "en": "Ask local insurance and tax offices about hours, late payment and coverage."
+      },
+      "limit": {
+        "zh": "2026-09-22至2026-12-31为集中缴费期。待遇起止、资格和逾期办理须另核。",
+        "en": "Centralized premium collection runs from 2026-09-22 through 2026-12-31. Verify late payment, coverage dates and eligibility separately."
+      },
+      "sources": [
+        "jilin-premium-collection-2027"
+      ]
+    },
+    {
       "id": "sz-eldercare-credit",
       "lane": "survivor",
       "status": "time-limited",
@@ -248,8 +320,8 @@
         "en": "The original notice describes age 60+, moderate or greater assessed dependency, and exclusions."
       },
       "start": {
-        "zh": "通过民政通申请，可向亲属或社区问代办；在消费前查当前名单。",
-        "en": "Apply through Minzhengtong; ask family or the community office about proxy filing. Check current providers before arranging a service."
+        "zh": "原流程使用民政通。先向区民政部门核实现行政策和受理情况。",
+        "en": "The 2026 process used Minzhengtong. Ask district Civil Affairs whether a current program accepts applications."
       },
       "limit": {
         "zh": "原通告为2026年12个自然月。2027年是否延续未核；不是医保、长护险或现金。",

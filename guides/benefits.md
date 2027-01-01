@@ -30,7 +30,7 @@ At end-2025 the [NHSA bulletin](https://www.nhsa.gov.cn/art/2026/7/16/art_7_2145
 
 ## Two common mistakes / 两类易误解的信息
 
-- **Drafts and local rollout.** [Shenzhen's 2026 consultation listings](https://hsa.sz.gov.cn/hdjl/zjdc/zjzt/) and [Shanghai's October 2026 proposal](https://ybj.sh.gov.cn/gsgg/20261010/c746887e8d36471b92cc00d5112fcd5b.html) are not operating rules. Shanghai also publishes separate active assessment rules and service lists. Do not substitute one city's package in another city. 征求意见稿不作为现行待遇依据。
+- **Drafts and local rollout.** [Shenzhen's 2026 consultation listings](https://hsa.sz.gov.cn/hdjl/zjdc/zjzt/) and [Shanghai's October 2026 proposal](https://ybj.sh.gov.cn/gsgg/20261010/c746887e8d36471b92cc00d5112fcd5b.html) are not operating rules. Shanghai also publishes separate dated assessment rules and service lists. Do not substitute one city's package in another city. 征求意见稿不作为现行待遇依据。
 - **A payment window is not a medical deadline.** Beijing's published reimbursement time limits for certain central nervous system conditions regulate payment for qualifying services; they say nothing about whether a person can benefit from rehabilitation after the window. 报销期满不是康复期结束，请与康复团队讨论。
 
 **Documents / 材料与隐私：** check a single official list for ID, coverage certificate, itemized costs, documented assessment or discharge summary, household/eligibility evidence and proxy authorization. Some authorities can verify information electronically; do not submit unnecessary duplicates. Use only official submission routes, never share IDs, medical documents or private chats here.

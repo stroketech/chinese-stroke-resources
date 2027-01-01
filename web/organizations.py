@@ -3,6 +3,7 @@ from site_brand import BRAND_STYLE, socials_and_products
 import csv
 import json
 import re
+import benefit_dates
 from html import escape as e
 from urllib.parse import urlsplit
 from geography import PROVINCES
@@ -224,7 +225,7 @@ def shell(lang, title, body, suffix="", indexable=False, listing=False, source=N
 <meta name="twitter:card" content="summary"><script type="application/ld+json">{jsonld}</script>
 <link rel="canonical" href="{DOMAIN}{route(lang,suffix)}"><link rel="alternate" hreflang="zh-CN" href="{DOMAIN}{route('zh',suffix)}">
 <link rel="alternate" hreflang="en" href="{DOMAIN}{route('en',suffix)}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{route('zh',suffix)}">
-<link rel="icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/organizations.css">{BRAND_STYLE}{scripts}</head>
+<link rel="icon" href="/assets/stroke-technology-icon.png"><link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/organizations.css">{BRAND_STYLE}{scripts}{benefit_dates.SCRIPT if "data-cutoff=" in body else ""}</head>
 <body><a class="skip" href="#main">{t('跳到内容','Skip to content')}</a>
 <header><div class="shell bar"><a class="brand" href="{home}"><span class="brand-mark"><img width="36" height="36" src="/assets/stroke-technology-icon.png" alt=""></span>Stroke Technology</a>
 <nav aria-label="{t('导航','Navigation')}"><a href="{home}">{t('资源库','Resource library')}</a><a href="{route(lang)}">{t('机构与公益','Directory')}</a>
@@ -259,7 +260,7 @@ def detail(row, lang):
     area = e(" · ".join(PROVINCES[p][i] for p in d["provinces"]) or row["jurisdiction"])
     return title, f"""<p><a href="{route(lang)}">{t('返回目录','Back to directory')}</a></p>
 <section class="hero org-hero"><div><p class="eyebrow">{TYPES[d['record_type']][i]} · {KINDS[d['kind']][i]}</p><h1>{e(title)}</h1><p lang="{t('en','zh-CN')}">{e(other)}</p></div></section>
-<div class="org-note"><p class="org-status">{STATUSES[d['status']][i]}</p><p>{e(row["scope_note"])}</p>
+<div class="org-note"><p class="org-status">{STATUSES[d['status']][i]} {benefit_dates.live_notice(row['id'],lang) if row['id'] in benefit_dates.END else ''}</p><p>{e(row["scope_note"])}</p>
 <p class="org-meta">{e(row["evidence_type"])} · {e(urlsplit(row["url"]).hostname or "")}</p></div>
 <p><a class="primary" href="{e(row['url'],quote=True)}">{t('查看原始来源','Open original source')} ↗</a></p>
 <section class="org-detail"><h2>{t('范围和可用性','Scope and availability')}</h2><dl>{fields([
@@ -297,7 +298,7 @@ def listing(records, lang):
         labels = "".join(f'<span class="tag">{e(facet_label(tag, i))}</span>' for tag in d["services"][:3])
         cards.append(f"""<article class="source org-record" {" ".join(attrs)} data-search="{e(search,quote=True)}">
 <p class="org-meta">{TYPES[d["record_type"]][i]} · {KINDS[d["kind"]][i]} · {e(area)}</p>
-<h2><a href="{dest}">{e(label)}</a></h2><p class="org-status">{STATUSES[d['status']][i]}</p>
+<h2><a href="{dest}">{e(label)}</a></h2><p class="org-status">{STATUSES[d['status']][i]} {benefit_dates.live_notice(row['id'],lang) if row['id'] in benefit_dates.END else ''}</p>
 <p>{e(row["scope_note"])}</p><div class="org-tags">{labels}</div>
 <p class="org-evidence">{e(site)} · {t('来源核查','Source checked')} <time datetime="{e(row['checked'])}">{e(row['checked'])}</time></p>
 <div class="source-actions"><a href="{dest}" aria-label="{e(t('查看详情：','Read details: ') + label)}">{t('查看详情','Read details')}</a>

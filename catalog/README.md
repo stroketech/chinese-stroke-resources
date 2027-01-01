@@ -1,6 +1,11 @@
 # 可信来源索引 / Source catalog
 
-137 curated links · checked 2026-12-17. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+Selected references. See [the complete catalog](sources.json) for per-source review dates. Historical, research, regulator, provider and listing evidence are distinct. We do not rank hospitals or apps. Dates are check dates, not accreditation, service or eligibility guarantees. Link only; confirm explicit permission before copying. Use [the JSON](sources.json) for tooling. For emergencies in mainland China call 120; do not self-route via a directory.
+
+## 年末日期 / Year-end dates
+
+- [盘锦市民政局：2026年养老消费券停发和停用 / Panjin Civil Affairs: 2026 eldercare voucher expiry](https://mzj.panjin.gov.cn/2026_12/21_14/content-587789.html) · 北京时间2027-01-01 00:00起停发，未用券失效。续期未核实，警惕收费延期。 / Issuance stops and unused vouchers expire at 2027-01-01 00:00 China time. Renewal unverified. Beware of paid extensions.
+- [吉林省：2027年度居民医保与长护险集中缴费 / Jilin Province: 2027 resident health and long-term care premium collection](https://xxgk.jl.gov.cn/zsjg/fgw/xxgkmlqy/202609/t20260922_9720602.html) · 2026-09-22至2026-12-31为集中缴费期。待遇起止、资格和逾期办理须另核。 / Centralized premium collection runs from 2026-09-22 through 2026-12-31. Verify late payment, coverage dates and eligibility separately.
 
 [120 技术与地方试点 / NHC 120 technology and local pilots](https://www.nhc.gov.cn/wjw/jiany/202610/2570a4e9258642d9ba822aacafa481e3.shtml) · 非全国覆盖承诺 / Not nationwide availability.
 

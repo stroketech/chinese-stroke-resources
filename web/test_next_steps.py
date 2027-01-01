@@ -13,7 +13,7 @@ class Links(HTMLParser):
         super().__init__()
         self.ids = []
         self.links = []
-        self.scripts = 0
+        self.scripts = []
         self.feed(markup)
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -22,7 +22,7 @@ class Links(HTMLParser):
         if tag == "a":
             self.links.append(attrs.get("href",""))
         if tag == "script" and attrs.get("type") != "application/ld+json":
-            self.scripts += 1
+            self.scripts.append(attrs)
 
 class NextStepsTests(unittest.TestCase):
     def test_published_journeys_sources_geography_and_parity(self):
@@ -46,7 +46,7 @@ class NextStepsTests(unittest.TestCase):
                 parser = Links(markup)
                 self.assertEqual(len(parser.ids),len(set(parser.ids)))
                 self.assertTrue({a[1:] for a in parser.links if a.startswith("#")} <= set(parser.ids))
-                self.assertEqual(parser.scripts,0)
+                self.assertEqual(parser.scripts,[{"defer":None,"src":"/assets/benefit-clock.js"}])
                 self.assertIn("tel:120",parser.links)
                 self.assertNotIn("<form",markup)
                 self.assertIn('rel="canonical" href="'+url+'"',markup)
